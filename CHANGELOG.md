@@ -4,13 +4,13 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 ## [Unreleased]
 
-- Tinjauan pemilik dan sinkronisasi Git manual untuk kandidat B1. Persiapan hosting dan verifikasi hosted mengikuti otorisasi tahap berikutnya.
+- Tinjauan pemilik dan sinkronisasi Git manual untuk konfigurasi Vercel B1. Verifikasi hosted menunggu Preview otomatis dari commit konfigurasi.
 
 <a id="v0-2-0"></a>
 
 ## [v0.2.0] - 2026-11-28
 
-**B1 · Independent Storefront · Kandidat lokal siap ditinjau.** Milestone B1 berjalan dari baseline `e9d8b22` di `development` dengan PRD v1.2, lima spesifikasi 0.4, dan dataset Frozen 1.0.0.
+**B1 · Independent Storefront.** Milestone B1 berjalan dari baseline `e9d8b22` di `development` dengan PRD v1.2, lima spesifikasi 0.4, dan dataset Frozen 1.0.0. Implementasi tersedia pada commit `04be6f4` di GitHub.
 
 ### Ditambahkan
 
@@ -36,6 +36,11 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 - Typecheck, lint, build produksi lokal, **34/34 Vitest**, **27/27 E2E Playwright**, **24/24 pemeriksaan browser pembanding**, **13/13 AC bersama** dan **12/12 gate B1** lulus dalam cakupan lokal. Audit HTTP merekam 50 tangkapan layar pada enam viewport dan 14 dekode aset.
 - Nama lengkap dan harga pertama Search `laptop` terlihat utuh pada **390 × 844** dan **1440 × 900**. PRD, dataset, lima spesifikasi dan bukti B0 cocok dengan checksum awal. [Laporan B1](docs/b1-evidence/REPORT.md) · [Matriks](docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md)
+
+### Pemeliharaan deployment
+
+- **29 November 2026.** Menambahkan rewrite Vercel untuk Search, kategori induk, dan subkategori serta header `X-Robots-Tag`. Menambahkan pengecualian Git untuk metadata Vercel dan berkas environment lokal serta mempertahankan `.env.example` agar dapat dilacak.
+- **QA lokal konfigurasi.** Typecheck, lint, build, **34/34 Vitest**, **27/27 E2E Playwright**, dan **24/24 pemeriksaan audit browser** lulus dengan keluaran terisolasi. Pemeriksaan properti skema Vercel dan simulasi 15 kasus routing lulus. Verifikasi respons hosted B1 menunggu Preview dari commit konfigurasi. Versi aplikasi tetap **0.2.0**. [Hosting dan deployment](README.md#hosting-dan-deployment)
 
 <a name="v0-1-0"></a>
 
@@ -79,9 +84,11 @@ Pada audit B0, perpindahan antar konteks kategori masih melalui Beranda dan slot
 
 ## Riwayat Deployment
 
-Belum ada rekaman deployment aplikasi Experiment B yang terverifikasi dalam handoff B1. Versi 0.2.0 merupakan checkpoint pengembangan lokal.
+| Tanggal | Lingkungan | Cabang dan SHA | Konten aplikasi | Pemicu, status, dan rekaman |
+| --- | --- | --- | --- | --- |
+| 29 November 2026, 06.27 WIB | Production | `main` · `249557be87327b26d32528607d6a64ae283154ea` | React/Vite Starter. Label checkpoint retrospektif v0.0.1, metadata npm `0.0.0`. | Deployment sumber Git dipicu melalui ChatGPT untuk verifikasi infrastruktur. Status `READY`, domain stabil HTTP 200. ID `dpl_DTmey2v1nBb1nn8yLy9qLfxSLEoS`. [Rekaman deployment](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/DTmey2v1nBb1nn8yLy9qLfxSLEoS) |
 
-Untuk deployment penting berikutnya, catat tanggal, lingkungan, cabang, SHA, versi sumber, pemicu, status dan rekaman deployment. Rebuild yang masih terkait dengan checkpoint yang sama memakai versi itu.
+Versi **0.2.0** berada pada checkpoint pengembangan B1. Riwayat ini mencatat verifikasi kandidat yang signifikan, publikasi Production, dan rollback. Rebuild atau deployment ulang pada checkpoint yang sama mempertahankan versinya.
 
 ## Kebijakan versi pengembangan
 

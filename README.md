@@ -1,6 +1,6 @@
 # KlikGalaxy Experiment B — Homepage Product Discovery UX Redesign
 
-Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B1 Independent Storefront v0.2.0** adalah kandidat lokal pada `development` yang berawal dari implementasi one-shot B0. Kandidat menunggu tinjauan pemilik dan sinkronisasi Git manual. [Laporan B1](docs/b1-evidence/REPORT.md)
+Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B1 Independent Storefront v0.2.0** berawal dari implementasi one-shot B0 dan tersedia di GitHub pada `development` mulai commit `04be6f4`. Konfigurasi Vercel B1 telah lulus QA lokal dan menunggu tinjauan pemilik serta sinkronisasi Git manual. [Laporan B1](docs/b1-evidence/REPORT.md)
 
 ## Masalah dan tujuan redesign
 
@@ -92,7 +92,7 @@ Discovery berjalan di klien. URL menyimpan state terapan dan memori React menyim
 
 ## Menjalankan secara lokal
 
-Gunakan **Node.js 24.x**, npm, dan browser modern. QA B1 memakai Node.js 24.20.0 dan npm 11.19.0. Untuk E2E gunakan Google Chrome yang terpasang. Kandidat B1 saat ini berada di checkout kerja lokal.
+Gunakan **Node.js 24.x**, npm, dan browser modern. QA B1 memakai Node.js 24.20.0 dan npm 11.19.0. Untuk E2E gunakan Google Chrome yang terpasang.
 
 ```powershell
 npm.cmd ci
@@ -110,23 +110,28 @@ Build biasa ditulis ke `dist/`. Prosedur audit menggunakan direktori build dan k
 
 ## Hosting dan Deployment
 
-Hosting Experiment B ditunda sesuai D-08. Preview dan Production belum memiliki verifikasi hosted untuk kandidat B1.
+Proyek Vercel **`klikgalaxy-exp-b`** (`prj_Zxf9T9797V5hCemiK0XPeO8E7DPr`) berada di tim **`naovaloctas-projects`** dengan paket **Hobby** dan terhubung melalui integrasi GitHub bawaan ke `NaovalOcta/KlikGalaxy-Experiment-B` (ID `1467523107`). Preset **Vite**, **Node.js 24.x**, dan **Vercel Authentication** dengan cakupan `prod_deployment_urls_and_all_previews` terverifikasi pada 29 November 2026. Target biaya tambahan untuk hosting adalah **Rp0**. [Proyek Vercel](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b)
 
-| Lingkungan | Cabang dan pemicu yang direncanakan |
-| --- | --- |
-| Preview | `development`, setelah integrasi GitHub bawaan Vercel dikonfigurasi pada tahap hosting. |
-| Production | `main`, setelah review Preview serta Pull Request dan merge yang diotorisasi. |
+Log starter menunjukkan build dari akar repositori, instalasi npm dengan `package-lock.json` tersedia, eksekusi `npm run build`, dan keluaran Vite di `dist/`. Konfigurasi lokal menggunakan default Vite dan integrasi GitHub. Data konektor belum memperlihatkan override build, perintah instalasi persis, atau pengaturan Branch Tracking dan pembatasan cabang Preview. [Default build Vercel](https://vercel.com/docs/builds/configure-a-build)
 
-Targetnya Vercel Hobby dengan biaya tambahan Rp0 dan integrasi GitHub native. GitHub Actions berada di luar alur yang direncanakan. [Riwayat deployment](CHANGELOG.md#riwayat-deployment)
+| Lingkungan | Cabang dan fungsi | Status pada 29 November 2026 |
+| --- | --- | --- |
+| Preview | `development`, verifikasi dengan Vercel Authentication | Kandidat B1 v0.2.0 lulus QA lokal. Preview otomatis untuk commit konfigurasi menunggu push manual. |
+| Production | `main`, domain stabil | Deployment awal starter dari `249557b` berstatus `READY`. Domain stabil mengembalikan HTTP 200. Publikasi B1 menunggu verifikasi Preview dan persetujuan pemilik. [Domain stabil](https://klikgalaxy-exp-b.vercel.app) · [Rekaman deployment starter](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/DTmey2v1nBb1nn8yLy9qLfxSLEoS) |
+
+Alias starter yang tercatat adalah `klikgalaxy-exp-b-naovaloctas-projects.vercel.app` dan `klikgalaxy-exp-b-git-main-naovaloctas-projects.vercel.app`. URL deployment spesifiknya adalah `klikgalaxy-exp-m4h1sak48-naovaloctas-projects.vercel.app`. [Riwayat deployment](CHANGELOG.md#riwayat-deployment)
+
+[`vercel.json`](vercel.json) menulis ulang `/search` serta rute induk dan subkategori berslug ke `/index.html` untuk akses langsung dan refresh. Aplikasi menangani pemulihan untuk slug kategori yang tidak terdaftar. File statis yang hilang dan rute di luar cakupan mengikuti penanganan hosting. Konfigurasi menetapkan `X-Robots-Tag: noindex, nofollow` untuk pengendalian pengindeksan. Vercel Authentication mengatur akses.
 
 ### Alur pengembangan dan rilis
 
-1. Implementasikan pada `development` dan jalankan QA lokal.
-2. Setelah gate lulus, tetapkan checkpoint versi dan sinkronkan dokumentasi.
-3. Pemilik meninjau bukti dan menyetujui kandidat. Pemilik melakukan commit dan push yang diotorisasi.
-4. Setelah hosting diotorisasi dan integrasi tersedia, verifikasi Preview terhadap SHA kandidat, rute langsung, aset, MIME dan runtime.
-5. Setelah persetujuan, buat PR dan gabungkan ke `main`. Integrasi membangun Production dari revisi tersebut.
-6. Verifikasi SHA, versi, domain stabil dan fungsi pada Production sebelum mencatat publikasi.
+1. Kerjakan perubahan di `development` dan jalankan QA lokal. Tetapkan checkpoint versi bila lingkup perubahan memerlukannya.
+2. Pemilik meninjau diff lalu melakukan commit dan push ke `development` secara manual. Integrasi GitHub Vercel memicu Preview otomatis.
+3. Verifikasi Preview berdasarkan SHA dan status `READY`. Periksa akses anonim, rute langsung dan refresh, kueri serta riwayat, aset dan MIME, 404 untuk aset yang hilang, header, runtime, dan isolasi Production.
+4. Setelah verifikasi hosted, penyelesaian temuan kritis, peninjauan izin distribusi, dan persetujuan pemilik, pemilik membuat serta menggabungkan PR secara manual ke `main`. Integrasi GitHub memicu deployment Production.
+5. Verifikasi SHA, versi, domain stabil, dan fungsi Production sebelum mencatat publikasi B1.
+
+QA konfigurasi pada 29 November 2026 mencakup pemeriksaan skema Vercel untuk properti yang digunakan, simulasi 15 kasus routing, typecheck, lint, build, 34 unit test, 27 E2E, dan 24 pemeriksaan browser tambahan. Build, hasil E2E, dan audit browser ditulis ke subdirektori terisolasi di `test-results-b1/`. Hasil fixture Playwright dan Vite Preview menguji aplikasi lokal. Pemeriksaan respons HTTP dan header B1 di Vercel menunggu Preview dari commit konfigurasi. [Alur deployment Git](https://vercel.com/docs/git)
 
 ## Pengujian
 
@@ -173,7 +178,7 @@ B1 memakai 13 ilustrasi produk sintetis terkontrol untuk 95 produk, fallback gen
 
 ## Cakupan dan batas evaluasi
 
-Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, PDP penuh, backend, sorting, rekomendasi, dan aplikasi mobile terpisah berada di luar cakupan PRD. Pengukuran lokal mencakup Chromium dan emulasi responsif. Perangkat fisik, lintas engine, pembaca layar aktual, penggunaan peserta, dan hosted B belum diuji. [Enam parameter evaluasi](docs/b1-evidence/EVALUATION-METRICS.md)
+Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, PDP penuh, backend, sorting, rekomendasi, dan aplikasi mobile terpisah berada di luar cakupan PRD. Pengukuran lokal mencakup Chromium dan emulasi responsif. Perangkat fisik, lintas engine, pembaca layar aktual, penggunaan peserta, dan kandidat B1 di Vercel belum diuji. [Enam parameter evaluasi](docs/b1-evidence/EVALUATION-METRICS.md)
 
 ## Milestone dan status versi
 
@@ -181,7 +186,7 @@ Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranj
 | --- | --- | --- |
 | [v0.0.1](CHANGELOG.md#v0-0-1) | Starter `249557b` | Label retrospektif. Metadata saat itu 0.0.0. |
 | [v0.1.0](CHANGELOG.md#v0-1-0) | B0 `17a81d2`, audit dan persiapan B1 | Label retrospektif. Metadata saat itu 0.0.0. |
-| [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22` | Checkpoint lokal lulus QA. Metadata npm dan root lockfile 0.2.0. Review pemilik tertunda. |
+| [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22`, implementasi `04be6f4` | Checkpoint implementasi dan konfigurasi deployment lulus QA lokal. Metadata npm dan root lockfile 0.2.0. Preview konfigurasi menunggu sinkronisasi manual. |
 
 PRD **1.2**, dokumentasi B **0.4**, dataset Frozen **1.0.0**, dan manifest visual B1 **1.0.0** memiliki urutan revisi masing-masing. Development dan Production mengikuti satu urutan versi aplikasi. [Kebijakan versi](CHANGELOG.md#kebijakan-versi-pengembangan)
 
