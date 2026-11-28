@@ -3,6 +3,7 @@ import type { FormEvent, ReactNode } from 'react'
 import { ArrowLeft, PackageOpen, X } from 'lucide-react'
 import { Link } from 'react-router'
 import type { EntryMemory } from '../../../app/history'
+import { SiteHeader } from '../../../app/SiteHeader'
 import type { Match } from '../model/catalog'
 import type { FilterCriteria, FilterErrors, FilterField } from '../model/filters'
 import { filterProducts, formatPrice, makeDraft, validateFilters } from '../model/filters'
@@ -37,11 +38,12 @@ function ResetFiltersButton({ onReset, id }: { onReset: () => void; id: string }
   return <button type="button" id={id} className="button secondary" onClick={onReset}>Hapus semua filter</button>
 }
 
-export function ProductListing({ context, base, applied, brands, memory, invalidFilters, onApply, onQuery }: {
+export function ProductListing({ context, base, applied, brands, categoryNav, memory, invalidFilters, onApply, onQuery }: {
   context: ListingContext
   base: readonly Match[]
   applied: FilterCriteria
   brands: ReadonlyMap<string, string>
+  categoryNav?: ReactNode
   memory: EntryMemory
   invalidFilters: boolean
   onApply: (criteria: FilterCriteria) => void
@@ -171,43 +173,46 @@ export function ProductListing({ context, base, applied, brands, memory, invalid
   }
 
   return (
-    <div className="site-container listing-page">
-      <Link className="back-link" id="back-home" to="/"><ArrowLeft size={18} aria-hidden="true" /> Kembali ke Beranda</Link>
-      <h1 id="page-title" tabIndex={-1}>{title}</h1>
-      {isSearch && (
-        <div className="panel listing-search">
-          <SearchForm initialQuery={context.query} onQuery={(query) => {
-            if (query === context.query) syncDraft(applied)
+    <>
+      <SiteHeader>
+        <SearchForm initialQuery={isSearch ? context.query : memory.read().query}
+          onEdit={isSearch ? undefined : (query) => memory.remember({ query })}
+          onQuery={(query) => {
+            if (isSearch && query === context.query) syncDraft(applied)
             else onQuery(query)
           }} />
-        </div>
-      )}
+      </SiteHeader>
+      <main id="content" tabIndex={-1} className="site-container listing-page">
+        <Link className="back-link" id="back-home" to="/"><ArrowLeft size={18} aria-hidden="true" /> Kembali ke Beranda</Link>
+        <h1 id="page-title" tabIndex={-1}>{title}</h1>
+        {categoryNav}
 
-      {invalidFilters && <p className="notice" role="status">Filter dari tautan tidak dapat diterapkan.</p>}
-      <div className={`listing-grid${hasBase ? ' with-filters' : ''}`}>
-        {hasBase && <FilterPanel open={open} onToggle={() => toggle(!open)} draft={draft} errors={errors}
-          brands={brands} onEdit={edit} onApply={submit} />}
+        {invalidFilters && <p className="notice" role="status">Filter dari tautan tidak dapat diterapkan.</p>}
+        <div className={`listing-grid${hasBase ? ' with-filters' : ''}`}>
+          {hasBase && <FilterPanel open={open} onToggle={() => toggle(!open)} draft={draft} errors={errors}
+            brands={brands} onEdit={edit} onApply={submit} />}
 
-        <section className="listing-results" aria-labelledby="result-title">
-          <div className="results-header" id="result-title">
-            <h2><span role="status" aria-live="polite" aria-atomic="true">{results.length} produk</span></h2>
-          </div>
-          {hasBase && (
-            <div className="active-filters" role="group" aria-label="Status filter">
-              {!price && !brand && <p>Belum ada filter aktif</p>}
-              {price && <button className="chip" type="button" id="remove-price" aria-label={`Hapus filter harga: ${price}`}
-                onClick={() => clearCriteria('price')}>Harga: {price}<X size={16} aria-hidden="true" /></button>}
-              {brand && <button className="chip" type="button" id="remove-brand" aria-label={`Hapus filter merek: ${brand}`}
-                onClick={() => clearCriteria('brand')}>Merek: {brand}<X size={16} aria-hidden="true" /></button>}
-              {(price || brand) && <ResetFiltersButton id="reset-active" onReset={() => clearCriteria()} />}
+          <section className="listing-results" aria-labelledby="result-title">
+            <div className="results-header" id="result-title">
+              <h2><span role="status" aria-live="polite" aria-atomic="true">{results.length} produk</span></h2>
             </div>
-          )}
-          {results.length > 0
-            ? <ul className="cards-grid" aria-label="Daftar produk">{results.map(({ product, related }) =>
-              <ProductCard key={product.id} product={product} related={related} />)}</ul>
-            : emptyState()}
-        </section>
-      </div>
-    </div>
+            {hasBase && (
+              <div className="active-filters" role="group" aria-label="Status filter">
+                {!price && !brand && <p>Belum ada filter aktif</p>}
+                {price && <button className="chip" type="button" id="remove-price" aria-label={`Hapus filter harga: ${price}`}
+                  onClick={() => clearCriteria('price')}>Harga: {price}<X size={16} aria-hidden="true" /></button>}
+                {brand && <button className="chip" type="button" id="remove-brand" aria-label={`Hapus filter merek: ${brand}`}
+                  onClick={() => clearCriteria('brand')}>Merek: {brand}<X size={16} aria-hidden="true" /></button>}
+                {(price || brand) && <ResetFiltersButton id="reset-active" onReset={() => clearCriteria()} />}
+              </div>
+            )}
+            {results.length > 0
+              ? <ul className="cards-grid" aria-label="Daftar produk">{results.map(({ product, related }) =>
+                <ProductCard key={product.id} product={product} related={related} />)}</ul>
+              : emptyState()}
+          </section>
+        </div>
+      </main>
+    </>
   )
 }

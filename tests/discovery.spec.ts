@@ -1,5 +1,6 @@
 import type { Page, TestInfo } from '@playwright/test'
 import { expect, products, test } from './fixtures.ts'
+import media from '../src/data/b1-product-media.json' with { type: 'json' }
 
 const acer = products.find((product) => product.id === 'kg-acer-al14-44p-r1xh')!
 const cable = products.find((product) => product.id === 'kg-datafast-kabel-power-laptop-1-8m')!
@@ -16,6 +17,7 @@ const filterToggle = (page: Page) => page.getByRole('button', { name: 'Filter', 
 const applyButton = (page: Page) => page.getByRole('button', { name: 'Terapkan filter' })
 const cards = (page: Page) => page.locator('[data-product-id]')
 const cardIds = (page: Page) => cards(page).evaluateAll((items) => items.map((item) => item.getAttribute('data-product-id')))
+const productIllustrations = new Map(Object.entries(media.product_mapping))
 const opening = [
   { label: 'search', url: '/search?q=laptop', ids: [...laptopList, ...relatedList] },
   { label: 'kategori', url: '/kategori/laptop', ids: laptopList },
@@ -25,6 +27,12 @@ async function checkResults(page: Page, ids: readonly string[]) {
   await expect(count(page)).toHaveText(`${ids.length} produk`)
   await expect(cards(page)).toHaveCount(ids.length)
   expect(await cardIds(page)).toEqual(ids)
+}
+
+async function checkMediaClasses(page: Page, ids: readonly string[]) {
+  const classes = ids.map((id) => productIllustrations.get(id) ? 'B' : 'C')
+  await expect.poll(() => cards(page).locator('[data-media-class]').evaluateAll((slots) =>
+    slots.map((slot) => slot.getAttribute('data-media-class')))).toEqual(classes)
 }
 
 async function search(page: Page, keyword: string, method: 'Enter' | 'click' = 'Enter') {
@@ -66,8 +74,9 @@ test('AC-01/05/12/13 · Beranda menampilkan dua jalur dan promosi sekunder', asy
   await expect(categoryTitle(page)).toHaveText('Temukan produk komputer')
   await expect(input(page)).toBeInViewport()
   await expect(page.getByRole('button', { name: 'Laptop', exact: true })).toBeInViewport()
-  const order = await page.locator('main h2').allTextContents()
-  expect(order).toEqual(['Pencarian langsung', 'Jelajahi kategori', 'Promosi', 'Informasi toko'])
+  const order = await page.locator('[role="search"], #category-title, #promo-title, #store-title').evaluateAll((nodes) =>
+    nodes.map((node) => node.id || node.getAttribute('role')))
+  expect(order).toEqual(['search', 'category-title', 'promo-title', 'store-title'])
   await checkViewport(page)
   for (const target of [input(page), page.getByRole('button', { name: 'Cari', exact: true }), page.getByRole('button', { name: 'Laptop', exact: true })]) {
     const box = await target.boundingBox()
@@ -109,14 +118,14 @@ test('AC-02/10 · Enter dan Cari memberi hasil serta prioritas yang sama', async
   await checkResults(page, [cable.id])
   await expect(page.getByText('Produk terkait', { exact: true })).toHaveCount(0)
   await search(page, 'laptop')
-  await expect(cards(page).filter({ hasText: 'Gambar tidak tersedia' })).toHaveCount(57)
+  await checkMediaClasses(page, [...laptopList, ...relatedList])
   await expect(cards(page).filter({ hasText: 'Harga simulasi' })).toHaveCount(57)
   const card = cards(page).filter({ hasText: acer.model! }).first()
   await expect(card.getByRole('heading')).toHaveText(acer.name)
   await expect(card.getByText('Rp10.499.000')).toBeVisible()
   await expect(card.getByText('Rp11.999.000')).toHaveCount(0)
-  const box = await card.locator('.product-image').boundingBox()
-  expect(box!.width / box!.height).toBeCloseTo(4 / 3, 2)
+  await expect(card.getByText('Ilustrasi produk')).toBeVisible()
+  await expect(card.locator('.product-image img')).toHaveAttribute('alt', '')
   await checkViewport(page)
   await evidence(page, testInfo, 'hasil-pencarian')
 })
@@ -166,7 +175,8 @@ test('AC-01/04/10/11/12/13 · Induk dan subkategori sesuai registry', async ({ p
     await group.press('Space')
     await expect(group).toBeFocused()
     await expect(group).toHaveAttribute('aria-expanded', 'true')
-    const link = page.getByRole('link', { name: path.child || `Lihat semua ${path.parent}`, exact: true })
+    const link = page.getByRole('navigation', { name: 'Jelajahi kategori' })
+      .getByRole('link', { name: path.child || `Lihat semua ${path.parent}`, exact: true })
     await link.press('Enter')
     await expect(categoryTitle(page)).toBeFocused()
     await expect(categoryTitle(page)).toHaveText(`Kategori: ${path.parent}${path.child ? ` / ${path.child}` : ''}`)
@@ -174,7 +184,7 @@ test('AC-01/04/10/11/12/13 · Induk dan subkategori sesuai registry', async ({ p
       .map((p) => p.id).sort()
     expect(ids).toHaveLength(path.length)
     await checkResults(page, ids)
-    await expect(cards(page).filter({ hasText: 'Gambar tidak tersedia' })).toHaveCount(path.length)
+    await checkMediaClasses(page, ids)
     await checkViewport(page)
     if (path.childId === 'laptop-kerja') await evidence(page, testInfo, 'kategori-laptop-kerja')
     await page.getByRole('link', { name: 'Kembali ke Beranda' }).press('Enter')
@@ -183,7 +193,8 @@ test('AC-01/04/10/11/12/13 · Induk dan subkategori sesuai registry', async ({ p
   }
   await page.getByRole('button', { name: 'Laptop', exact: true }).click()
   await page.getByRole('button', { name: 'Aksesori', exact: true }).click()
-  await expect(page.getByRole('link', { name: 'Laptop Kerja' })).toBeHidden()
+  await expect(page.getByRole('navigation', { name: 'Jelajahi kategori' })
+    .getByRole('link', { name: 'Laptop Kerja', exact: true })).toBeHidden()
 })
 
 for (const { label, url, ids } of opening) {
@@ -279,7 +290,8 @@ test('AC-11 · Back, Forward, refresh, snapshot Beranda dan penyimpanan diblokir
   await input(page).fill('laptop')
   const group = page.getByRole('button', { name: 'Laptop', exact: true })
   await group.click()
-  const child = page.getByRole('link', { name: 'Laptop Kerja' })
+  const child = page.getByRole('navigation', { name: 'Jelajahi kategori' })
+    .getByRole('link', { name: 'Laptop Kerja', exact: true })
   await child.click()
   await page.goBack()
   await expect(child).toBeFocused()

@@ -1,0 +1,1195 @@
+{
+    "checked_at":  "2026-11-28T22:24:21.8738450+07:00",
+    "repository":  "NaovalOcta/KlikGalaxy-Experiment-B",
+    "branch":  "development",
+    "head_before":  "e9d8b22858beabab551fb8fe5ecf29884ecc0d5c",
+    "head_after":  "e9d8b22858beabab551fb8fe5ecf29884ecc0d5c",
+    "source_b0":  "17a81d23cddfeddff663426c397f18abf1f6a408",
+    "github_development_read":  "e9d8b22858beabab551fb8fe5ecf29884ecc0d5c",
+    "github_main_read":  "249557be87327b26d32528607d6a64ae283154ea",
+    "index_entries_before":  "0c37edf468f2831248625f414ca4907ecf1fd6fb",
+    "index_entries_after":  "0c37edf468f2831248625f414ca4907ecf1fd6fb",
+    "staged":  [
+
+               ],
+    "protected_count":  97,
+    "protected_files":  [
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/00-Laporan-Audit.md",
+                                "before":  "c2a05da99f2582410fc79f0cadeb09230f0c92101f1d47ca40643b8187d5d7ae",
+                                "after":  "c2a05da99f2582410fc79f0cadeb09230f0c92101f1d47ca40643b8187d5d7ae",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/01-Matriks-Keterlacakan.md",
+                                "before":  "4b344de3ddb7954551ba0236c573a301204d57d8083124c38eea4524b31a8db9",
+                                "after":  "4b344de3ddb7954551ba0236c573a301204d57d8083124c38eea4524b31a8db9",
+                                "match":  true
+                            },
+                            {
+                                "path":  "protected-local-audit-zip",
+                                "before":  "4850d3735c56a52058dddd4e52178de4609abf15361c8c4b9911e1790d4c7660",
+                                "after":  "4850d3735c56a52058dddd4e52178de4609abf15361c8c4b9911e1790d4c7660",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/evidence-index.md",
+                                "before":  "a1c10fffc2011cf85e5812bf8d9b5e60bd464286cbd05775ed4317ff71b42e55",
+                                "after":  "a1c10fffc2011cf85e5812bf8d9b5e60bd464286cbd05775ed4317ff71b42e55",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshot-sha256.txt",
+                                "before":  "15fcf4a47c8fe0e9f149df4e907a4e810c072e2344de472cc4bda10c92d8a350",
+                                "after":  "15fcf4a47c8fe0e9f149df4e907a4e810c072e2344de472cc4bda10c92d8a350",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/after.json",
+                                "before":  "58811e3825bd24f5c16ff06cc5447870ff0ed3f935eaab50faa8a796b16fe8ff",
+                                "after":  "58811e3825bd24f5c16ff06cc5447870ff0ed3f935eaab50faa8a796b16fe8ff",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/before.json",
+                                "before":  "f8647dd7996935abed28febb40b70ad2f39664cdd40b56c5ec4c338136b6f782",
+                                "after":  "f8647dd7996935abed28febb40b70ad2f39664cdd40b56c5ec4c338136b6f782",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/catalog-validation.json",
+                                "before":  "adbbc24c3f64a0284cb2c57a9d0864a2f2473f6863ccef06cbe762732a80855c",
+                                "after":  "adbbc24c3f64a0284cb2c57a9d0864a2f2473f6863ccef06cbe762732a80855c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/comparison.txt",
+                                "before":  "3ca7bff72167e2467a828c236da55321ba35d4f1beff32c61651c7f67e103e5c",
+                                "after":  "3ca7bff72167e2467a828c236da55321ba35d4f1beff32c61651c7f67e103e5c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/github-refs.json",
+                                "before":  "60fdffca4f7fc9413553f50b22f136f89f5c139997ed6ac1a774cf4199e06fd6",
+                                "after":  "60fdffca4f7fc9413553f50b22f136f89f5c139997ed6ac1a774cf4199e06fd6",
+                                "match":  true
+                            },
+                            {
+                                "path":  "protected-local-private-history",
+                                "before":  "432c6e9bfbac02d8f34b22bc4dd81901b77a996e09a6c3ba5a2348408c7c0b70",
+                                "after":  "432c6e9bfbac02d8f34b22bc4dd81901b77a996e09a6c3ba5a2348408c7c0b70",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/result.json",
+                                "before":  "00cb189f92cb309397fa4ae4c1a90df7254377a1c43f4414084bef6aa81d63e1",
+                                "after":  "00cb189f92cb309397fa4ae4c1a90df7254377a1c43f4414084bef6aa81d63e1",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/snapshot.ps1",
+                                "before":  "9cebd72a0241c9fc6ee53ebef2138a88c9b0e87eed6bdd4a3c03e973532173d5",
+                                "after":  "9cebd72a0241c9fc6ee53ebef2138a88c9b0e87eed6bdd4a3c03e973532173d5",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-gaming.png",
+                                "before":  "6cd8800d8c22f95dad55a1e2d7e1ac8792e61ba56339acbbb9b89934a4d881ad",
+                                "after":  "6cd8800d8c22f95dad55a1e2d7e1ac8792e61ba56339acbbb9b89934a4d881ad",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-home.png",
+                                "before":  "0b6f1f187861e3a92658cb9c4c1a52d9b9baae5157c94ac65e19add17ba989e0",
+                                "after":  "0b6f1f187861e3a92658cb9c4c1a52d9b9baae5157c94ac65e19add17ba989e0",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-laptop.png",
+                                "before":  "20d2d2b177c940849544de71dd4209f7fa2df1a65c439281e1c7e60c18321387",
+                                "after":  "20d2d2b177c940849544de71dd4209f7fa2df1a65c439281e1c7e60c18321387",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-empty.png",
+                                "before":  "4ba580c9ffe96da0f75e9b8b782ff5723f44a00cccaf65e92b98dd7e2accb9f6",
+                                "after":  "4ba580c9ffe96da0f75e9b8b782ff5723f44a00cccaf65e92b98dd7e2accb9f6",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-filtered.png",
+                                "before":  "e5ce86a3bcd953df513842ed7c3f24908b9d7f3f60708b30911fe8e3be153cdd",
+                                "after":  "e5ce86a3bcd953df513842ed7c3f24908b9d7f3f60708b30911fe8e3be153cdd",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-gaming.png",
+                                "before":  "3a57ac64caa2cebbaab4fe29ce0e1b8a42d7abe3421763381dc7abc1db514704",
+                                "after":  "3a57ac64caa2cebbaab4fe29ce0e1b8a42d7abe3421763381dc7abc1db514704",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-home-full.png",
+                                "before":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                                "after":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-home.png",
+                                "before":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                                "after":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-invalid.png",
+                                "before":  "8c3f5c7ce80d7acd70bc533c4983ea6cd747e940767899d6794d5d032cfb30a5",
+                                "after":  "8c3f5c7ce80d7acd70bc533c4983ea6cd747e940767899d6794d5d032cfb30a5",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-laptop.png",
+                                "before":  "0269177c000fe808f794103d2df3adb9cfb44dec50b3ff316ed0a6d31b158c71",
+                                "after":  "0269177c000fe808f794103d2df3adb9cfb44dec50b3ff316ed0a6d31b158c71",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-noresult.png",
+                                "before":  "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe",
+                                "after":  "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-variant-registered-empty.png",
+                                "before":  "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c",
+                                "after":  "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-gaming.png",
+                                "before":  "a86d2eae13798c99a4bfb76c5cc649c4ca0245f3e553f2f172eac8e9455491af",
+                                "after":  "a86d2eae13798c99a4bfb76c5cc649c4ca0245f3e553f2f172eac8e9455491af",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-home.png",
+                                "before":  "58c56f2e4a9e753a6930b8e6037008fc15fde2e0645300d0546e82ea348258f6",
+                                "after":  "58c56f2e4a9e753a6930b8e6037008fc15fde2e0645300d0546e82ea348258f6",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-laptop.png",
+                                "before":  "0a878e4fd1e74eccd22166d7e3ddd3c175564cce2d632a3f0ce69857a4defea2",
+                                "after":  "0a878e4fd1e74eccd22166d7e3ddd3c175564cce2d632a3f0ce69857a4defea2",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-gaming.png",
+                                "before":  "a73c19968170c07c5feb532cceecaf9802b9bb0d223c6e776432845f199b5cc5",
+                                "after":  "a73c19968170c07c5feb532cceecaf9802b9bb0d223c6e776432845f199b5cc5",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-home.png",
+                                "before":  "df6efbf1f43e3597868b45bebc420b214e91518f468b38c886eefafa144c3bf8",
+                                "after":  "df6efbf1f43e3597868b45bebc420b214e91518f468b38c886eefafa144c3bf8",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-laptop.png",
+                                "before":  "66453f5ee1508e1ef02754db99b6fb60fafcf8e7bfcc1f1917e739048e5a2786",
+                                "after":  "66453f5ee1508e1ef02754db99b6fb60fafcf8e7bfcc1f1917e739048e5a2786",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-empty.png",
+                                "before":  "77303c8569f830a4425b7c2fc3e65976abca0b632b70fd14605d5959593ae7f2",
+                                "after":  "77303c8569f830a4425b7c2fc3e65976abca0b632b70fd14605d5959593ae7f2",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-filtered.png",
+                                "before":  "ea42691926462114b9fce90faf9bcdb2176ab265b2cda8cb75604c47f8d753e5",
+                                "after":  "ea42691926462114b9fce90faf9bcdb2176ab265b2cda8cb75604c47f8d753e5",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-gaming.png",
+                                "before":  "32d1253f69bbb1dceb895f1e0b16f5f9cf821270bd9b56a32e5cc889b78f644a",
+                                "after":  "32d1253f69bbb1dceb895f1e0b16f5f9cf821270bd9b56a32e5cc889b78f644a",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-home-full.png",
+                                "before":  "1384f340b402043a897171a5b5b01ed517a9bb48f3a2cc741ee3132d03a80bb4",
+                                "after":  "1384f340b402043a897171a5b5b01ed517a9bb48f3a2cc741ee3132d03a80bb4",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-home.png",
+                                "before":  "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0",
+                                "after":  "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-invalid.png",
+                                "before":  "98dc4da0b01b84318e26acf80954e03ce324b7913e1b4c4b6726f14449293210",
+                                "after":  "98dc4da0b01b84318e26acf80954e03ce324b7913e1b4c4b6726f14449293210",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-laptop.png",
+                                "before":  "cc33716319783bf63690df164c62366c8da1375bedbe3022b853414080c92d94",
+                                "after":  "cc33716319783bf63690df164c62366c8da1375bedbe3022b853414080c92d94",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-noresult.png",
+                                "before":  "995293245a35be8ec353cf690cac1442cbe0cb86eed112590c04525286b27222",
+                                "after":  "995293245a35be8ec353cf690cac1442cbe0cb86eed112590c04525286b27222",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-gaming.png",
+                                "before":  "ab1448674887a44c029d75a630eae8212c838f5eb4ffb081812485e31d46c4e9",
+                                "after":  "ab1448674887a44c029d75a630eae8212c838f5eb4ffb081812485e31d46c4e9",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-home.png",
+                                "before":  "906267383b4656fef55986a50b63a83d3d9e8d84d3500aae9a42e99f2179a700",
+                                "after":  "906267383b4656fef55986a50b63a83d3d9e8d84d3500aae9a42e99f2179a700",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-laptop.png",
+                                "before":  "84f2abfebbdaeb5bd23d6d62a1ad3920b4c0147a0364531013a608b1a23cf9be",
+                                "after":  "84f2abfebbdaeb5bd23d6d62a1ad3920b4c0147a0364531013a608b1a23cf9be",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit-initial.json",
+                                "before":  "467d966e3e69e07ec2fdd31739b73723fa6aff7b5d7e865e9911817e14459f8d",
+                                "after":  "467d966e3e69e07ec2fdd31739b73723fa6aff7b5d7e865e9911817e14459f8d",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit.cjs",
+                                "before":  "8a40ac86e9ad29d2b2e41d98c65953bf435173365f77117f3fdfcff666ee27dd",
+                                "after":  "8a40ac86e9ad29d2b2e41d98c65953bf435173365f77117f3fdfcff666ee27dd",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit.json",
+                                "before":  "e4dcfabccc42fe66e8aacc1e8d0d31fe5b30e02c47d4d0624ebd8a28df9d4c75",
+                                "after":  "e4dcfabccc42fe66e8aacc1e8d0d31fe5b30e02c47d4d0624ebd8a28df9d4c75",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/build.log",
+                                "before":  "2e1195b72a03fc73f92e235748affa769b0c75c8200f3158135b8aad36002b8a",
+                                "after":  "2e1195b72a03fc73f92e235748affa769b0c75c8200f3158135b8aad36002b8a",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/e2e.log",
+                                "before":  "f018473dae5eec8d97ffabf5966a5c1c5c7c6c8259c9f955c3a9804ae8eae4a9",
+                                "after":  "f018473dae5eec8d97ffabf5966a5c1c5c7c6c8259c9f955c3a9804ae8eae4a9",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/lint.log",
+                                "before":  "cfb8f4b6219210e1d2f5b38d834e46c3bf2dd27fcf657107bccae096199e306a",
+                                "after":  "cfb8f4b6219210e1d2f5b38d834e46c3bf2dd27fcf657107bccae096199e306a",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/test.log",
+                                "before":  "5aeb9d633bc4df4fa6654e10c45dccca4d3c4bd29b554d9f7a6466173c0267c1",
+                                "after":  "5aeb9d633bc4df4fa6654e10c45dccca4d3c4bd29b554d9f7a6466173c0267c1",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/typecheck.log",
+                                "before":  "9c1c5e6b8d70a9395ae10356c78c13433e74ac6ecae383f164775dc2d9969454",
+                                "after":  "9c1c5e6b8d70a9395ae10356c78c13433e74ac6ecae383f164775dc2d9969454",
+                                "match":  true
+                            },
+                            {
+                                "path":  "shared-data/categories.json",
+                                "before":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                "after":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                "match":  true
+                            },
+                            {
+                                "path":  "shared-data/data-provenance.csv",
+                                "before":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                "after":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                "match":  true
+                            },
+                            {
+                                "path":  "shared-data/dataset-manifest.json",
+                                "before":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                                "after":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                                "match":  true
+                            },
+                            {
+                                "path":  "shared-data/products.json",
+                                "before":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                "after":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/.last-run.json",
+                                "before":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+                                "after":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/kategori-terdaftar-kosong.png",
+                                "before":  "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c",
+                                "after":  "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/favicon.svg",
+                                "before":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                                "after":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/icons.svg",
+                                "before":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                                "after":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/index.html",
+                                "before":  "695ed73bd9ccfa4b89aec21c7d0cef66be1196d0123b812c0b161b8ee605a95c",
+                                "after":  "695ed73bd9ccfa4b89aec21c7d0cef66be1196d0123b812c0b161b8ee605a95c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/assets/index-B8USMn0T.js",
+                                "before":  "587c72863b37b6f2efcb99be69c5544d64efe8159644f5858cc6d38869485126",
+                                "after":  "587c72863b37b6f2efcb99be69c5544d64efe8159644f5858cc6d38869485126",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/assets/index-Cp8Hy0q8.css",
+                                "before":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                                "after":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/favicon.svg",
+                                "before":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                                "after":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/icons.svg",
+                                "before":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                                "after":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/index.html",
+                                "before":  "8632f575d69846d427535b9239a41d2e2e5995cce086b0ecf388893f82123063",
+                                "after":  "8632f575d69846d427535b9239a41d2e2e5995cce086b0ecf388893f82123063",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/assets/index-CMjzjeKv.js",
+                                "before":  "19607039c280290c3a7a0e2bbb66622f1c902134df60f40ecc4f802ea4c1ee17",
+                                "after":  "19607039c280290c3a7a0e2bbb66622f1c902134df60f40ecc4f802ea4c1ee17",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/assets/index-Cp8Hy0q8.css",
+                                "before":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                                "after":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/favicon.svg",
+                                "before":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                                "after":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/icons.svg",
+                                "before":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                                "after":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/index.html",
+                                "before":  "4c86b482f613eb843e2c341e06e40e4a8571dfbad91ba590c078522143b3f873",
+                                "after":  "4c86b482f613eb843e2c341e06e40e4a8571dfbad91ba590c078522143b3f873",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/assets/index-BMBdHA8c.js",
+                                "before":  "50c7da8fb4af1e82cb30fde5c52d19b3928a24f10ef999fcf76e7502f6fbef73",
+                                "after":  "50c7da8fb4af1e82cb30fde5c52d19b3928a24f10ef999fcf76e7502f6fbef73",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/assets/index-Cp8Hy0q8.css",
+                                "before":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                                "after":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-01-04-10-11-1-9b21e-subkategori-sesuai-registry-desktop/kategori-laptop-kerja.png",
+                                "before":  "9248d4be5455d789f46d9f8a72d9b9a40782ee56b3ec28401a9ea73fe24daa47",
+                                "after":  "9248d4be5455d789f46d9f8a72d9b9a40782ee56b3ec28401a9ea73fe24daa47",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-01-04-10-11-1-9b21e-subkategori-sesuai-registry-smartphone/kategori-laptop-kerja.png",
+                                "before":  "895173c52634b83fe4bcedc22dcba92e055c4699c00043254a605ce20c2dde87",
+                                "after":  "895173c52634b83fe4bcedc22dcba92e055c4699c00043254a605ce20c2dde87",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-01-05-12-13-·-3024a--jalur-dan-promosi-sekunder-desktop/beranda.png",
+                                "before":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                                "after":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-01-05-12-13-·-3024a--jalur-dan-promosi-sekunder-smartphone/beranda.png",
+                                "before":  "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0",
+                                "after":  "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-02-10-·-Enter-dcf75-l-serta-prioritas-yang-sama-desktop/hasil-pencarian.png",
+                                "before":  "1deafa6cfb9c56d9c303b7ebc5dc69e480fbfa427db98fdeef8569ca56f3d482",
+                                "after":  "1deafa6cfb9c56d9c303b7ebc5dc69e480fbfa427db98fdeef8569ca56f3d482",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-02-10-·-Enter-dcf75-l-serta-prioritas-yang-sama-smartphone/hasil-pencarian.png",
+                                "before":  "cd5c7b58170b13535ca88e8e963a582197395525d3f4766cead0808c776b60bb",
+                                "after":  "cd5c7b58170b13535ca88e8e963a582197395525d3f4766cead0808c776b60bb",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-03-12-13-·-Va-b137f--dan-pemulihan-hasil-kosong-desktop/pencarian-kosong.png",
+                                "before":  "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe",
+                                "after":  "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-03-12-13-·-Va-b137f--dan-pemulihan-hasil-kosong-smartphone/pencarian-kosong.png",
+                                "before":  "af56b51a1f201fc88db45f7fd16ecfff631886523b76e5c879bf1576937daaa8",
+                                "after":  "af56b51a1f201fc88db45f7fd16ecfff631886523b76e5c879bf1576937daaa8",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--desktop/kategori-filter-aktif.png",
+                                "before":  "6f54b2602e4494c0989a63cad1e462e3aa469cd8c243fb9594aa4843a19e2766",
+                                "after":  "6f54b2602e4494c0989a63cad1e462e3aa469cd8c243fb9594aa4843a19e2766",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--desktop/kategori-filter-kosong.png",
+                                "before":  "d3856f55bf0c32ac618fa5cbe85079ccadcda98a7e161e96c97885fed960bb3c",
+                                "after":  "d3856f55bf0c32ac618fa5cbe85079ccadcda98a7e161e96c97885fed960bb3c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--desktop/kategori-harga-invalid.png",
+                                "before":  "832bf2317c34c777a1dd7644773c1cf243e91997178c2890fc1ff695de179de7",
+                                "after":  "832bf2317c34c777a1dd7644773c1cf243e91997178c2890fc1ff695de179de7",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--smartphone/kategori-filter-aktif.png",
+                                "before":  "45d6018ca6b32c7335d6f33b27bbe180e5b205ef1c283280602ccd80db71ee4e",
+                                "after":  "45d6018ca6b32c7335d6f33b27bbe180e5b205ef1c283280602ccd80db71ee4e",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--smartphone/kategori-filter-kosong.png",
+                                "before":  "5f18f37001e648e11004cac9bb3f5702a1c086f8d8ee88a4f78f503261d16fa5",
+                                "after":  "5f18f37001e648e11004cac9bb3f5702a1c086f8d8ee88a4f78f503261d16fa5",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--smartphone/kategori-harga-invalid.png",
+                                "before":  "1188af9b2eb00765981a4faea7ab5a94b2fdc0ab4fdbc03085be3bc049d0e3ae",
+                                "after":  "1188af9b2eb00765981a4faea7ab5a94b2fdc0ab4fdbc03085be3bc049d0e3ae",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--desktop/search-filter-aktif.png",
+                                "before":  "aba7cec52b101f3d0881d878d396f061d3a49b836c71038856dbcf1e0be45dca",
+                                "after":  "aba7cec52b101f3d0881d878d396f061d3a49b836c71038856dbcf1e0be45dca",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--desktop/search-filter-kosong.png",
+                                "before":  "7dd4c6e5a506cdb6ed8eb1065694fa30233d72dcf323d1e66ce2f75f3701c72e",
+                                "after":  "7dd4c6e5a506cdb6ed8eb1065694fa30233d72dcf323d1e66ce2f75f3701c72e",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--desktop/search-harga-invalid.png",
+                                "before":  "cb32ccb73f8ee42e65a95a6e32be148cd492c882538cb178c177577ff06ce752",
+                                "after":  "cb32ccb73f8ee42e65a95a6e32be148cd492c882538cb178c177577ff06ce752",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--smartphone/search-filter-aktif.png",
+                                "before":  "9d9cc149f1d93b4dc4767ced6da1175575426d16e3370cab7665bef62ef0dcca",
+                                "after":  "9d9cc149f1d93b4dc4767ced6da1175575426d16e3370cab7665bef62ef0dcca",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--smartphone/search-filter-kosong.png",
+                                "before":  "68ea16d6a9b15535ab69ea16a05558013d42d26b7a7669e8e40d668b99ec1fc3",
+                                "after":  "68ea16d6a9b15535ab69ea16a05558013d42d26b7a7669e8e40d668b99ec1fc3",
+                                "match":  true
+                            },
+                            {
+                                "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--smartphone/search-harga-invalid.png",
+                                "before":  "6623b1ec959a46ba76ab8e96e8315d4fd589befec74495fd3bd225d7fa75feeb",
+                                "after":  "6623b1ec959a46ba76ab8e96e8315d4fd589befec74495fd3bd225d7fa75feeb",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/PRD.md",
+                                "before":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                                "after":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/AGENTS.md",
+                                "before":  "a48cc060f9016194054567d6ad783748e7f01ddea60585719eb3555903880f4d",
+                                "after":  "a48cc060f9016194054567d6ad783748e7f01ddea60585719eb3555903880f4d",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/UX-SPEC.md",
+                                "before":  "79b46bc57c6d195753b7a016bea5c3a0bed37f338e30b4d937b9da71404d1308",
+                                "after":  "79b46bc57c6d195753b7a016bea5c3a0bed37f338e30b4d937b9da71404d1308",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/DESIGN-SYSTEM.md",
+                                "before":  "4ccd3c57209bf1bfc294cfdf30f80daddbc5c43de1d59018cf3d6f116d781098",
+                                "after":  "4ccd3c57209bf1bfc294cfdf30f80daddbc5c43de1d59018cf3d6f116d781098",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/INTERACTION.md",
+                                "before":  "ab1f4d29a35b6a1d480beba701924bceab0173c726ddc58b7a211b4d3cd0ccbf",
+                                "after":  "ab1f4d29a35b6a1d480beba701924bceab0173c726ddc58b7a211b4d3cd0ccbf",
+                                "match":  true
+                            },
+                            {
+                                "path":  "docs/ACCEPTANCE-CRITERIA.md",
+                                "before":  "6be3fdb028122f5c8c1f22de40f2c9a82f315128002ebc0ddc6746776e2a46e0",
+                                "after":  "6be3fdb028122f5c8c1f22de40f2c9a82f315128002ebc0ddc6746776e2a46e0",
+                                "match":  true
+                            }
+                        ],
+    "frozen_manifest":  [
+                            {
+                                "path":  "shared-data/products.json",
+                                "expected":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                "actual":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                "match":  true
+                            },
+                            {
+                                "path":  "shared-data/categories.json",
+                                "expected":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                "actual":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                "match":  true
+                            },
+                            {
+                                "path":  "shared-data/data-provenance.csv",
+                                "expected":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                "actual":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                "match":  true
+                            }
+                        ],
+    "comparison_with_experiment_a":  [
+                                         {
+                                             "path":  "docs/PRD.md",
+                                             "a":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                                             "b":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                                             "match":  true
+                                         },
+                                         {
+                                             "path":  "shared-data/products.json",
+                                             "a":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                             "b":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                             "match":  true
+                                         },
+                                         {
+                                             "path":  "shared-data/categories.json",
+                                             "a":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                             "b":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                             "match":  true
+                                         },
+                                         {
+                                             "path":  "shared-data/data-provenance.csv",
+                                             "a":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                             "b":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                             "match":  true
+                                         },
+                                         {
+                                             "path":  "shared-data/dataset-manifest.json",
+                                             "a":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                                             "b":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                                             "match":  true
+                                         }
+                                     ],
+    "starting_source_and_metadata":  [
+                                         {
+                                             "path":  "src/App.css",
+                                             "sha256":  "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c"
+                                         },
+                                         {
+                                             "path":  "src/App.tsx",
+                                             "sha256":  "1dd6235d59fb18a31436bd51253fc9635a38b487bedd0ff4c84d3a99ea89d2f8"
+                                         },
+                                         {
+                                             "path":  "src/index.css",
+                                             "sha256":  "3e408ca9981bd36aeba0c9b0178813bddd824fa64eb900e8f6e67fcf4a4bac45"
+                                         },
+                                         {
+                                             "path":  "src/main.tsx",
+                                             "sha256":  "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2"
+                                         },
+                                         {
+                                             "path":  "src/app/history.ts",
+                                             "sha256":  "8841a4396aab6276f0b329ed6e0f9ca037b9ce34728eb68cccf0fc26b8b012de"
+                                         },
+                                         {
+                                             "path":  "src/assets/hero.png",
+                                             "sha256":  "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c"
+                                         },
+                                         {
+                                             "path":  "src/assets/react.svg",
+                                             "sha256":  "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5"
+                                         },
+                                         {
+                                             "path":  "src/assets/vite.svg",
+                                             "sha256":  "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f"
+                                         },
+                                         {
+                                             "path":  "src/data/catalog.ts",
+                                             "sha256":  "d11070c2741e4ffd65c3fa2e8afe5a20ae3ce09b4cd91bc51e2612f74002d12f"
+                                         },
+                                         {
+                                             "path":  "src/data/discoveryCatalog.ts",
+                                             "sha256":  "5f87a829a1f818574882c7ccd00acac2575fc49b9081236763d6d0722d3ea263"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/categoryIcons.ts",
+                                             "sha256":  "6882d8b8c797f11be8587e5ec063bd822db30bce28a881325846f2c7bd72b2e8"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/CategoryNav.tsx",
+                                             "sha256":  "ee89ee153c26bb50f7c4bd7b3a66832fb9fee74ed127b7053ff27894ce49148f"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/filterControls.ts",
+                                             "sha256":  "55214fcc82c3a5b1c24aa60938f0535607af067c6071967c42500108661b4501"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/FilterPanel.tsx",
+                                             "sha256":  "3804c18faab71c5103327b41fb2a5bc79b46b44c7af346ef6b67b40e6c95d1b9"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/ProductCard.tsx",
+                                             "sha256":  "39419ee51a9146f233ca12de192638493ced4a8321fc4c479655f9d8e9460a21"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/ProductListing.tsx",
+                                             "sha256":  "aeeb8fed39551b73a94910ffd75c472a9d4961265e86d3b3011cbcd17420bc53"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/components/SearchForm.tsx",
+                                             "sha256":  "162c4eea903938d48dc651072d25be933b919adb973a5592a8e9cd09271f492c"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/model/catalog.test.ts",
+                                             "sha256":  "96a09200961437053a86e4520d2bbd22232d19218aa744912f2db28c8fbd4c8d"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/model/catalog.ts",
+                                             "sha256":  "4aeda24827aadf3df0ba77cf0e0b1a647b12f0dab21d29b5682ef2edd426f5d4"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/model/filters.test.ts",
+                                             "sha256":  "a2213278e8208df2e9717493857e30faaeb0d83ebe388edaf6a7b92a67f81cd9"
+                                         },
+                                         {
+                                             "path":  "src/features/discovery/model/filters.ts",
+                                             "sha256":  "5c545656af1a3af9bb6045acc57f4314b15be1e304442d733d63d224f8c2adcc"
+                                         },
+                                         {
+                                             "path":  "src/pages/DiscoveryPage.tsx",
+                                             "sha256":  "a951cc0916a782cb0d00b36c49edd354d83535ed2c57046b6ff76288717c7187"
+                                         },
+                                         {
+                                             "path":  "src/pages/HomePage.tsx",
+                                             "sha256":  "e8f45b64920b11b56ce409ebabf57314c38fc9e7d9444d4d0ce6ab40ce6ecc16"
+                                         },
+                                         {
+                                             "path":  "tests/catalog-variants.spec.ts",
+                                             "sha256":  "b24174992e17274a7cc62c29fe245c0ecd816b43492d21e5c1d6491fafcc4696"
+                                         },
+                                         {
+                                             "path":  "tests/design.spec.ts",
+                                             "sha256":  "a4457a79e511d80904302c181629545193bfeb3eb4943b1fa47ec7b524d0d718"
+                                         },
+                                         {
+                                             "path":  "tests/discovery.spec.ts",
+                                             "sha256":  "96eabe25fc4b43b4944c9288b555992a69411153287e84b1b44c995a22fb8019"
+                                         },
+                                         {
+                                             "path":  "tests/fixtures.ts",
+                                             "sha256":  "9cf341e7459798791aef9b2cc44aa9f17fc5cce4db6692277f0b418db9c19402"
+                                         },
+                                         {
+                                             "path":  "public/favicon.svg",
+                                             "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66"
+                                         },
+                                         {
+                                             "path":  "public/icons.svg",
+                                             "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a"
+                                         },
+                                         {
+                                             "path":  "package.json",
+                                             "sha256":  "38db72565b502b57134afbeefa1119c27656ce71c2fd2c5b482d459bb89ea9f0"
+                                         },
+                                         {
+                                             "path":  "package-lock.json",
+                                             "sha256":  "6dbce4904349c5fb1c89f94f2ebf0c69be9500987e1915253e4f76f6b4d70ca0"
+                                         },
+                                         {
+                                             "path":  "playwright.config.ts",
+                                             "sha256":  "49dd9d19857c72708e6e2d137a45b0a4d8f79aa5d005bc8d2d04bb20b7f91de0"
+                                         },
+                                         {
+                                             "path":  "README.md",
+                                             "sha256":  "0862a546d9348be03a00f0786919f0e5564640b2af97da90467574da58bebb5b"
+                                         },
+                                         {
+                                             "path":  "CHANGELOG.md",
+                                             "sha256":  "eec54e18296bc8b39b2cb873c1e5f5191e2c579b3fa99c5a3bc71c14effc1437"
+                                         },
+                                         {
+                                             "path":  ".gitignore",
+                                             "sha256":  "d8cb89b46d4368107c42cf0647dbb9c50a77434bc7b41be264a4ace9b0012571"
+                                         }
+                                     ],
+    "final_version_fields":  [
+                                 "0.2.0",
+                                 "0.2.0",
+                                 "0.2.0"
+                             ],
+    "preexisting_private_untracked_count":  2,
+    "changed_project_files":  [
+                                  {
+                                      "status":  " M",
+                                      "path":  ".gitignore"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "CHANGELOG.md"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "README.md"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "eslint.config.js"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "package-lock.json"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "package.json"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "playwright.config.ts"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/App.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/features/discovery/components/CategoryNav.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/features/discovery/components/ProductCard.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/features/discovery/components/ProductListing.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/features/discovery/components/SearchForm.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/index.css"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/pages/DiscoveryPage.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "src/pages/HomePage.tsx"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "tests/discovery.spec.ts"
+                                  },
+                                  {
+                                      "status":  " M",
+                                      "path":  "tests/fixtures.ts"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/ASSET-REVIEW.md"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/DESIGN-DECISIONS.md"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/EVALUATION-METRICS.md"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/REPORT.md"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/browser-audit.json"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/evidence-index.md"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/integrity.json"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-gaming.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-home.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-laptop.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1024x768-noresult.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-category-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-category-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-category-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-fixture-kategori-kosong.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-gaming.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-home-full.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-home.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-laptop.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1440x900-noresult.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-gaming.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-home.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-laptop.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/1920x1080-noresult.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-gaming.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-home.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-laptop.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/360x800-noresult.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-category-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-category-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-category-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-gaming.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-home-full.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-home.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-laptop.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/390x844-noresult.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-empty.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-filtered.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-gaming.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-home.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-invalid.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-laptop.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "docs/b1-evidence/screenshots/768x1024-noresult.png"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/cable-a-c.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/cable-ac.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/cable-c-c.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/cable-neutral.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/gaming-large.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/gaming-standard.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/ssd-m2.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/ssd-sata.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/stand-arm.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/stand-folding.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/work-compact.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/work-full.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/work-slim.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "public/assets/b1/workbench.webp"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "src/app/SiteHeader.tsx"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "src/data/b1-product-media.json"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "src/features/discovery/components/CategoryContextNav.tsx"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "src/features/discovery/model/productMedia.test.ts"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "src/features/discovery/model/productMedia.ts"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "tests/b1-browser-audit.cjs"
+                                  },
+                                  {
+                                      "status":  "??",
+                                      "path":  "tests/b1-storefront.spec.ts"
+                                  }
+                              ],
+    "change_counts":  {
+                          "modified":  17,
+                          "added":  80,
+                          "deleted":  0
+                      }
+}

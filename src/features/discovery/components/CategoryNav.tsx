@@ -12,13 +12,13 @@ export function CategoryNav({ categories, initialOpen, onOpen }: {
   const [open, setOpen] = useState(initialOpen)
 
   return (
-    <nav className="panel category-panel" aria-labelledby="category-title">
+    <nav className="category-panel" aria-labelledby="category-title">
       <h2 id="category-title">Jelajahi kategori</h2>
       <ul className="category-groups">
         {categories.map((parent) => {
           const expanded = open === parent.id
           const base = `/kategori/${encodeURIComponent(parent.id)}`
-          const content = <><span className="category-icon"><DiscoveryIcon id={parent.id} size={20} /></span><span>{parent.label}</span></>
+          const content = <><span className="category-icon"><DiscoveryIcon id={parent.id} size={32} /></span><span>{parent.label}</span></>
 
           return (
             <li key={parent.id} className="category-group">

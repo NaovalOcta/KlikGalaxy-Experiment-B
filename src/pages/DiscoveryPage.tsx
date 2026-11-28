@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useLocation, useNavigate, useParams } from 'react-router'
 import type { EntryMemory, EntryState } from '../app/history'
 import { catalog } from '../data/discoveryCatalog'
+import { CategoryContextNav } from '../features/discovery/components/CategoryContextNav'
 import type { ListingContext } from '../features/discovery/components/ProductListing'
 import { ProductListing } from '../features/discovery/components/ProductListing'
 import type { FilterCriteria } from '../features/discovery/model/filters'
@@ -44,6 +45,8 @@ export function DiscoveryPage({ kind, memory, entryId }: {
 
   return <ProductListing
     context={context} base={base} applied={applied ?? {}} brands={brands}
+    categoryNav={category && <CategoryContextNav parent={category.parent} child={category.child}
+      alternatives={base.length ? [] : catalog.categories} />}
     memory={memory} invalidFilters={invalid || !!state?.invalidFilters} onApply={apply}
     onQuery={(q) => { void navigate({ pathname: '/search', search: new URLSearchParams({ q }).toString() }) }}
   />

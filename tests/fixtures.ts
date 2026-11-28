@@ -45,7 +45,7 @@ export const test = base.extend<{ openBuild: void }>({
   openBuild: [async ({ page, baseURL }, use) => {
     const errors: string[] = []
     page.on('pageerror', (error) => errors.push(error.message))
-    const offOrigin = await mountBuild(page, baseURL!, 'dist')
+    const offOrigin = await mountBuild(page, baseURL!, process.env.KLIKGALAXY_BUILD_DIR ?? 'dist')
     await use()
     expect(errors).toEqual([])
     expect(offOrigin, 'All application assets and data should come from the local build').toEqual([])
