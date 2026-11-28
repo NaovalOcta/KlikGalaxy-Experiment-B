@@ -1,0 +1,96 @@
+{"path":"docs/PRD.md","aSHA256":"8567F2139FB050D5B5E1787E1E95B73C6261EB25A2661F5E0C0E2600065D0762","bSHA256":"8567F2139FB050D5B5E1787E1E95B73C6261EB25A2661F5E0C0E2600065D0762","rawEqual":true,"a0Tree":"100644 blob a0527d604d280cf5a73b24456179a5344858e248\tdocs/PRD.md","b0Tree":"100644 blob a0527d604d280cf5a73b24456179a5344858e248\tdocs/PRD.md"}
+{"path":"shared-data/categories.json","aSHA256":"1684EA6059F55D5A4ED6BAF63F11C293A5213BADFA3B4F7C6452AA0DC535F330","bSHA256":"1684EA6059F55D5A4ED6BAF63F11C293A5213BADFA3B4F7C6452AA0DC535F330","rawEqual":true,"a0Tree":"100644 blob 7ae42df98f478ff0b183791d276cb54815ddfb0e\tshared-data/categories.json","b0Tree":"100644 blob 7ae42df98f478ff0b183791d276cb54815ddfb0e\tshared-data/categories.json"}
+{"path":"shared-data/products.json","aSHA256":"E07484B39E67E804CB2759F25404C86BA0418668284BD6388B29E555522B8B6C","bSHA256":"E07484B39E67E804CB2759F25404C86BA0418668284BD6388B29E555522B8B6C","rawEqual":true,"a0Tree":"100644 blob 3f34b31de9b36d0b2895910bc8bbaf7472aff479\tshared-data/products.json","b0Tree":"100644 blob 3f34b31de9b36d0b2895910bc8bbaf7472aff479\tshared-data/products.json"}
+{"path":"shared-data/data-provenance.csv","aSHA256":"08E9AEDBCBE080BD5B0EAF4D371D2CBB8CF3F4253C9C9A043222F103DD6D9E59","bSHA256":"08E9AEDBCBE080BD5B0EAF4D371D2CBB8CF3F4253C9C9A043222F103DD6D9E59","rawEqual":true,"a0Tree":"100644 blob 459a6e84d7057b4259a34a2d5c9c56ff082e5c02\tshared-data/data-provenance.csv","b0Tree":"100644 blob 459a6e84d7057b4259a34a2d5c9c56ff082e5c02\tshared-data/data-provenance.csv"}
+{"path":"shared-data/dataset-manifest.json","aSHA256":"544E1E9F51AB161221B3F5C8A981958A78FD6AF4663E5204795537A7F94B6B47","bSHA256":"544E1E9F51AB161221B3F5C8A981958A78FD6AF4663E5204795537A7F94B6B47","rawEqual":true,"a0Tree":"100644 blob 08cb33c8e824b47e3236d033ed54f598739aa9aa\tshared-data/dataset-manifest.json","b0Tree":"100644 blob 08cb33c8e824b47e3236d033ed54f598739aa9aa\tshared-data/dataset-manifest.json"}
+
+{
+  "name": "klikgalaxy-starter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.77.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "eslint": "^10.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.7",
+    "globals": "^17.13.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.1",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.1"
+  }
+}
+{
+  "name": "klikgalaxy-starter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.77.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "eslint": "^10.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.7",
+    "globals": "^17.13.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.1",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.1"
+  }
+}
+8cd468c68b061cfb898102488b0f8471b41a8e15 2026-11-22T19:53:47+07:00 feat: implementasi penelusuran katalog KlikGalaxy
+393b767ebc6afe15ef6c711fe16c4574d1033ca0 2026-11-27T17:14:56+07:00 feat(discovery): introduce the A2 category-first storefront
+354e2594c18f52db6711cfd12033d278e1408cc5 2026-11-28T11:21:44+07:00 release(production): integrate KlikGalaxy Experiment A v0.3.0
+InputObject                                                                      SideIndicator
+-----------                                                                      -------------
+100644 blob d2ceee9e4fb02afc5e5ac08489766655a7df9165	docs/ACCEPTANCE-CRITERIA.md =>           
+100644 blob a91262632dead2369d5aa8994227602df33df760	docs/AGENTS.md              =>           
+100644 blob 6cd089041191ea0ffa8f45290c0cbf676d854767	docs/DESIGN-SYSTEM.md       =>           
+100644 blob 39f5e242e43dc2ea7089a66294fd04eadafa4e69	docs/INTERACTION.md         =>           
+100644 blob c9c992b4d9d81e890a8243515f8cd53b15e9e7e9	docs/UX-SPEC.md             =>           
+
+
+
+Lampiran one-shot A0/B0, SHA-256 mentah identik
+A0: AA0503BE45A98A32A9A4C333337579B72BDA78B1873FC40184CEC886D20CF7AE
+B0: AA0503BE45A98A32A9A4C333337579B72BDA78B1873FC40184CEC886D20CF7AE
+Lampiran §4 menetapkan kebijakan common tool/skills untuk tiap eksekusi.
+Lima spesifikasi tambahan sudah berada pada starter B dan diakses secara eksplisit pada one-shot B0.

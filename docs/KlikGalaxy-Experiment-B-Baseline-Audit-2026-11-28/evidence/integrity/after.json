@@ -1,0 +1,548 @@
+﻿{
+    "at":  "2026-11-28T13:33:49.8989844+07:00",
+    "root":  "D:/Apps/Projects/klikgalaxy-experiment-b",
+    "head":  "17a81d23cddfeddff663426c397f18abf1f6a408",
+    "branch":  "development",
+    "status":  [
+                   "## development...origin/development",
+                   " M README.md",
+                   "?? CHANGELOG.md"
+               ],
+    "index":  [
+                  "100644 ade41832307d0abe4bfe72330224b002c1a32a44 0\t.gitignore",
+                  "100644 79b95f4288a157db23da28ddc9a84abedbb51630 0\tREADME.md",
+                  "100644 d2ceee9e4fb02afc5e5ac08489766655a7df9165 0\tdocs/ACCEPTANCE-CRITERIA.md",
+                  "100644 a91262632dead2369d5aa8994227602df33df760 0\tdocs/AGENTS.md",
+                  "100644 6cd089041191ea0ffa8f45290c0cbf676d854767 0\tdocs/DESIGN-SYSTEM.md",
+                  "100644 39f5e242e43dc2ea7089a66294fd04eadafa4e69 0\tdocs/INTERACTION.md",
+                  "100644 a0527d604d280cf5a73b24456179a5344858e248 0\tdocs/PRD.md",
+                  "100644 c9c992b4d9d81e890a8243515f8cd53b15e9e7e9 0\tdocs/UX-SPEC.md",
+                  "100644 6f33240713f6c3fb09c5ec37ef6a48fb8e3d6451 0\teslint.config.js",
+                  "100644 57607e98355c453a372da51390f968ab20e8743f 0\tindex.html",
+                  "100644 a6cdbfd3fda06d9addb90c65c8a531aab1320b88 0\tpackage-lock.json",
+                  "100644 17c7ef7dceeb1e5e68d8a62f5120fb2df6fb856b 0\tpackage.json",
+                  "100644 a82d57389d015f34ba6a1da23081e6e4e5af3aa3 0\tplaywright.config.ts",
+                  "100644 6893eb13237060adc0c968a690149a49faa2d7d3 0\tpublic/favicon.svg",
+                  "100644 e9522193d9f796a9748e9ad8c952a5df73c87db9 0\tpublic/icons.svg",
+                  "100644 7ae42df98f478ff0b183791d276cb54815ddfb0e 0\tshared-data/categories.json",
+                  "100644 459a6e84d7057b4259a34a2d5c9c56ff082e5c02 0\tshared-data/data-provenance.csv",
+                  "100644 08cb33c8e824b47e3236d033ed54f598739aa9aa 0\tshared-data/dataset-manifest.json",
+                  "100644 3f34b31de9b36d0b2895910bc8bbaf7472aff479 0\tshared-data/products.json",
+                  "100644 f90339d8f765fa2c69d9a341959a8ddb9fff5720 0\tsrc/App.css",
+                  "100644 2838c5424d97426ee6ed859dc0b65ddfd55b11b4 0\tsrc/App.tsx",
+                  "100644 2a5e80bd254d0aed5a187ad00f2211265d02a65e 0\tsrc/app/history.ts",
+                  "100644 02251f4b956c55af2d76fd0788124d7eee2b45eb 0\tsrc/assets/hero.png",
+                  "100644 6c87de9bb3358469122cc991d5cf578927246184 0\tsrc/assets/react.svg",
+                  "100644 5101b674df391399da71c767aa5c976426c9dc7a 0\tsrc/assets/vite.svg",
+                  "100644 d59de59fd99a83ca34ab3afd8e4c97dffd3b176a 0\tsrc/data/catalog.ts",
+                  "100644 713c0b958452740612301db94298f683f718deba 0\tsrc/data/discoveryCatalog.ts",
+                  "100644 260e7f3192298219b4fdcf6d25637bf17344c087 0\tsrc/features/discovery/components/CategoryNav.tsx",
+                  "100644 1fc332b110807a4166153dba88c33a089f0e5264 0\tsrc/features/discovery/components/FilterPanel.tsx",
+                  "100644 a129e24b992da788a1135fd8bb2877bf47457c2f 0\tsrc/features/discovery/components/ProductCard.tsx",
+                  "100644 40ab7cb017f967ccdf6859ee55f5ac595ce51706 0\tsrc/features/discovery/components/ProductListing.tsx",
+                  "100644 1f3ac715162c566e310fa90ff22a3f311360e68d 0\tsrc/features/discovery/components/SearchForm.tsx",
+                  "100644 2b9b6fe165ad8b455ee6b14486123eb9eb92d14f 0\tsrc/features/discovery/components/categoryIcons.ts",
+                  "100644 7854f5ece6895d1180dc1de450263b25628c5e99 0\tsrc/features/discovery/components/filterControls.ts",
+                  "100644 aab5af3c0175d4cbd72a720fe70bbdcd5220e6b5 0\tsrc/features/discovery/model/catalog.test.ts",
+                  "100644 5ee71f88854a47ba5e845f43d24e2ddd90dacbcf 0\tsrc/features/discovery/model/catalog.ts",
+                  "100644 a4ae5aae6657e3a4e19568f3f81c5a4e81cf3492 0\tsrc/features/discovery/model/filters.test.ts",
+                  "100644 6e01fcfff5d805978322cd70b0f594661109f58d 0\tsrc/features/discovery/model/filters.ts",
+                  "100644 72b4d606802fc975d1bafe76c3f33dc6e87a7e4d 0\tsrc/index.css",
+                  "100644 bef5202a32cbd0632c43de40f6e908532903fd42 0\tsrc/main.tsx",
+                  "100644 c33119c29c640e3a105cf922288dd17f834eddbc 0\tsrc/pages/DiscoveryPage.tsx",
+                  "100644 1798f7ecb2a22c3d4c7264078a601cf48c26dba3 0\tsrc/pages/HomePage.tsx",
+                  "100644 c1a9218e62938410c7e8a79a25cc403c7f346d0d 0\ttests/catalog-variants.spec.ts",
+                  "100644 a19daef58f70f76f332affa6bb366969772b233c 0\ttests/design.spec.ts",
+                  "100644 6031868713c2f1c185d97059082309d5dce538ea 0\ttests/discovery.spec.ts",
+                  "100644 16ddf5c8713c56d33280734216f18847166c7f92 0\ttests/fixtures.ts",
+                  "100644 f8322458496e43edbb30178083a0a646f8768dbd 0\ttsconfig.app.json",
+                  "100644 1ffef600d959ec9e396d5a260bd3f5b927b2cef8 0\ttsconfig.json",
+                  "100644 9699817ddc1e10f3b982e50f9d448fe73b9aa796 0\ttsconfig.node.json",
+                  "100644 0616e595997fce594fc93c88e54c7668b22e8962 0\tvite.config.ts"
+              ],
+    "unstaged":  [
+                     "M\tREADME.md"
+                 ],
+    "staged":  [
+
+               ],
+    "refs":  [
+                 "refs/codex/turn-diffs/checkpoints/111232ec1924f7f69feb1df050deeb0e/567498b58654a01e4f97a11fc97810c1/1795353309444/dea5faf1-501d-4920-9fa6-fe17c5a7748e 0a774c3349401a78980b84d7343dfcd4f6e57e2e",
+                 "refs/codex/turn-diffs/checkpoints/6f851a09d1335307ca2ccec157879876/95fddd34b200f49766528e93f67e5e93/1795404668794/0df02374-883f-4883-8224-b007c7d7734f 2dead9ad7f1d7d957aee808c146da72789c38082",
+                 "refs/codex/turn-diffs/checkpoints/886d56683fffff59cd7b1b303b00a2ac/1a12a5730391cf05120219c70660320a/1795353707117/000f67be-5340-4729-913e-17ca455474bb 0a774c3349401a78980b84d7343dfcd4f6e57e2e",
+                 "refs/heads/development 17a81d23cddfeddff663426c397f18abf1f6a408",
+                 "refs/heads/main 249557be87327b26d32528607d6a64ae283154ea",
+                 "refs/remotes/origin/HEAD 249557be87327b26d32528607d6a64ae283154ea",
+                 "refs/remotes/origin/development 17a81d23cddfeddff663426c397f18abf1f6a408",
+                 "refs/remotes/origin/main 249557be87327b26d32528607d6a64ae283154ea"
+             ],
+    "trackedCount":  50,
+    "historicalEvidenceCount":  37,
+    "files":  [
+                  {
+                      "path":  ".gitignore",
+                      "sha256":  "d8cb89b46d4368107c42cf0647dbb9c50a77434bc7b41be264a4ace9b0012571",
+                      "bytes":  284
+                  },
+                  {
+                      "path":  "CHANGELOG.md",
+                      "sha256":  "d7cdbdb42e4b7f90045f0bf35ecf7864d0495707fe45417b2cee94dabd71453b",
+                      "bytes":  4174
+                  },
+                  {
+                      "path":  "dist/assets/index-BeuiKk-n.js",
+                      "sha256":  "a9691bc00232e6f53ae75c202926911dfffd3581d7610472317c54329e976f38",
+                      "bytes":  426011
+                  },
+                  {
+                      "path":  "dist/assets/index-Cp8Hy0q8.css",
+                      "sha256":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                      "bytes":  28148
+                  },
+                  {
+                      "path":  "dist/favicon.svg",
+                      "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                      "bytes":  9522
+                  },
+                  {
+                      "path":  "dist/icons.svg",
+                      "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                      "bytes":  5031
+                  },
+                  {
+                      "path":  "dist/index.html",
+                      "sha256":  "f1a3d185b26d151dd045b6ff3b5ac59ad1172722f0a727a7c4425f0ed855807e",
+                      "bytes":  395
+                  },
+                  {
+                      "path":  "docs/ACCEPTANCE-CRITERIA.md",
+                      "sha256":  "630fe69c70416569f1839001aa1baf127e2192b86a314a30c7be15c8f66202fa",
+                      "bytes":  17995
+                  },
+                  {
+                      "path":  "docs/AGENTS.md",
+                      "sha256":  "7f4bc9980fb4309c55cdfa912d1e7f9bac438ffc3d5e70789833d2988644b227",
+                      "bytes":  14599
+                  },
+                  {
+                      "path":  "docs/DESIGN-SYSTEM.md",
+                      "sha256":  "db297217017e8d7236d32ed7bae8738cb149211297d5ad3115a87b844441cbfd",
+                      "bytes":  15903
+                  },
+                  {
+                      "path":  "docs/INTERACTION.md",
+                      "sha256":  "18957de282651a9fa4028c1ce5639d14000ea4fac325c19ad37100bb1852dedb",
+                      "bytes":  18392
+                  },
+                  {
+                      "path":  "docs/PRD.md",
+                      "sha256":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                      "bytes":  23559
+                  },
+                  {
+                      "path":  "docs/UX-SPEC.md",
+                      "sha256":  "300f26aad99550f31ba8fcec8fb1c2ee071e97100c2a52624bca2a9eaa21979c",
+                      "bytes":  20212
+                  },
+                  {
+                      "path":  "eslint.config.js",
+                      "sha256":  "c0bcaefc0a164b07424a3c944aa4bf59d165690ba7d32361aeb7ac66b1b0f6fb",
+                      "bytes":  628
+                  },
+                  {
+                      "path":  "index.html",
+                      "sha256":  "f1a21e8e1ecce46ff77dde4345c889c49da17f35e1a6512e0fa91ed715e2e747",
+                      "bytes":  297
+                  },
+                  {
+                      "path":  "package.json",
+                      "sha256":  "38db72565b502b57134afbeefa1119c27656ce71c2fd2c5b482d459bb89ea9f0",
+                      "bytes":  996
+                  },
+                  {
+                      "path":  "package-lock.json",
+                      "sha256":  "6dbce4904349c5fb1c89f94f2ebf0c69be9500987e1915253e4f76f6b4d70ca0",
+                      "bytes":  124792
+                  },
+                  {
+                      "path":  "playwright.config.ts",
+                      "sha256":  "49dd9d19857c72708e6e2d137a45b0a4d8f79aa5d005bc8d2d04bb20b7f91de0",
+                      "bytes":  667
+                  },
+                  {
+                      "path":  "public/favicon.svg",
+                      "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                      "bytes":  9522
+                  },
+                  {
+                      "path":  "public/icons.svg",
+                      "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                      "bytes":  5031
+                  },
+                  {
+                      "path":  "README.md",
+                      "sha256":  "2822e507d73c88fe0b2522c3cb9796e405333bfde9ae3a0dfb550b212f13116d",
+                      "bytes":  16975
+                  },
+                  {
+                      "path":  "shared-data/categories.json",
+                      "sha256":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                      "bytes":  2624
+                  },
+                  {
+                      "path":  "shared-data/data-provenance.csv",
+                      "sha256":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                      "bytes":  82949
+                  },
+                  {
+                      "path":  "shared-data/dataset-manifest.json",
+                      "sha256":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                      "bytes":  2345
+                  },
+                  {
+                      "path":  "shared-data/products.json",
+                      "sha256":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                      "bytes":  165974
+                  },
+                  {
+                      "path":  "src/App.css",
+                      "sha256":  "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+                      "bytes":  2891
+                  },
+                  {
+                      "path":  "src/App.tsx",
+                      "sha256":  "1dd6235d59fb18a31436bd51253fc9635a38b487bedd0ff4c84d3a99ea89d2f8",
+                      "bytes":  3534
+                  },
+                  {
+                      "path":  "src/app/history.ts",
+                      "sha256":  "8841a4396aab6276f0b329ed6e0f9ca037b9ce34728eb68cccf0fc26b8b012de",
+                      "bytes":  765
+                  },
+                  {
+                      "path":  "src/assets/hero.png",
+                      "sha256":  "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+                      "bytes":  13057
+                  },
+                  {
+                      "path":  "src/assets/react.svg",
+                      "sha256":  "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+                      "bytes":  4126
+                  },
+                  {
+                      "path":  "src/assets/vite.svg",
+                      "sha256":  "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+                      "bytes":  8709
+                  },
+                  {
+                      "path":  "src/data/catalog.ts",
+                      "sha256":  "d11070c2741e4ffd65c3fa2e8afe5a20ae3ce09b4cd91bc51e2612f74002d12f",
+                      "bytes":  1114
+                  },
+                  {
+                      "path":  "src/data/discoveryCatalog.ts",
+                      "sha256":  "5f87a829a1f818574882c7ccd00acac2575fc49b9081236763d6d0722d3ea263",
+                      "bytes":  173
+                  },
+                  {
+                      "path":  "src/features/discovery/components/categoryIcons.ts",
+                      "sha256":  "6882d8b8c797f11be8587e5ec063bd822db30bce28a881325846f2c7bd72b2e8",
+                      "bytes":  459
+                  },
+                  {
+                      "path":  "src/features/discovery/components/CategoryNav.tsx",
+                      "sha256":  "ee89ee153c26bb50f7c4bd7b3a66832fb9fee74ed127b7053ff27894ce49148f",
+                      "bytes":  2444
+                  },
+                  {
+                      "path":  "src/features/discovery/components/filterControls.ts",
+                      "sha256":  "55214fcc82c3a5b1c24aa60938f0535607af067c6071967c42500108661b4501",
+                      "bytes":  312
+                  },
+                  {
+                      "path":  "src/features/discovery/components/FilterPanel.tsx",
+                      "sha256":  "3804c18faab71c5103327b41fb2a5bc79b46b44c7af346ef6b67b40e6c95d1b9",
+                      "bytes":  2629
+                  },
+                  {
+                      "path":  "src/features/discovery/components/ProductCard.tsx",
+                      "sha256":  "39419ee51a9146f233ca12de192638493ced4a8321fc4c479655f9d8e9460a21",
+                      "bytes":  2556
+                  },
+                  {
+                      "path":  "src/features/discovery/components/ProductListing.tsx",
+                      "sha256":  "aeeb8fed39551b73a94910ffd75c472a9d4961265e86d3b3011cbcd17420bc53",
+                      "bytes":  8867
+                  },
+                  {
+                      "path":  "src/features/discovery/components/SearchForm.tsx",
+                      "sha256":  "162c4eea903938d48dc651072d25be933b919adb973a5592a8e9cd09271f492c",
+                      "bytes":  1937
+                  },
+                  {
+                      "path":  "src/features/discovery/model/catalog.test.ts",
+                      "sha256":  "96a09200961437053a86e4520d2bbd22232d19218aa744912f2db28c8fbd4c8d",
+                      "bytes":  4447
+                  },
+                  {
+                      "path":  "src/features/discovery/model/catalog.ts",
+                      "sha256":  "4aeda24827aadf3df0ba77cf0e0b1a647b12f0dab21d29b5682ef2edd426f5d4",
+                      "bytes":  5051
+                  },
+                  {
+                      "path":  "src/features/discovery/model/filters.test.ts",
+                      "sha256":  "a2213278e8208df2e9717493857e30faaeb0d83ebe388edaf6a7b92a67f81cd9",
+                      "bytes":  3732
+                  },
+                  {
+                      "path":  "src/features/discovery/model/filters.ts",
+                      "sha256":  "5c545656af1a3af9bb6045acc57f4314b15be1e304442d733d63d224f8c2adcc",
+                      "bytes":  2745
+                  },
+                  {
+                      "path":  "src/index.css",
+                      "sha256":  "3e408ca9981bd36aeba0c9b0178813bddd824fa64eb900e8f6e67fcf4a4bac45",
+                      "bytes":  8790
+                  },
+                  {
+                      "path":  "src/main.tsx",
+                      "sha256":  "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2",
+                      "bytes":  230
+                  },
+                  {
+                      "path":  "src/pages/DiscoveryPage.tsx",
+                      "sha256":  "a951cc0916a782cb0d00b36c49edd354d83535ed2c57046b6ff76288717c7187",
+                      "bytes":  2464
+                  },
+                  {
+                      "path":  "src/pages/HomePage.tsx",
+                      "sha256":  "e8f45b64920b11b56ce409ebabf57314c38fc9e7d9444d4d0ce6ab40ce6ecc16",
+                      "bytes":  1873
+                  },
+                  {
+                      "path":  "test-results/.last-run.json",
+                      "sha256":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+                      "bytes":  45
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/kategori-terdaftar-kosong.png",
+                      "sha256":  "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c",
+                      "bytes":  28134
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/assets/index-B8USMn0T.js",
+                      "sha256":  "587c72863b37b6f2efcb99be69c5544d64efe8159644f5858cc6d38869485126",
+                      "bytes":  421835
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/assets/index-Cp8Hy0q8.css",
+                      "sha256":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                      "bytes":  28148
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/favicon.svg",
+                      "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                      "bytes":  9522
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/icons.svg",
+                      "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                      "bytes":  5031
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-empty-category/index.html",
+                      "sha256":  "695ed73bd9ccfa4b89aec21c7d0cef66be1196d0123b812c0b161b8ee605a95c",
+                      "bytes":  395
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/assets/index-CMjzjeKv.js",
+                      "sha256":  "19607039c280290c3a7a0e2bbb66622f1c902134df60f40ecc4f802ea4c1ee17",
+                      "bytes":  423655
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/assets/index-Cp8Hy0q8.css",
+                      "sha256":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                      "bytes":  28148
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/favicon.svg",
+                      "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                      "bytes":  9522
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/icons.svg",
+                      "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                      "bytes":  5031
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-removed/index.html",
+                      "sha256":  "8632f575d69846d427535b9239a41d2e2e5995cce086b0ecf388893f82123063",
+                      "bytes":  395
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/assets/index-BMBdHA8c.js",
+                      "sha256":  "50c7da8fb4af1e82cb30fde5c52d19b3928a24f10ef999fcf76e7502f6fbef73",
+                      "bytes":  426011
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/assets/index-Cp8Hy0q8.css",
+                      "sha256":  "35f3ad45c9f537905813324347752aeef12fd67731c86d3e07208502ea4666f8",
+                      "bytes":  28148
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/favicon.svg",
+                      "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+                      "bytes":  9522
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/icons.svg",
+                      "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+                      "bytes":  5031
+                  },
+                  {
+                      "path":  "test-results/catalog-variants-TC-13-B-·-7ed36--produk-dan-kategori-kosong-desktop/qa-restored/index.html",
+                      "sha256":  "4c86b482f613eb843e2c341e06e40e4a8571dfbad91ba590c078522143b3f873",
+                      "bytes":  395
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-01-04-10-11-1-9b21e-subkategori-sesuai-registry-desktop/kategori-laptop-kerja.png",
+                      "sha256":  "9248d4be5455d789f46d9f8a72d9b9a40782ee56b3ec28401a9ea73fe24daa47",
+                      "bytes":  82484
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-01-04-10-11-1-9b21e-subkategori-sesuai-registry-smartphone/kategori-laptop-kerja.png",
+                      "sha256":  "895173c52634b83fe4bcedc22dcba92e055c4699c00043254a605ce20c2dde87",
+                      "bytes":  33585
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-01-05-12-13-·-3024a--jalur-dan-promosi-sekunder-desktop/beranda.png",
+                      "sha256":  "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+                      "bytes":  43443
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-01-05-12-13-·-3024a--jalur-dan-promosi-sekunder-smartphone/beranda.png",
+                      "sha256":  "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0",
+                      "bytes":  34095
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-02-10-·-Enter-dcf75-l-serta-prioritas-yang-sama-desktop/hasil-pencarian.png",
+                      "sha256":  "1deafa6cfb9c56d9c303b7ebc5dc69e480fbfa427db98fdeef8569ca56f3d482",
+                      "bytes":  80549
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-02-10-·-Enter-dcf75-l-serta-prioritas-yang-sama-smartphone/hasil-pencarian.png",
+                      "sha256":  "cd5c7b58170b13535ca88e8e963a582197395525d3f4766cead0808c776b60bb",
+                      "bytes":  25221
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-03-12-13-·-Va-b137f--dan-pemulihan-hasil-kosong-desktop/pencarian-kosong.png",
+                      "sha256":  "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe",
+                      "bytes":  38002
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-03-12-13-·-Va-b137f--dan-pemulihan-hasil-kosong-smartphone/pencarian-kosong.png",
+                      "sha256":  "af56b51a1f201fc88db45f7fd16ecfff631886523b76e5c879bf1576937daaa8",
+                      "bytes":  32714
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--desktop/kategori-filter-aktif.png",
+                      "sha256":  "6f54b2602e4494c0989a63cad1e462e3aa469cd8c243fb9594aa4843a19e2766",
+                      "bytes":  58116
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--desktop/kategori-filter-kosong.png",
+                      "sha256":  "d3856f55bf0c32ac618fa5cbe85079ccadcda98a7e161e96c97885fed960bb3c",
+                      "bytes":  49309
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--desktop/kategori-harga-invalid.png",
+                      "sha256":  "832bf2317c34c777a1dd7644773c1cf243e91997178c2890fc1ff695de179de7",
+                      "bytes":  67186
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--smartphone/kategori-filter-aktif.png",
+                      "sha256":  "45d6018ca6b32c7335d6f33b27bbe180e5b205ef1c283280602ccd80db71ee4e",
+                      "bytes":  35762
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--smartphone/kategori-filter-kosong.png",
+                      "sha256":  "5f18f37001e648e11004cac9bb3f5702a1c086f8d8ee88a4f78f503261d16fa5",
+                      "bytes":  32730
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-62021-d-reset-pemulihan-kategori--smartphone/kategori-harga-invalid.png",
+                      "sha256":  "1188af9b2eb00765981a4faea7ab5a94b2fdc0ab4fdbc03085be3bc049d0e3ae",
+                      "bytes":  36881
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--desktop/search-filter-aktif.png",
+                      "sha256":  "aba7cec52b101f3d0881d878d396f061d3a49b836c71038856dbcf1e0be45dca",
+                      "bytes":  61354
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--desktop/search-filter-kosong.png",
+                      "sha256":  "7dd4c6e5a506cdb6ed8eb1065694fa30233d72dcf323d1e66ce2f75f3701c72e",
+                      "bytes":  57300
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--desktop/search-harga-invalid.png",
+                      "sha256":  "cb32ccb73f8ee42e65a95a6e32be148cd492c882538cb178c177577ff06ce752",
+                      "bytes":  69612
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--smartphone/search-filter-aktif.png",
+                      "sha256":  "9d9cc149f1d93b4dc4767ced6da1175575426d16e3370cab7665bef62ef0dcca",
+                      "bytes":  31011
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--smartphone/search-filter-kosong.png",
+                      "sha256":  "68ea16d6a9b15535ab69ea16a05558013d42d26b7a7669e8e40d668b99ec1fc3",
+                      "bytes":  36566
+                  },
+                  {
+                      "path":  "test-results/discovery-AC-06–10-12-13-·-de8c7-lid-reset-pemulihan-search--smartphone/search-harga-invalid.png",
+                      "sha256":  "6623b1ec959a46ba76ab8e96e8315d4fd589befec74495fd3bd225d7fa75feeb",
+                      "bytes":  31881
+                  },
+                  {
+                      "path":  "tests/catalog-variants.spec.ts",
+                      "sha256":  "b24174992e17274a7cc62c29fe245c0ecd816b43492d21e5c1d6491fafcc4696",
+                      "bytes":  2924
+                  },
+                  {
+                      "path":  "tests/design.spec.ts",
+                      "sha256":  "a4457a79e511d80904302c181629545193bfeb3eb4943b1fa47ec7b524d0d718",
+                      "bytes":  2281
+                  },
+                  {
+                      "path":  "tests/discovery.spec.ts",
+                      "sha256":  "96eabe25fc4b43b4944c9288b555992a69411153287e84b1b44c995a22fb8019",
+                      "bytes":  19112
+                  },
+                  {
+                      "path":  "tests/fixtures.ts",
+                      "sha256":  "9cf341e7459798791aef9b2cc44aa9f17fc5cce4db6692277f0b418db9c19402",
+                      "bytes":  1842
+                  },
+                  {
+                      "path":  "tsconfig.app.json",
+                      "sha256":  "4ff2ca2516bd43bcf0e9641fac6ea427d80c52e0371467691f7a3eb4de54e877",
+                      "bytes":  706
+                  },
+                  {
+                      "path":  "tsconfig.json",
+                      "sha256":  "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+                      "bytes":  119
+                  },
+                  {
+                      "path":  "tsconfig.node.json",
+                      "sha256":  "209b3a371bf5bbba6b5074aeec6e08d18a3a921c767feb9f4b7639466bf4c1e0",
+                      "bytes":  626
+                  },
+                  {
+                      "path":  "vite.config.ts",
+                      "sha256":  "7b2f3df3a3c90bec9f60a7eeb43d316fda4646976376bba81a90e9ba340292c0",
+                      "bytes":  192
+                  }
+              ]
+}
