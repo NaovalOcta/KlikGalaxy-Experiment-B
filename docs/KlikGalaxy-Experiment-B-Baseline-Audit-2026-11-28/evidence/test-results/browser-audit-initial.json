@@ -1,0 +1,3810 @@
+{
+  "started": "2026-11-28T05:54:47.776Z",
+  "source": "17a81d23cddfeddff663426c397f18abf1f6a408",
+  "status": [
+    "## development...origin/development",
+    " M README.md",
+    "?? CHANGELOG.md"
+  ],
+  "screens": [
+    {
+      "id": "360x800-home",
+      "filename": "360x800-home.png",
+      "mode": "360x800",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:49.133Z",
+      "observation": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "pageWidth": 360,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          33,
+          344,
+          294,
+          48
+        ],
+        "submit": [
+          33,
+          400,
+          294,
+          48
+        ],
+        "category": [
+          34,
+          543,
+          292,
+          48
+        ],
+        "promotion": [
+          16,
+          749,
+          328,
+          86
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "360x800-laptop",
+      "filename": "360x800-laptop.png",
+      "mode": "360x800",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop",
+      "at": "2026-11-28T05:54:49.280Z",
+      "observation": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "pageWidth": 360,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "57 produk",
+        "active": "",
+        "cardCount": 57,
+        "firstProductNameTop": 849,
+        "firstPriceTop": 1027,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 57,
+        "images": [],
+        "search": [
+          33,
+          272,
+          294,
+          48
+        ],
+        "submit": [
+          33,
+          328,
+          294,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          16,
+          417,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          29,
+          578,
+          302,
+          226.5
+        ],
+        "cols": "328px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "360x800-gaming",
+      "filename": "360x800-gaming.png",
+      "mode": "360x800",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/kategori/laptop/laptop-gaming",
+      "at": "2026-11-28T05:54:49.399Z",
+      "observation": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "pageWidth": 360,
+        "heading": "Kategori: Laptop / Laptop Gaming",
+        "result": "24 produk",
+        "active": "",
+        "cardCount": 24,
+        "firstProductNameTop": 659,
+        "firstPriceTop": 789,
+        "namesAboveFold": 1,
+        "pricesAboveFold": 0,
+        "fallbackCount": 24,
+        "images": [],
+        "search": null,
+        "submit": null,
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          16,
+          227,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          29,
+          388,
+          302,
+          226.5
+        ],
+        "cols": "328px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-home",
+      "filename": "390x844-home.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:49.760Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          33,
+          308,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          364,
+          324,
+          48
+        ],
+        "category": [
+          34,
+          507,
+          322,
+          48
+        ],
+        "promotion": [
+          16,
+          713,
+          358,
+          86
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-home-full",
+      "filename": "390x844-home-full.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": true,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:49.871Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          33,
+          308,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          364,
+          324,
+          48
+        ],
+        "category": [
+          34,
+          507,
+          322,
+          48
+        ],
+        "promotion": [
+          16,
+          713,
+          358,
+          86
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-laptop",
+      "filename": "390x844-laptop.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop",
+      "at": "2026-11-28T05:54:50.058Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "57 produk",
+        "active": "",
+        "cardCount": 57,
+        "firstProductNameTop": 871,
+        "firstPriceTop": 1025,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 57,
+        "images": [],
+        "search": [
+          33,
+          272,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          328,
+          324,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          16,
+          417,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          29,
+          578,
+          332,
+          249
+        ],
+        "cols": "358px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-gaming",
+      "filename": "390x844-gaming.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/kategori/laptop/laptop-gaming",
+      "at": "2026-11-28T05:54:50.198Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Kategori: Laptop / Laptop Gaming",
+        "result": "24 produk",
+        "active": "",
+        "cardCount": 24,
+        "firstProductNameTop": 681,
+        "firstPriceTop": 811,
+        "namesAboveFold": 1,
+        "pricesAboveFold": 1,
+        "fallbackCount": 24,
+        "images": [],
+        "search": null,
+        "submit": null,
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          16,
+          227,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          29,
+          388,
+          332,
+          249
+        ],
+        "cols": "358px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-filtered",
+      "filename": "390x844-filtered.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop&min=10000000&max=10499000&brand=acer",
+      "at": "2026-11-28T05:54:50.338Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "1 produk",
+        "active": "",
+        "cardCount": 1,
+        "firstProductNameTop": 947,
+        "firstPriceTop": 1101,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 1,
+        "images": [],
+        "search": [
+          33,
+          272,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          328,
+          324,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          16,
+          417,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": [
+          16,
+          525,
+          278.6,
+          44
+        ],
+        "slot": [
+          29,
+          654,
+          332,
+          249
+        ],
+        "cols": "358px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-noresult",
+      "filename": "390x844-noresult.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=zzkg-unmatched-742",
+      "at": "2026-11-28T05:54:50.481Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Hasil pencarian: “zzkg-unmatched-742”",
+        "result": "0 produk",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          33,
+          304,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          360,
+          324,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": null,
+        "filterToggle": null,
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-empty",
+      "filename": "390x844-empty.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop&min=1&max=10000&brand=acer",
+      "at": "2026-11-28T05:54:50.623Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "0 produk",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          33,
+          272,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          328,
+          324,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          16,
+          417,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          87,
+          169.6,
+          44
+        ],
+        "chip": [
+          16,
+          525,
+          190.4,
+          44
+        ],
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "390x844-invalid",
+      "filename": "390x844-invalid.png",
+      "mode": "390x844",
+      "mobile": true,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop&min=10000000&max=10499000&brand=acer",
+      "at": "2026-11-28T05:54:52.320Z",
+      "observation": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "pageWidth": 390,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "1 produk",
+        "active": "filter-min",
+        "cardCount": 1,
+        "firstProductNameTop": 1419,
+        "firstPriceTop": 1573,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 1,
+        "images": [],
+        "search": [
+          33,
+          230,
+          324,
+          48
+        ],
+        "submit": [
+          33,
+          286,
+          324,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          16,
+          435,
+          358,
+          498
+        ],
+        "filterToggle": [
+          16,
+          375,
+          96.5,
+          44
+        ],
+        "back": [
+          16,
+          45,
+          169.6,
+          44
+        ],
+        "chip": [
+          16,
+          997,
+          278.6,
+          44
+        ],
+        "slot": [
+          29,
+          1126,
+          332,
+          249
+        ],
+        "cols": "358px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "24px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(185, 28, 28)",
+          "outline": "rgb(29, 78, 216) solid 2px",
+          "offset": "2px",
+          "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "768x1024-home",
+      "filename": "768x1024-home.png",
+      "mode": "768x1024",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:55.539Z",
+      "observation": {
+        "innerWidth": 768,
+        "innerHeight": 1024,
+        "pageWidth": 768,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          41,
+          340,
+          591.6,
+          48
+        ],
+        "submit": [
+          640.6,
+          340,
+          86.4,
+          48
+        ],
+        "category": [
+          42,
+          491,
+          684,
+          48
+        ],
+        "promotion": [
+          24,
+          705,
+          348,
+          106
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "768x1024-laptop",
+      "filename": "768x1024-laptop.png",
+      "mode": "768x1024",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop",
+      "at": "2026-11-28T05:54:55.719Z",
+      "observation": {
+        "innerWidth": 768,
+        "innerHeight": 1024,
+        "pageWidth": 768,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "57 produk",
+        "active": "",
+        "cardCount": 57,
+        "firstProductNameTop": 836,
+        "firstPriceTop": 1014,
+        "namesAboveFold": 2,
+        "pricesAboveFold": 0,
+        "fallbackCount": 57,
+        "images": [],
+        "search": [
+          41,
+          292,
+          543.6,
+          48
+        ],
+        "submit": [
+          592.6,
+          292,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          24,
+          381,
+          96.5,
+          44
+        ],
+        "back": [
+          24,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          37,
+          550,
+          322,
+          241.5
+        ],
+        "cols": "348px 348px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "768x1024-gaming",
+      "filename": "768x1024-gaming.png",
+      "mode": "768x1024",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/kategori/laptop/laptop-gaming",
+      "at": "2026-11-28T05:54:55.870Z",
+      "observation": {
+        "innerWidth": 768,
+        "innerHeight": 1024,
+        "pageWidth": 768,
+        "heading": "Kategori: Laptop / Laptop Gaming",
+        "result": "24 produk",
+        "active": "",
+        "cardCount": 24,
+        "firstProductNameTop": 670,
+        "firstPriceTop": 800,
+        "namesAboveFold": 2,
+        "pricesAboveFold": 2,
+        "fallbackCount": 24,
+        "images": [],
+        "search": null,
+        "submit": null,
+        "category": null,
+        "promotion": null,
+        "filter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filterToggle": [
+          24,
+          215,
+          96.5,
+          44
+        ],
+        "back": [
+          24,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          37,
+          384,
+          322,
+          241.5
+        ],
+        "cols": "348px 348px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1024x768-home",
+      "filename": "1024x768-home.png",
+      "mode": "1024x768",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:56.231Z",
+      "observation": {
+        "innerWidth": 1024,
+        "innerHeight": 768,
+        "pageWidth": 1024,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          57,
+          356,
+          405.6,
+          48
+        ],
+        "submit": [
+          470.6,
+          356,
+          86.4,
+          48
+        ],
+        "category": [
+          632,
+          293,
+          334,
+          48
+        ],
+        "promotion": [
+          32,
+          523,
+          468,
+          102
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1024x768-laptop",
+      "filename": "1024x768-laptop.png",
+      "mode": "1024x768",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop",
+      "at": "2026-11-28T05:54:56.449Z",
+      "observation": {
+        "innerWidth": 1024,
+        "innerHeight": 768,
+        "pageWidth": 1024,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "57 produk",
+        "active": "",
+        "cardCount": 57,
+        "firstProductNameTop": 774,
+        "firstPriceTop": 952,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 57,
+        "images": [],
+        "search": [
+          57,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          592.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          32,
+          405,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          32,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          333,
+          506,
+          298,
+          223.5
+        ],
+        "cols": "324px 324px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1024x768-gaming",
+      "filename": "1024x768-gaming.png",
+      "mode": "1024x768",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/kategori/laptop/laptop-gaming",
+      "at": "2026-11-28T05:54:56.602Z",
+      "observation": {
+        "innerWidth": 1024,
+        "innerHeight": 768,
+        "pageWidth": 1024,
+        "heading": "Kategori: Laptop / Laptop Gaming",
+        "result": "24 produk",
+        "active": "",
+        "cardCount": 24,
+        "firstProductNameTop": 584,
+        "firstPriceTop": 738,
+        "namesAboveFold": 2,
+        "pricesAboveFold": 2,
+        "fallbackCount": 24,
+        "images": [],
+        "search": null,
+        "submit": null,
+        "category": null,
+        "promotion": null,
+        "filter": [
+          32,
+          215,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          32,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          333,
+          316,
+          298,
+          223.5
+        ],
+        "cols": "324px 324px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-home",
+      "filename": "1440x900-home.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:56.959Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          137,
+          356,
+          554.9,
+          48
+        ],
+        "submit": [
+          699.9,
+          356,
+          86.4,
+          48
+        ],
+        "category": [
+          861.3,
+          293,
+          440.7,
+          48
+        ],
+        "promotion": [
+          112,
+          523,
+          596,
+          102
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-home-full",
+      "filename": "1440x900-home-full.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": true,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:54:57.059Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          137,
+          356,
+          554.9,
+          48
+        ],
+        "submit": [
+          699.9,
+          356,
+          86.4,
+          48
+        ],
+        "category": [
+          861.3,
+          293,
+          440.7,
+          48
+        ],
+        "promotion": [
+          112,
+          523,
+          596,
+          102
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-laptop",
+      "filename": "1440x900-laptop.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop",
+      "at": "2026-11-28T05:54:57.347Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "57 produk",
+        "active": "",
+        "cardCount": 57,
+        "firstProductNameTop": 750,
+        "firstPriceTop": 949,
+        "namesAboveFold": 3,
+        "pricesAboveFold": 0,
+        "fallbackCount": 57,
+        "images": [],
+        "search": [
+          137,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          672.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          112,
+          405,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          112,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          413,
+          506,
+          267.3,
+          200.5
+        ],
+        "cols": "293.328px 293.328px 293.344px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-gaming",
+      "filename": "1440x900-gaming.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/kategori/laptop/laptop-gaming",
+      "at": "2026-11-28T05:54:57.489Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Kategori: Laptop / Laptop Gaming",
+        "result": "24 produk",
+        "active": "",
+        "cardCount": 24,
+        "firstProductNameTop": 560,
+        "firstPriceTop": 715,
+        "namesAboveFold": 3,
+        "pricesAboveFold": 3,
+        "fallbackCount": 24,
+        "images": [],
+        "search": null,
+        "submit": null,
+        "category": null,
+        "promotion": null,
+        "filter": [
+          112,
+          215,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          112,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          413,
+          316,
+          267.3,
+          200.5
+        ],
+        "cols": "293.328px 293.328px 293.344px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-filtered",
+      "filename": "1440x900-filtered.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop&min=10000000&max=10499000&brand=acer",
+      "at": "2026-11-28T05:54:57.626Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "1 produk",
+        "active": "",
+        "cardCount": 1,
+        "firstProductNameTop": 774,
+        "firstPriceTop": 952,
+        "namesAboveFold": 1,
+        "pricesAboveFold": 0,
+        "fallbackCount": 1,
+        "images": [],
+        "search": [
+          137,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          672.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          112,
+          405,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          112,
+          103,
+          169.6,
+          44
+        ],
+        "chip": [
+          400,
+          453,
+          278.6,
+          44
+        ],
+        "slot": [
+          413,
+          530,
+          267.3,
+          200.5
+        ],
+        "cols": "293.328px 293.328px 293.328px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-noresult",
+      "filename": "1440x900-noresult.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=zzkg-unmatched-742",
+      "at": "2026-11-28T05:54:57.762Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Hasil pencarian: “zzkg-unmatched-742”",
+        "result": "0 produk",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          137,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          672.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": null,
+        "filterToggle": null,
+        "back": [
+          112,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-empty",
+      "filename": "1440x900-empty.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop&min=1&max=10000&brand=acer",
+      "at": "2026-11-28T05:54:57.918Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "0 produk",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          137,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          672.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          112,
+          405,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          112,
+          103,
+          169.6,
+          44
+        ],
+        "chip": [
+          400,
+          453,
+          190.4,
+          44
+        ],
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1440x900-invalid",
+      "filename": "1440x900-invalid.png",
+      "mode": "1440x900",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop&min=10000000&max=10499000&brand=acer",
+      "at": "2026-11-28T05:54:59.432Z",
+      "observation": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "pageWidth": 1440,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "1 produk",
+        "active": "filter-min",
+        "cardCount": 1,
+        "firstProductNameTop": 774,
+        "firstPriceTop": 952,
+        "namesAboveFold": 1,
+        "pricesAboveFold": 0,
+        "fallbackCount": 1,
+        "images": [],
+        "search": [
+          137,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          672.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          112,
+          405,
+          264,
+          554
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          112,
+          103,
+          169.6,
+          44
+        ],
+        "chip": [
+          400,
+          453,
+          278.6,
+          44
+        ],
+        "slot": [
+          413,
+          530,
+          267.3,
+          200.5
+        ],
+        "cols": "293.328px 293.328px 293.328px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(185, 28, 28)",
+          "outline": "rgb(29, 78, 216) solid 2px",
+          "offset": "2px",
+          "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1920x1080-home",
+      "filename": "1920x1080-home.png",
+      "mode": "1920x1080",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/",
+      "at": "2026-11-28T05:55:02.558Z",
+      "observation": {
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "pageWidth": 1920,
+        "heading": "Temukan produk komputer",
+        "active": "",
+        "cardCount": 0,
+        "firstProductNameTop": null,
+        "firstPriceTop": null,
+        "namesAboveFold": 0,
+        "pricesAboveFold": 0,
+        "fallbackCount": 0,
+        "images": [],
+        "search": [
+          377,
+          356,
+          554.9,
+          48
+        ],
+        "submit": [
+          939.9,
+          356,
+          86.4,
+          48
+        ],
+        "category": [
+          1101.3,
+          293,
+          440.7,
+          48
+        ],
+        "promotion": [
+          352,
+          523,
+          596,
+          102
+        ],
+        "filter": null,
+        "filterToggle": null,
+        "back": null,
+        "chip": null,
+        "slot": null,
+        "cols": null,
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "weight": "700"
+        },
+        "price": null,
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1920x1080-laptop",
+      "filename": "1920x1080-laptop.png",
+      "mode": "1920x1080",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/search?q=laptop",
+      "at": "2026-11-28T05:55:02.781Z",
+      "observation": {
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "pageWidth": 1920,
+        "heading": "Hasil pencarian: “laptop”",
+        "result": "57 produk",
+        "active": "",
+        "cardCount": 57,
+        "firstProductNameTop": 750,
+        "firstPriceTop": 949,
+        "namesAboveFold": 3,
+        "pricesAboveFold": 3,
+        "fallbackCount": 57,
+        "images": [],
+        "search": [
+          377,
+          300,
+          527.6,
+          48
+        ],
+        "submit": [
+          912.6,
+          300,
+          86.4,
+          48
+        ],
+        "category": null,
+        "promotion": null,
+        "filter": [
+          352,
+          405,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          352,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          653,
+          506,
+          267.3,
+          200.5
+        ],
+        "cols": "293.328px 293.328px 293.344px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    },
+    {
+      "id": "1920x1080-gaming",
+      "filename": "1920x1080-gaming.png",
+      "mode": "1920x1080",
+      "mobile": false,
+      "fullPage": false,
+      "url": "http://127.0.0.1:4209/kategori/laptop/laptop-gaming",
+      "at": "2026-11-28T05:55:02.976Z",
+      "observation": {
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "pageWidth": 1920,
+        "heading": "Kategori: Laptop / Laptop Gaming",
+        "result": "24 produk",
+        "active": "",
+        "cardCount": 24,
+        "firstProductNameTop": 560,
+        "firstPriceTop": 715,
+        "namesAboveFold": 3,
+        "pricesAboveFold": 3,
+        "fallbackCount": 24,
+        "images": [],
+        "search": null,
+        "submit": null,
+        "category": null,
+        "promotion": null,
+        "filter": [
+          352,
+          215,
+          264,
+          462
+        ],
+        "filterToggle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "back": [
+          352,
+          103,
+          169.6,
+          44
+        ],
+        "chip": null,
+        "slot": [
+          653,
+          316,
+          267.3,
+          200.5
+        ],
+        "cols": "293.328px 293.328px 293.344px",
+        "header": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(23, 23, 23)",
+          "border": "rgb(245, 197, 24)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "primary": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(245, 197, 24)",
+          "border": "rgba(0, 0, 0, 0)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "600"
+        },
+        "body": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "h1": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "28px",
+          "weight": "700"
+        },
+        "price": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "weight": "700"
+        },
+        "focus": {
+          "color": "rgb(17, 24, 39)",
+          "background": "rgb(248, 250, 252)",
+          "border": "rgb(17, 24, 39)",
+          "outline": "rgb(17, 24, 39) none 3px",
+          "offset": "0px",
+          "shadow": "none",
+          "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "weight": "400"
+        },
+        "clipped": []
+      }
+    }
+  ],
+  "checks": [
+    {
+      "mode": "390x844",
+      "id": "S01-search-enter-click-alias",
+      "pass": true,
+      "direct": 51,
+      "related": 6,
+      "total": 57
+    },
+    {
+      "mode": "390x844",
+      "id": "S02-exact-model",
+      "pass": true,
+      "actual": [
+        "kg-acer-al14-44p-r1xh"
+      ]
+    },
+    {
+      "mode": "390x844",
+      "id": "S03-empty-query-keeps-context",
+      "pass": true,
+      "error": "Masukkan kata kunci untuk mencari produk.",
+      "active": "product-query"
+    },
+    {
+      "mode": "390x844",
+      "id": "S04-no-result-recovery",
+      "pass": false,
+      "selection": [
+        0,
+        18
+      ]
+    },
+    {
+      "mode": "390x844",
+      "id": "S05-parent-discovery",
+      "pass": true,
+      "count": 51,
+      "heading": "Kategori: Laptop"
+    },
+    {
+      "mode": "390x844",
+      "id": "S06-child-membership-and-recovery",
+      "pass": true,
+      "count": 24
+    },
+    {
+      "mode": "390x844",
+      "id": "S07-S11-filters-search",
+      "pass": true,
+      "base": 57,
+      "filtered": [
+        "kg-acer-al14-44p-r1xh"
+      ],
+      "invalid": true,
+      "invalidKept": true,
+      "brandOnly": 6,
+      "empty": true,
+      "editFocus": "filter-min",
+      "applyFocus": "filter-toggle",
+      "restored": 57
+    },
+    {
+      "mode": "390x844",
+      "id": "S07-S11-filters-category",
+      "pass": false,
+      "base": 51,
+      "filtered": [
+        "kg-acer-al14-44p-r1xh",
+        "kg-acer-aspire-lite-14-al14-44p-r64e-ryzen-5-5-7430u-512gb-ssd-8gb-ram-silver",
+        "kg-acer-aspire-lite-14-al14-45p-r1qh-ryzen-3-5400u-512gb-ssd-8gb-ram-rose-sakura",
+        "kg-acer-aspire-lite-14-al14-45p-r8jn-ryzen-3-5400u-512gb-ssd-8gb-ram-silver",
+        "kg-acer-nitro-v15-anv15-52-71pz",
+        "kg-acer-swift-14-ai-sf14-51-70ml-core-ultra-7-258v-1tb-ssd-32gb-ram",
+        "kg-advan-360-go-ryzen-3-3200u-256gb-ssd-8gb-ram-touchscreen",
+        "kg-advan-ai-gen-ultra-t-core-ultra-5-115u-256gb-ssd-16gb-ram-touchscreen-vaganza",
+        "kg-advan-air-neo-core-3-304-256gb-ssd-8gb-ram-silver-vaganza",
+        "kg-advan-air-neo-core-5-320-256gb-ssd-8gb-ram-silver-vaganza",
+        "kg-advan-soulmate-x2-athlon-3050c-128gb-ssd-8gb-ram-white",
+        "kg-apple-macbook-air-m5-chip-13-inch-512gb-ssd-16gb-ram-sky-blue",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-blush",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-indigo",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-silver",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-512gb-ssd-8gb-ram-blush",
+        "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+        "kg-asus-expertbook-p1-pm1403cda-s65851ws-ryzen-5-150-512gb-ssd-8gb-ram-grey",
+        "kg-asus-gaming-v16-v3607vh-i5n55k6t-hm",
+        "kg-asus-gaming-v16-v3607vj-i535k1t-hm",
+        "kg-asus-gaming-v16-v3607vu-i545k6t-hm",
+        "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+        "kg-asus-rog-flow-z13-gz302ea-rza86n9g-hm",
+        "kg-asus-rog-strix-g16-g614ph-r9n55j6g-hm",
+        "kg-asus-rog-strix-scar-16-g634jzr-i948m6g-o",
+        "kg-asus-tuf-a15-fa506ncq-r735b1t-hm",
+        "kg-asus-tuf-a15-fa506ncq-r735b6t-hm",
+        "kg-asus-vivobook-14-a1404va-vips3853m-core-i3-1315u-512gb-ssd-8gb-ram-silver",
+        "kg-asus-vivobook-14-a1404va-vips3855m-core-i3-1315u-512gb-ssd-8gb-ram-terra-cotta",
+        "kg-asus-vivobook-14-a1404vap-vips3851m-core-3-100u-512gb-ssd-8gb-ram-quiet-blue-abg-promo",
+        "kg-colorful-rimbook-s1-core-i5-12450h-512gb-ssd-16gb-ram-uhd-graphics-grey",
+        "kg-colorful-rimbook-s1-core-i5-12450h-512gb-ssd-16gb-ram-uhd-graphics-silver",
+        "kg-hp-14-em0320au-ryzen-3-7320u-512gb-ssd-8gb-ram-silver-gratis-gopay",
+        "kg-hp-14-em0321au-ryzen-3-7320u-512gb-ssd-8gb-ram-gold-gratis-gopay",
+        "kg-hp-14-em0530au-ryzen-5-7530u-512gb-ssd-8gb-ram-silver",
+        "kg-hp-14-em0531au-ryzen-5-7530u-512gb-ssd-8gb-ram-gold",
+        "kg-hp-14-ep0261tu-core-i3-1315u-512gb-ssd-8gb-ram-silver",
+        "kg-hp-hyperx-omen-16-ap1888ax-valorant-limited-edition-gratis-gopay",
+        "kg-hp-victus-15-fa2666tx",
+        "kg-lenovo-legion-5-15iax10-64id",
+        "kg-lenovo-legion-5-15iax11-14id",
+        "kg-lenovo-legion-7-16iax10-6aid",
+        "kg-lenovo-loq-15ahp11-0sid",
+        "kg-lenovo-loq-15ahp11-0tid",
+        "kg-lenovo-loq-15arp10e-1bid",
+        "kg-lenovo-loq-15iph11e-0did",
+        "kg-lenovo-loq-15irh11e-50id",
+        "kg-msi-15-a13ve-2470id-cyborg",
+        "kg-msi-15-max-c13wfo-694id-cyborg",
+        "kg-msi-16-hx-b2wh-253id-raider",
+        "kg-msi-16-hx-e14wfk-090id-crosshair"
+      ],
+      "invalid": true,
+      "invalidKept": false,
+      "brandOnly": 6,
+      "empty": true,
+      "editFocus": "filter-min",
+      "applyFocus": "filter-toggle",
+      "restored": 51
+    },
+    {
+      "mode": "390x844",
+      "id": "S12-history-and-context",
+      "pass": true,
+      "back": [
+        "http://127.0.0.1:4209/search?q=laptop&brand=acer",
+        "6 produk"
+      ],
+      "reload": [
+        "http://127.0.0.1:4209/search?q=laptop&brand=acer",
+        "6 produk"
+      ],
+      "forward": [
+        "http://127.0.0.1:4209/search?q=AL14-44P-R1XH",
+        "1 produk"
+      ]
+    },
+    {
+      "mode": "390x844",
+      "id": "A11Y-smoke-skip-focus-and-landmarks",
+      "pass": true,
+      "first": "skip-link",
+      "skip": "content",
+      "next": "product-query",
+      "visibleFocus": {
+        "color": "rgb(17, 24, 39)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(100, 116, 139)",
+        "outline": "rgb(29, 78, 216) solid 2px",
+        "offset": "2px",
+        "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+        "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "size": "16px",
+        "weight": "400"
+      },
+      "headings": 59,
+      "landmark": 1
+    },
+    {
+      "mode": "390x844",
+      "id": "categories-all-direct-and-invalid",
+      "pass": true,
+      "observed": {
+        "laptop": 51,
+        "laptop/laptop-kerja": 27,
+        "laptop/laptop-gaming": 24,
+        "komponen-pc": 26,
+        "komponen-pc/ssd": 26,
+        "aksesori": 23,
+        "aksesori/kabel-daya": 20,
+        "aksesori/dudukan-laptop": 3,
+        "laptop/ssd": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "mode": "390x844",
+      "id": "card-catalog-and-fallback",
+      "pass": true,
+      "mismatches": [],
+      "count": 57
+    },
+    {
+      "mode": "1440x900",
+      "id": "S01-search-enter-click-alias",
+      "pass": true,
+      "direct": 51,
+      "related": 6,
+      "total": 57
+    },
+    {
+      "mode": "1440x900",
+      "id": "S02-exact-model",
+      "pass": true,
+      "actual": [
+        "kg-acer-al14-44p-r1xh"
+      ]
+    },
+    {
+      "mode": "1440x900",
+      "id": "S03-empty-query-keeps-context",
+      "pass": true,
+      "error": "Masukkan kata kunci untuk mencari produk.",
+      "active": "product-query"
+    },
+    {
+      "mode": "1440x900",
+      "id": "S04-no-result-recovery",
+      "pass": true,
+      "selection": [
+        0,
+        18
+      ]
+    },
+    {
+      "mode": "1440x900",
+      "id": "S05-parent-discovery",
+      "pass": true,
+      "count": 51,
+      "heading": "Kategori: Laptop"
+    },
+    {
+      "mode": "1440x900",
+      "id": "S06-child-membership-and-recovery",
+      "pass": true,
+      "count": 24
+    },
+    {
+      "mode": "1440x900",
+      "id": "S07-S11-filters-search",
+      "pass": false,
+      "base": 57,
+      "filtered": [
+        "kg-acer-al14-44p-r1xh",
+        "kg-acer-aspire-lite-14-al14-44p-r64e-ryzen-5-5-7430u-512gb-ssd-8gb-ram-silver",
+        "kg-acer-aspire-lite-14-al14-45p-r1qh-ryzen-3-5400u-512gb-ssd-8gb-ram-rose-sakura",
+        "kg-acer-aspire-lite-14-al14-45p-r8jn-ryzen-3-5400u-512gb-ssd-8gb-ram-silver",
+        "kg-acer-nitro-v15-anv15-52-71pz",
+        "kg-acer-swift-14-ai-sf14-51-70ml-core-ultra-7-258v-1tb-ssd-32gb-ram",
+        "kg-advan-360-go-ryzen-3-3200u-256gb-ssd-8gb-ram-touchscreen",
+        "kg-advan-ai-gen-ultra-t-core-ultra-5-115u-256gb-ssd-16gb-ram-touchscreen-vaganza",
+        "kg-advan-air-neo-core-3-304-256gb-ssd-8gb-ram-silver-vaganza",
+        "kg-advan-air-neo-core-5-320-256gb-ssd-8gb-ram-silver-vaganza",
+        "kg-advan-soulmate-x2-athlon-3050c-128gb-ssd-8gb-ram-white",
+        "kg-apple-macbook-air-m5-chip-13-inch-512gb-ssd-16gb-ram-sky-blue",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-blush",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-indigo",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-silver",
+        "kg-apple-macbook-neo-a18-pro-chip-13-inch-512gb-ssd-8gb-ram-blush",
+        "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+        "kg-asus-expertbook-p1-pm1403cda-s65851ws-ryzen-5-150-512gb-ssd-8gb-ram-grey",
+        "kg-asus-gaming-v16-v3607vh-i5n55k6t-hm",
+        "kg-asus-gaming-v16-v3607vj-i535k1t-hm",
+        "kg-asus-gaming-v16-v3607vu-i545k6t-hm",
+        "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+        "kg-asus-rog-flow-z13-gz302ea-rza86n9g-hm",
+        "kg-asus-rog-strix-g16-g614ph-r9n55j6g-hm",
+        "kg-asus-rog-strix-scar-16-g634jzr-i948m6g-o",
+        "kg-asus-tuf-a15-fa506ncq-r735b1t-hm",
+        "kg-asus-tuf-a15-fa506ncq-r735b6t-hm",
+        "kg-asus-vivobook-14-a1404va-vips3853m-core-i3-1315u-512gb-ssd-8gb-ram-silver",
+        "kg-asus-vivobook-14-a1404va-vips3855m-core-i3-1315u-512gb-ssd-8gb-ram-terra-cotta",
+        "kg-asus-vivobook-14-a1404vap-vips3851m-core-3-100u-512gb-ssd-8gb-ram-quiet-blue-abg-promo",
+        "kg-colorful-rimbook-s1-core-i5-12450h-512gb-ssd-16gb-ram-uhd-graphics-grey",
+        "kg-colorful-rimbook-s1-core-i5-12450h-512gb-ssd-16gb-ram-uhd-graphics-silver",
+        "kg-hp-14-em0320au-ryzen-3-7320u-512gb-ssd-8gb-ram-silver-gratis-gopay",
+        "kg-hp-14-em0321au-ryzen-3-7320u-512gb-ssd-8gb-ram-gold-gratis-gopay",
+        "kg-hp-14-em0530au-ryzen-5-7530u-512gb-ssd-8gb-ram-silver",
+        "kg-hp-14-em0531au-ryzen-5-7530u-512gb-ssd-8gb-ram-gold",
+        "kg-hp-14-ep0261tu-core-i3-1315u-512gb-ssd-8gb-ram-silver",
+        "kg-hp-hyperx-omen-16-ap1888ax-valorant-limited-edition-gratis-gopay",
+        "kg-hp-victus-15-fa2666tx",
+        "kg-lenovo-legion-5-15iax10-64id",
+        "kg-lenovo-legion-5-15iax11-14id",
+        "kg-lenovo-legion-7-16iax10-6aid",
+        "kg-lenovo-loq-15ahp11-0sid",
+        "kg-lenovo-loq-15ahp11-0tid",
+        "kg-lenovo-loq-15arp10e-1bid",
+        "kg-lenovo-loq-15iph11e-0did",
+        "kg-lenovo-loq-15irh11e-50id",
+        "kg-msi-15-a13ve-2470id-cyborg",
+        "kg-msi-15-max-c13wfo-694id-cyborg",
+        "kg-msi-16-hx-b2wh-253id-raider",
+        "kg-msi-16-hx-e14wfk-090id-crosshair",
+        "kg-datafast-kabel-power-laptop-1-8m",
+        "kg-nyk-cable-power-laptop-3m",
+        "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+        "kg-rexus-decha-fp04-metal-360-laptop-stand-grey",
+        "kg-rexus-tetra-fp08-compact-foldable-laptop-stand",
+        "kg-unitek-c14103bk-usb-a-to-type-c-cable-data-fast-charging-2m"
+      ],
+      "invalid": true,
+      "invalidKept": false,
+      "brandOnly": 6,
+      "empty": true,
+      "editFocus": "filter-min",
+      "applyFocus": "apply-filters",
+      "restored": 57
+    },
+    {
+      "mode": "1440x900",
+      "id": "S07-S11-filters-category",
+      "pass": true,
+      "base": 51,
+      "filtered": [
+        "kg-acer-al14-44p-r1xh"
+      ],
+      "invalid": true,
+      "invalidKept": true,
+      "brandOnly": 6,
+      "empty": true,
+      "editFocus": "filter-min",
+      "applyFocus": "apply-filters",
+      "restored": 51
+    },
+    {
+      "mode": "1440x900",
+      "id": "S12-history-and-context",
+      "pass": true,
+      "back": [
+        "http://127.0.0.1:4209/search?q=laptop&brand=acer",
+        "6 produk"
+      ],
+      "reload": [
+        "http://127.0.0.1:4209/search?q=laptop&brand=acer",
+        "6 produk"
+      ],
+      "forward": [
+        "http://127.0.0.1:4209/search?q=AL14-44P-R1XH",
+        "1 produk"
+      ]
+    },
+    {
+      "mode": "1440x900",
+      "id": "A11Y-smoke-skip-focus-and-landmarks",
+      "pass": true,
+      "first": "skip-link",
+      "skip": "content",
+      "next": "product-query",
+      "visibleFocus": {
+        "color": "rgb(17, 24, 39)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(100, 116, 139)",
+        "outline": "rgb(29, 78, 216) solid 2px",
+        "offset": "2px",
+        "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+        "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "size": "16px",
+        "weight": "400"
+      },
+      "headings": 60,
+      "landmark": 1
+    },
+    {
+      "mode": "1440x900",
+      "id": "categories-all-direct-and-invalid",
+      "pass": true,
+      "observed": {
+        "laptop": 51,
+        "laptop/laptop-kerja": 27,
+        "laptop/laptop-gaming": 24,
+        "komponen-pc": 26,
+        "komponen-pc/ssd": 26,
+        "aksesori": 23,
+        "aksesori/kabel-daya": 20,
+        "aksesori/dudukan-laptop": 3,
+        "laptop/ssd": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "mode": "1440x900",
+      "id": "card-catalog-and-fallback",
+      "pass": true,
+      "mismatches": [],
+      "count": 57
+    }
+  ],
+  "diagnostics": [],
+  "origin": "http://127.0.0.1:4209",
+  "browser": "158.0.8127.38",
+  "transport": "Vite preview HTTP",
+  "localHttp": {
+    "missingAsset": {
+      "status": 200,
+      "mime": "text/html"
+    },
+    "existingJs": {
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    "directRoute": {
+      "status": 200,
+      "mime": "text/html"
+    },
+    "unknownDocument": {
+      "status": 200,
+      "mime": "text/html"
+    }
+  },
+  "closed": "2026-11-28T05:55:03.243Z"
+}

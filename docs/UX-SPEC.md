@@ -1,7 +1,7 @@
 # UX-SPEC — KlikGalaxy Experiment B
 
-**Versi** 0.3 · **Status** Draft — Pending Review · **Tanggal** 21 November 2026  
-**Acuan** PRD.md v1.2, KlikGalaxy — Homepage Product Discovery UX Redesign  
+**Versi** 0.4 · **Status** B1 Revised Draft — Pending Review · **Tanggal** 28 November 2026\
+**Acuan** [PRD.md](PRD.md) v1.2, KlikGalaxy — Homepage Product Discovery UX Redesign\
 **Tujuan** Menetapkan struktur informasi, isi halaman, alur, dan pemulihan untuk Product Discovery.
 
 ## 1. UX Overview & Objectives
@@ -17,6 +17,8 @@
 | RI-03 · US-03 · G-02 | Induk dan subkategori berlabel, dengan tindakan buka daftar induk yang eksplisit. | FR-003, UXR-03/05, AC-04/11 |
 | RI-04 · US-04 · G-03 | Search dan kategori mendahului promosi dan informasi toko. | FR-004, UXR-02/04, AC-05 |
 | RI-05 · US-05 · G-04 | Harga dan merek bisa dipakai sendiri atau bersama pada kedua daftar. | FR-005, UXR-05/06/07, AC-06–10/13 |
+
+**Tujuan B1 Storefront.** Bentuk prototipe akademik product discovery dengan identitas toko yang jelas, dua titik masuk utama yang segera dikenali, kategori yang mudah dijelajahi, informasi produk yang muncul lebih awal, serta filter dan pemulihan yang konsisten. Ukur keterlihatan awal nama/harga, keterjangkauan Search, dan perpindahan kategori melalui [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) §§2–5. Ukuran usability peserta tetap mengikuti PRD §3.
 
 ### Catatan observasi live
 
@@ -38,12 +40,14 @@ Sesi browser 21 November 2026 WIB. D = 1440 × 900 CSS px, M = 390 × 844 CSS px
 | Scenario ID | User Goal | Entry Point | Trigger | Main Task | Expected Outcome | Obstacle | Recovery | Related Requirement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SC-01 · F-01 | Menemukan jenis atau model yang sudah diketahui. | Homepage | Melihat Search berlabel “Cari produk”. | Ketik “laptop” atau model “AL14-44P-R1XH”, lalu tekan Enter atau “Cari”. | Search Results menyebut kueri dan memprioritaskan kecocokan langsung. | Kueri kosong, terlalu spesifik, atau hasil aksesori mirip. | Isi kolom yang diberi pesan, sunting kueri dan cari ulang, bedakan jenis dan urutan hasil. | FR-001/002/004, UXR-01/02/05, AC-01–03/05 |
-| SC-02 · F-02 | Melihat alternatif laptop kerja atau seluruh laptop. | Homepage | Melihat “Jelajahi kategori”. | Buka grup Laptop, pilih Laptop Kerja atau “Lihat semua Laptop”. | Category Product Listing menunjukkan kelompok tepat dan cakupan produk sesuai. | Label induk dan subkategori tampak serupa atau pilihan awal keliru. | Baca label tujuan, gunakan “Kembali ke Beranda”, pilih kelompok lain. | FR-001/003/004, UXR-01/03/04/05, AC-01/04/05/11 |
+| SC-02 · F-02 | Melihat alternatif laptop kerja atau seluruh laptop. | Homepage | Melihat “Jelajahi kategori”. | Buka grup Laptop, pilih Laptop Kerja atau “Lihat semua Laptop”. | Category Product Listing menunjukkan kelompok tepat dan cakupan produk sesuai. | Label induk dan subkategori tampak serupa atau pilihan awal keliru. | Baca label tujuan, pilih induk atau saudara dari listing B1 bila tersedia, atau kembali ke beranda untuk memulai lagi. | FR-001/003/004, UXR-01/03/04/05, AC-01/04/05/11 |
 | SC-03 · F-03 | Menemukan pilihan sesuai harga atau merek. | Salah satu daftar | Melihat “Filter produk” atau “Filter”. | Isi rentang dan/atau pilih merek, terapkan, baca chip serta hasil. | Daftar memperlihatkan produk yang memenuhi kriteria dan tetap menamai konteks asal. | Harga terbalik atau kombinasi yang sah menghasilkan 0 produk. | Perbaiki batas tanpa kehilangan hasil valid, ubah filter, lepas chip, atau “Hapus semua filter”. | FR-005, UXR-05/06/07, NFR-003, AC-06–10/13 |
 
 **Before.** Pengguna membawa kebutuhan, anggaran dan tingkat kepastian. **During, Moment of Truth.** Pada tampilan awal, pengguna membedakan Search langsung dari eksplorasi kategori dan dapat memilih salah satu tanpa menyelesaikan jalur lain. **After.** Pengguna membaca konteks, membandingkan informasi antarkartu, menyaring alternatif dan pulih jika hasil kosong. Tujuan tugas selesai pada daftar yang relevan atau berhasil dipersempit.
 
-## 3. Information Arch. & Sitemap
+**Variasi B1 pada alur yang sama.** Dari kategori yang sudah difilter, pengguna bisa memulai pencarian model tanpa kembali ke Homepage. Dari Laptop Gaming, pengguna bisa menelusuri Laptop atau Laptop Kerja secara langsung. Pada Search Results, pengguna bisa memperbaiki kueri di tempat dan melanjutkan penelusuran. Riwayat mengembalikan konteks sebelumnya beserta filter terapan bila ada. Detail transisi ditetapkan di [INTERACTION.md](INTERACTION.md) §2.
+
+## 3. Information Architecture & Sitemap
 
 ```mermaid
 flowchart TD
@@ -55,17 +59,18 @@ flowchart TD
   S -->|"Kembali ke Beranda"| H
   C -->|"Kembali ke Beranda"| H
   S -->|"Cari ulang atau filter"| S
-  C -->|"Filter"| C
+  C -->|"Cari produk (B1)"| S
+  C -->|"Filter, induk, atau saudara (B1)"| C
 ```
 
 | Elemen | Lokasi dan hubungan |
 | --- | --- |
 | Identitas | Header bersama. Wordmark mengarah ke Homepage. |
-| Search | SearchForm di Homepage dan Search Results. Daftar menampilkan H1 `Hasil pencarian: “{kata kunci}”` dan input yang dapat disunting. |
-| Kategori | CategoryNav di Homepage. Render induk dan child dari `shared-data/categories.json` sesuai `order` pada setiap tingkat, termasuk kelompok yang belum mempunyai produk. |
+| Search | Akses Search di Homepage, Search Results dan Category Product Listing. Utamakan pola bersama yang ringkas atau pola setara yang langsung dapat ditemukan dan digunakan dari masing-masing konteks. Search Results menampilkan kueri di H1 dan menyediakan input yang dapat disunting. |
+| Kategori | CategoryNav di Homepage. Dari daftar induk, tawarkan child yang sah. Dari daftar child, sediakan tautan ke induk dan saudara yang tersedia. Tunjukkan lokasi aktif dan beri label tujuan yang jelas. Gunakan `order` dan relasi dari `shared-data/categories.json`, termasuk kelompok terdaftar yang kosong. Jika perpindahan ke cabang lain disediakan, gunakan registry yang sama. |
 | Konteks | ListingContext dengan H1 dan penghitung hasil. Category Product Listing memakai `Kategori: {induk}` atau `Kategori: {induk} / {subkategori}`. |
 | Jalur kembali | BackHomeLink “Kembali ke Beranda” di kedua daftar. Riwayat browser memiliki aturan pemulihan per entri di INTERACTION §2. |
-| Konten sekunder | “Promosi” lalu “Informasi toko” sesudah jalur discovery di Homepage. Promosi statis, tanpa klaim harga promo atau stok aktual. |
+| Konten sekunder | Promosi dan informasi toko sesudah jalur discovery di Homepage. Keterangan prototipe dapat ditempatkan pada area informasi atau footer. Materi tambahan mengikuti §4. |
 
 | Induk rancangan | Subkategori, urutan | Tujuan induk |
 | --- | --- | --- |
@@ -84,20 +89,22 @@ Klasifikasi rancangan berorientasi jenis atau penggunaan. Nama kategori sumber t
 | Aspek | Spesifikasi |
 | --- | --- |
 | Tujuan dan masuk | Mulai Product Discovery melalui URL awal, Header, BackHomeLink, atau riwayat browser. |
-| Hierarki serta isi | Header → H1 “Temukan produk komputer” → SearchForm dan CategoryNav → blok Promosi → blok Informasi toko. Konten sekunder menggunakan judul, teks singkat yang kontekstual, dan materi yang telah divalidasi bila ada. Default salinan “Sorotan produk komputer” pada Promosi dan “Galaxy Solusindo (Gasol) · Malang dan Surabaya” pada Informasi toko. |
+| Hierarki serta isi | Pertahankan identitas KlikGalaxy/Galaxy Solusindo, H1 dan dua jalur discovery yang terlihat sejak awal desktop. Tampilkan kategori menurut jenis atau tugas dengan nama serta petunjuk tujuan yang jelas. Kelompokkan promosi dan informasi toko setelah akses utama. Salinan B0 “Sorotan produk komputer” dan “Galaxy Solusindo (Gasol) · Malang dan Surabaya” dapat dipakai bila masih relevan. |
 | Tindakan utama | “Cari”/Enter atau perluas grup dan pilih induk/subkategori. Aktivasi grup hanya membuka panel. Awal semua grup tertutup, satu grup terbuka pada satu waktu. |
-| Tindakan sekunder dan state | Header mengarah ke beranda. State Search idle, editing, invalid. CategoryNav collapsed atau expanded. Promosi dan informasi tampil sebagai konteks sekunder statis. |
+| Tindakan sekunder dan state | Header mengarah ke beranda. State Search idle, editing, invalid. CategoryNav collapsed atau expanded. Informasi toko dan promosi tampil sebagai konteks sekunder. Materi tambahan di bawah ini bersifat opsional. |
 | Pemulihan | Kueri kosong tetap di halaman dan fokus ke input. Panel dapat ditutup dan pilihan ulang tersedia. |
-| Desktop / smartphone | Desktop dua kolom Search lalu kategori dalam satu area awal. Smartphone bertumpuk dengan Search di atas, kemudian kategori, lalu konten sekunder. |
+| Desktop / smartphone | Dua kolom B0 menjadi salah satu komposisi desktop yang dapat dipakai. Pada smartphone, tempatkan akses discovery lebih dahulu, dengan Search sebelum kategori dalam urutan baca. Jaga alur baca, label dan keterjangkauan. Komposisi, visual kategori dan penempatan sekunder dipilih berdasarkan kebutuhan B. |
 | Rujukan | FR-001–004, UXR-01–05/07, AC-01–05/11–13. |
+
+Rak kurasi sesuai tugas, eksplorasi kategori tambahan, editorial singkat, kampanye simulasi dan footer yang lebih lengkap boleh dipakai bila memberi nilai bagi discovery. Gunakan produk/kategori yang ada dan tujuan dalam tiga template. Konten yang tidak beraksi tampil sebagai konten informatif. Jumlah dan susunan komponen mengikuti komposisi B, dengan dua jalur awal tetap dominan. Lihat [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) §5 dan B1-AC-04.
 
 ### Search Results
 
 | Aspek | Spesifikasi |
 | --- | --- |
 | Tujuan dan masuk | Memeriksa hasil relevan, mencari ulang, mempersempit pilihan. Masuk dari SearchForm, URL valid, atau riwayat. |
-| Hierarki serta isi | Header → BackHomeLink → ListingContext dengan H1 → SearchForm terisi kueri → FilterPanel/ActiveFilters dan jumlah hasil → ProductCard atau EmptyState. |
-| Tindakan utama | Sunting kueri dan “Cari”/Enter. Terapkan, ubah dan lepas filter. Kartu memuat nama penuh, jenis, merek, model jika tersedia, maksimal dua spesifikasi ringkas yang terverifikasi, serta harga aktif snapshot berlabel “Harga simulasi”. Foto asli digunakan melalui aset lokal yang terverifikasi dan diizinkan. Snapshot 1.0.0 memakai fallback ikon jenis untuk semua produk karena hak penggunaan foto sumber masih perlu dikonfirmasi. Kartu aksesori yang termasuk hasil terkait diberi label “Produk terkait”. Kartu bersifat informatif. |
+| Hierarki serta isi | Identitas dan BackHomeLink, ListingContext, Search yang dapat disunting dan status filter/hasil harus terjangkau. Atur ruang agar nama dan harga produk muncul lebih dini. Gunakan ProductCard atau EmptyState sesuai keadaan. |
+| Tindakan utama | Sunting kueri dan “Cari”/Enter. Terapkan, ubah dan lepas filter. Kartu memuat nama penuh, jenis, merek, model jika tersedia, maksimal dua spesifikasi ringkas yang terverifikasi, serta harga aktif snapshot berlabel “Harga simulasi”. Jenis media mengikuti kebijakan [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) §5. Semua kartu B0 memakai fallback ikon jenis pada snapshot 1.0.0. Kartu aksesori yang termasuk hasil terkait diberi label “Produk terkait”. Kartu bersifat informatif. |
 | Tindakan sekunder dan state | BackHomeLink. Base, matched, filtered, no-query-match, filter-empty dan draft-invalid. Bila kueri tanpa kecocokan, sembunyikan kontrol filter yang tidak dapat memulihkan daftar dan tampilkan tindakan “Ubah kata kunci”. |
 | Pemulihan | “Ubah kata kunci” memfokuskan dan memilih isi input. Hasil kosong karena filter menawarkan “Ubah filter” dan “Hapus semua filter” dengan kueri tetap terlihat. |
 | Desktop / smartphone | Filter dalam sidebar kiri pada desktop, rincian hasil di kanan. Smartphone menempatkan toggle Filter dan ActiveFilters sebelum kartu. Form cari ulang tetap tersedia pada halaman yang sama. |
@@ -107,11 +114,11 @@ Klasifikasi rancangan berorientasi jenis atau penggunaan. Nama kategori sumber t
 
 | Aspek | Spesifikasi |
 | --- | --- |
-| Tujuan dan masuk | Meninjau alternatif dalam cakupan induk/child, lalu menyaring. Masuk dari pilihan eksplisit di Homepage, URL valid, atau riwayat. |
-| Hierarki serta isi | Header → BackHomeLink → ListingContext dengan H1 induk atau induk/child → FilterPanel/ActiveFilters dan jumlah hasil → ProductCard atau EmptyState. |
-| Tindakan utama | Terapkan, ubah dan lepas filter. Informasi kartu identik dengan Search Results. Pilihan kategori lain melalui Homepage. |
+| Tujuan dan masuk | Meninjau alternatif dalam cakupan induk/child, lalu menyaring. Masuk dari Homepage, tautan kategori kontekstual, URL valid, atau riwayat. |
+| Hierarki serta isi | Identitas, BackHomeLink, Search, penanda lokasi dengan H1 induk atau induk/child, tautan kategori kontekstual, status filter/jumlah dan ProductCard atau EmptyState. |
+| Tindakan utama | Terapkan, ubah dan lepas filter. Informasi kartu identik dengan Search Results. Lanjutkan ke induk, child atau saudara yang relevan sesuai §3, atau mulai kueri baru langsung dari daftar. |
 | Tindakan sekunder dan state | BackHomeLink. Base, category-empty, filtered, filter-empty, draft-invalid. Kelompok terdaftar tanpa produk menampilkan heading, 0 hasil dan pilihan kategori lain. Rute tak dikenali menampilkan pesan pemulihan tersendiri. |
-| Pemulihan | “Ubah filter” atau “Hapus semua filter” memulihkan filter-empty dalam kategori yang sama. “Kembali ke Beranda” memulai pilihan ulang, termasuk dari kategori kosong. |
+| Pemulihan | “Ubah filter” atau “Hapus semua filter” memulihkan filter-empty dalam kategori yang sama. Kategori kosong tetap menawarkan jalur kategori yang sah dan “Kembali ke Beranda” untuk memulai ulang. |
 | Desktop / smartphone | Layout dan urutan status identik dengan Search Results. H1 membungkus agar hierarki kategori tetap terbaca. |
 | Rujukan | FR-003/005, UXR-03/05/06/07, NFR-001–003, AC-04/06–13. |
 
@@ -133,7 +140,13 @@ Klasifikasi rancangan berorientasi jenis atau penggunaan. Nama kategori sumber t
 | UXR-06 | Gunakan ProductCard, PriceDisplay, FilterPanel, ActiveFilters dan EmptyState yang sama. Nama, jenis, merek, spesifikasi ringkas dan harga pada posisi berulang agar alternatif bisa dibandingkan secara visual. |
 | UXR-07 | Di 390 × 844, Search dan kategori berada vertikal, filter dapat dibuka tanpa menutup hasil dengan modal, chip dan pemulihan tetap bisa dijangkau dengan gulir vertikal. |
 
-Feedback harus terbaca sebagai teks dan perubahan konteks diumumkan dengan fokus atau status. Gunakan urutan Tab logis dan kontrol semantik. Pertahankan konteks listing saat apply, reset atau invalid. Tautan beranda eksplisit membuka keadaan awal. Browser Back memulihkan konteks entri yang dituju sesuai INTERACTION §2. Desktop dan smartphone adalah web yang sama. Observasi keterlihatan dan pola visual diuji terpisah dari metrik usability PRD §3.
+Feedback harus terbaca sebagai teks dan perubahan konteks diumumkan dengan fokus atau status. Gunakan urutan Tab logis dan kontrol semantik. Pertahankan konteks listing saat apply, reset atau invalid. Tautan beranda eksplisit membuka keadaan awal. Browser Back memulihkan konteks entri yang dituju sesuai INTERACTION §2. Gunakan satu prototipe web responsif. Observasi keterlihatan dan pola visual diuji terpisah dari metrik usability PRD §3.
+
+### Visibilitas informasi produk dan konteks akademik B1
+
+Utamakan identitas produk dan harga, lalu metadata perbandingan yang relevan dan visual yang sesuai. Status hasil, navigasi dan chip filter tetap jelas dan dapat dijangkau. Pilih densitas kartu dan susunan awal yang membuat nama lengkap serta harga produk pertama terlihat utuh tanpa gulir pada skenario Search `laptop` di 390 × 844 dan 1440 × 900. Jangan potong nama atau mengurangi akses Search, navigasi dan filter untuk memenuhi ukuran. Protokol pengukuran ada di [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) §3 (B1-AC-05). Gunakan panel filter kompak sebagaimana kontrak INTERACTION §4.
+
+Tampilkan keterangan “Prototipe akademik” pada area informasi pendukung yang mudah ditemukan dari ketiga konteks. Gunakan “Harga simulasi” pada harga dan label “Simulasi promosi” jika menampilkan kampanye simulasi. Label media representatif mengikuti DESIGN-SYSTEM §5. Pertahankan nama sumber dari katalog, termasuk frasa yang memang tercatat pada nama produk. Konten tambahan bebas dari klaim diskon, stok, rating, endorsement, atau promosi aktif yang tidak dapat dibuktikan.
 
 ### Matriks keterlacakan PRD
 
@@ -154,7 +167,7 @@ Feedback harus terbaca sebagai teks dan perubahan konteks diumumkan dengan fokus
 | --- | --- | --- |
 | Search tanpa kecocokan | “Tidak ada produk untuk ‘{kata kunci}’.” Tindakan “Ubah kata kunci”, lalu “Cari” atau Enter. | Tetap menampilkan kata kunci asal dan 0 hasil. |
 | Kata kunci kosong/whitespace | “Masukkan kata kunci untuk mencari produk.” Fokus SearchForm, koreksi secara langsung. | URL, daftar dan filter aktif tetap. |
-| Kategori terdaftar tanpa produk | “Belum ada produk di kategori ini.” dan “Kembali ke Beranda”. | Konteks kategori tetap, 0 hasil dan kontrol filter tidak ditampilkan. |
+| Kategori terdaftar tanpa produk | “Belum ada produk di kategori ini.” dengan navigasi kategori yang berlaku dan “Kembali ke Beranda”. | Konteks kategori tetap, 0 hasil dan kontrol filter tidak ditampilkan. |
 | Filter tanpa kecocokan | “Tidak ada produk yang cocok dengan filter aktif.” Tindakan “Ubah filter” dan “Hapus semua filter”. | Judul, chip, 0 hasil dan konteks asal tetap. |
 | Harga invalid | “Masukkan harga dalam Rupiah tanpa titik atau koma.” atau “Harga minimum tidak boleh melebihi harga maksimum.” | Fokus ke field pertama yang bermasalah. Nilai draft dapat diedit. Hasil, konteks dan chip terakhir tetap. |
 | Reset | “Hapus semua filter” membersihkan kriteria dan draft, memulihkan daftar dasar serta jumlah hasil. | Fokus stabil, tanpa pindah halaman. |

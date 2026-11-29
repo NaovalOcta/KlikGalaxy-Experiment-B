@@ -1,0 +1,106 @@
+# Changelog
+
+Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut checkpoint internal. Tanggal pada entri merujuk pada implementasi atau penetapan checkpoint. Format mengacu pada [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+- Tinjauan pemilik dan sinkronisasi Git manual untuk konfigurasi Vercel B1. Verifikasi hosted menunggu Preview otomatis dari commit konfigurasi.
+
+<a id="v0-2-0"></a>
+
+## [v0.2.0] - 2026-11-28
+
+**B1 · Independent Storefront.** Milestone B1 berjalan dari baseline `e9d8b22` di `development` dengan PRD v1.2, lima spesifikasi 0.4, dan dataset Frozen 1.0.0. Implementasi tersedia pada commit `04be6f4` di GitHub.
+
+### Ditambahkan
+
+- Menyajikan editorial B dengan visual workbench orisinal, label **Simulasi promosi**, dan dua tautan discovery. Footer menjelaskan konteks akademik dan dapat dijangkau dari header di seluruh template.
+- Menambahkan navigasi registry untuk perpindahan induk, anak dan saudara dari listing. Posisi aktif ditandai dan kategori sah yang kosong menyediakan tujuan alternatif.
+- Memetakan 100 ID produk ke jalur media lokal. Tiga belas ilustrasi produk terkontrol dari A2 dipakai oleh 95 produk. Lima memakai ikon fallback. Setiap ilustrasi dilabeli **Ilustrasi produk**.
+- Menambah tes determinisme pemetaan, Search lintas konteks, perpindahan kategori terfilter, editorial, serta fallback untuk respons 404 dan byte gambar rusak.
+
+### Diubah
+
+- Menggunakan header arang dan satu Search beraksen kuning di ketiga template. Beranda memprioritaskan kelompok kategori ber-disclosure sebelum materi editorial dan informasi toko.
+- Memadatkan judul, status, filter inline dan kartu. Kartu bersama menampilkan nama penuh dan harga sebelum metadata tambahan, dengan thumbnail di samping konten pada smartphone.
+- Menjaga kueri baru dan navigasi kategori memakai push serta filter memakai replace. Pencarian alias tetap 51 hasil langsung dan 6 terkait, dengan oracle urutan yang sama.
+- Memisahkan keluaran Playwright B1 dari artefak B0. Menyelaraskan tiga bidang versi paket ke **0.2.0** setelah QA pra-versi lulus. Resolusi dependensi tetap sama.
+- Membatasi pemindaian utility Tailwind ke sumber aplikasi agar dokumentasi dan bukti QA tidak memengaruhi bundel.
+
+### Diperbaiki
+
+- Merekam posisi gulir terakhir saat entri ditinggalkan, termasuk saat POP mendahului event scroll. Fokus, applied filter dan posisi riwayat dipulihkan sesuai konteks.
+- Membatasi locator tes kategori pada landmark navigasi setelah editorial menambahkan tautan berlabel sama. Menyesuaikan pemeriksaan kartu dari fallback B0 ke oracle kelas media B1.
+
+### Bukti dan validasi
+
+- Typecheck, lint, build produksi lokal, **34/34 Vitest**, **27/27 E2E Playwright**, **24/24 pemeriksaan browser pembanding**, **13/13 AC bersama** dan **12/12 gate B1** lulus dalam cakupan lokal. Audit HTTP merekam 50 tangkapan layar pada enam viewport dan 14 dekode aset.
+- Nama lengkap dan harga pertama Search `laptop` terlihat utuh pada **390 × 844** dan **1440 × 900**. PRD, dataset, lima spesifikasi dan bukti B0 cocok dengan checksum awal. [Laporan B1](docs/b1-evidence/REPORT.md) · [Matriks](docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md)
+
+### Pemeliharaan deployment
+
+- **29 November 2026.** Menambahkan rewrite Vercel untuk Search, kategori induk, dan subkategori serta header `X-Robots-Tag`. Menambahkan pengecualian Git untuk metadata Vercel dan berkas environment lokal serta mempertahankan `.env.example` agar dapat dilacak.
+- **QA lokal konfigurasi.** Typecheck, lint, build, **34/34 Vitest**, **27/27 E2E Playwright**, dan **24/24 pemeriksaan audit browser** lulus dengan keluaran terisolasi. Pemeriksaan properti skema Vercel dan simulasi 15 kasus routing lulus. Verifikasi respons hosted B1 menunggu Preview dari commit konfigurasi. Versi aplikasi tetap **0.2.0**. [Hosting dan deployment](README.md#hosting-dan-deployment)
+
+<a name="v0-1-0"></a>
+
+## [v0.1.0] - 2026-11-22
+
+**B0 · Implementasi one-shot awal.** Label checkpoint retrospektif untuk implementasi pada cabang `development`, dengan PRD v1.2, lima spesifikasi B 0.3, dan dataset bersama v1.0.0. Metadata npm pada commit B0 tercatat sebagai `0.0.0`. [Commit implementasi `17a81d2`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-B/commit/17a81d23cddfeddff663426c397f18abf1f6a408)
+
+### Ditambahkan
+
+- Beranda dengan Search dan navigasi kategori sebagai dua jalur independen. Promosi dan informasi toko tampil sebagai konten sekunder.
+- Hasil Pencarian dengan normalisasi kueri, prioritas kecocokan langsung, penanda produk terkait, dan pencarian ulang. Alias `laptop` dan `notebook` mengembalikan 51 hasil langsung dan 6 relasi eksplisit. Nama/model persis diprioritaskan pada kueri lainnya.
+- Daftar Produk Kategori memakai registry dan memvalidasi pasangan induk–subkategori. Daftar induk Laptop berisi 51 produk, termasuk Laptop Kerja 27 dan Laptop Gaming 24.
+- Kartu bersama dengan identitas, spesifikasi ringkas, ilustrasi fallback, dan harga simulasi. Kedua daftar mencantumkan konteks, jumlah hasil, dan tindakan pemulihan sesuai penyebab hasil kosong.
+- Filter harga minimum/maksimum dan satu merek pada kedua daftar. Filter terapan tersimpan di URL, dengan validasi input, penghapusan per chip, dan reset dalam konteks daftar yang sama.
+- Layout responsif dengan sidebar filter desktop dan panel inline smartphone, beserta skip link, fokus terlihat, dan pemulihan fokus serta gulir melalui riwayat browser.
+- Unit test katalog dan filter, serta tes Playwright untuk alur penelusuran, aksesibilitas dasar, layout, riwayat, dan variasi katalog. Skenario browser tertentu menyimpan tangkapan layar lokal.
+
+### Diubah
+
+- Entry point antarmuka starter diganti dengan app shell, rute, serta gaya prototipe KlikGalaxy.
+- Konfigurasi TypeScript, ESLint, dan skrip npm disesuaikan untuk pemeriksaan tipe serta pengujian unit dan browser.
+
+### Bukti dan pemeliharaan
+
+Pada audit B0, perpindahan antar konteks kategori masih melalui Beranda dan slot media 4:3 mendorong nama dan harga keluar viewport awal smartphone pada Search `laptop`.
+
+- **28 November 2026 · Audit baseline lokal.** Menyimpan laporan, matriks keterlacakan, 29 PNG termasuk satu fixture negatif, dan rekaman integritas. Audit mencatat **5/5 FR** dan **13/13 AC** bersama terpenuhi dalam cakupan lokal. Typecheck, lint, build, **33/33 Vitest**, **21/21 Playwright bawaan**, dan **24/24 pemeriksaan browser tambahan** lulus. Hasil berlaku pada B0 dan cakupan yang tercatat. [Laporan dan bukti B0](docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/00-Laporan-Audit.md) · [Indeks bukti](docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/evidence-index.md)
+- **28 November 2026 · Revisi spesifikasi 0.4.** Memperbarui lima dokumen sebagai draf B1 pasca-B0. Revisi menerapkan D-01–D-08, termasuk definisi perlakuan, independensi desain, kelayakan aset, pelestarian Search, satu milestone B1, enam parameter evaluasi, dan penundaan hosting. Dua belas kriteria B1 melengkapi kriteria bersama. [Commit spesifikasi `35313db`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-B/commit/35313db7739ec4ce5b1732f6962358e48c46820a)
+- **28 November 2026 · Dokumentasi baseline.** Memperbarui README dengan kondisi eksperimen, status B0 dan B1, hasil historis, dan rujukan bukti. Menetapkan riwayat checkpoint dan kebijakan versi sambil mempertahankan metadata npm `0.0.0`. [README](README.md)
+
+<a name="v0-0-1"></a>
+
+## [v0.0.1] - 2026-11-22
+
+**Inisialisasi proyek.** Label checkpoint retrospektif untuk commit awal di `main`, induk commit implementasi B0. Metadata npm starter tercatat sebagai `0.0.0`. [Commit inisialisasi `249557b`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-B/commit/249557be87327b26d32528607d6a64ae283154ea)
+
+### Ditambahkan
+
+- Starter React, Vite, dan TypeScript, dependensi dengan lockfile, serta skrip awal untuk dev, build, lint, dan preview.
+- PRD v1.2, lima spesifikasi Experiment B v0.3, dan snapshot katalog bersama v1.0.0 beserta registry, manifest, dan provenance.
+
+## Riwayat Deployment
+
+| Tanggal | Lingkungan | Cabang dan SHA | Konten aplikasi | Pemicu, status, dan rekaman |
+| --- | --- | --- | --- | --- |
+| 29 November 2026, 06.27 WIB | Production | `main` · `249557be87327b26d32528607d6a64ae283154ea` | React/Vite Starter. Label checkpoint retrospektif v0.0.1, metadata npm `0.0.0`. | Deployment sumber Git dipicu melalui ChatGPT untuk verifikasi infrastruktur. Status `READY`, domain stabil HTTP 200. ID `dpl_DTmey2v1nBb1nn8yLy9qLfxSLEoS`. [Rekaman deployment](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/DTmey2v1nBb1nn8yLy9qLfxSLEoS) |
+
+Versi **0.2.0** berada pada checkpoint pengembangan B1. Riwayat ini mencatat verifikasi kandidat yang signifikan, publikasi Production, dan rollback. Rebuild atau deployment ulang pada checkpoint yang sama mempertahankan versinya.
+
+## Kebijakan versi pengembangan
+
+Experiment B memakai satu urutan versi aplikasi independen untuk Development dan Production dengan format `MAJOR.MINOR.PATCH`, mengacu pada [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html). Milestone seperti B0 dan B1 menandai tahap fungsional. Versi aplikasi menandai checkpoint, SHA mengidentifikasi revisi sumber, dan versi PRD, dokumen pendukung, serta dataset mengikuti metadata masing-masing.
+
+| Komponen | Aturan |
+| --- | --- |
+| MAJOR | `0` menandai fase eksperimental. `1.0.0` memerlukan keputusan tentang baseline stabil. |
+| MINOR | Naik untuk milestone fungsional atau perubahan pengalaman pengguna yang substansial. Setel ulang PATCH ke nol. |
+| PATCH | Naik untuk perbaikan lebih kecil atau pemeliharaan yang ditetapkan sebagai checkpoint tersendiri. |
+| Versi tetap | Audit, dokumentasi, revisi spesifikasi, serta deployment dan verifikasi yang masih terkait dengan checkpoint yang sama mempertahankan versinya. |
+
+Gunakan **Unreleased** untuk pekerjaan yang belum masuk checkpoint. v0.0.1 dan v0.1.0 mengindeks starter dan B0 secara retrospektif ketika metadata npm masih 0.0.0. B1 adalah satu checkpoint fungsional **0.2.0**. Paket internal pengerjaan dan rerun QA berada pada checkpoint yang sama.
+
+Versi aplikasi menandai checkpoint dan revisi spesifikasi menandai dokumen. SHA mengidentifikasi revisi sumber, ID deployment mengidentifikasi satu deployment, dan publikasi merupakan peristiwa terverifikasi. Versi Production mengikuti sumber yang berhasil diterapkan dari `main`. Publikasi pertama dapat memakai **0.2.0** jika kandidat yang sama lolos verifikasi. Rollback mengembalikan deployment yang melayani domain stabil dan mempertahankan riwayat pengembangan. [Milestone dan status versi](README.md#milestone-dan-status-versi)

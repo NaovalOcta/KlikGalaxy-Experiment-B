@@ -1,0 +1,136 @@
+﻿{
+    "version":  "1.0.0",
+    "freezeStatus":  "Frozen",
+    "products":  100,
+    "uniqueProductIds":  100,
+    "uniqueUrls":  100,
+    "brands":  31,
+    "parents":  [
+                    {
+                        "Name":  "laptop",
+                        "Count":  51
+                    },
+                    {
+                        "Name":  "komponen-pc",
+                        "Count":  26
+                    },
+                    {
+                        "Name":  "aksesori",
+                        "Count":  23
+                    }
+                ],
+    "subcategories":  [
+                          {
+                              "Name":  "laptop-kerja",
+                              "Count":  27
+                          },
+                          {
+                              "Name":  "laptop-gaming",
+                              "Count":  24
+                          },
+                          {
+                              "Name":  "ssd",
+                              "Count":  26
+                          },
+                          {
+                              "Name":  "kabel-daya",
+                              "Count":  20
+                          },
+                          {
+                              "Name":  "dudukan-laptop",
+                              "Count":  3
+                          }
+                      ],
+    "registryParents":  3,
+    "registryChildren":  5,
+    "missingFields":  [
+
+                      ],
+    "invalidRelationships":  [
+
+                             ],
+    "invalidPrices":  [
+
+                      ],
+    "prices":  {
+                   "Minimum":  13000,
+                   "Maximum":  56999000
+               },
+    "requiredProvenanceRows":  100,
+    "uniqueProvenanceIds":  100,
+    "provenanceMismatches":  [
+
+                             ],
+    "imageRefs":  100,
+    "approvedImages":  0,
+    "imageDimensions":  [
+                            {
+                                "Name":  "800x800",
+                                "Count":  89
+                            },
+                            {
+                                "Name":  "300x300",
+                                "Count":  11
+                            }
+                        ],
+    "direct":  51,
+    "related":  [
+                    {
+                        "id":  "kg-datafast-kabel-power-laptop-1-8m",
+                        "subcategory_id":  "kabel-daya"
+                    },
+                    {
+                        "id":  "kg-nyk-cable-power-laptop-3m",
+                        "subcategory_id":  "kabel-daya"
+                    },
+                    {
+                        "id":  "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+                        "subcategory_id":  "dudukan-laptop"
+                    },
+                    {
+                        "id":  "kg-rexus-decha-fp04-metal-360-laptop-stand-grey",
+                        "subcategory_id":  "dudukan-laptop"
+                    },
+                    {
+                        "id":  "kg-rexus-tetra-fp08-compact-foldable-laptop-stand",
+                        "subcategory_id":  "dudukan-laptop"
+                    },
+                    {
+                        "id":  "kg-unitek-c14103bk-usb-a-to-type-c-cable-data-fast-charging-2m",
+                        "subcategory_id":  "kabel-daya"
+                    }
+                ],
+    "acerInclusive":  [
+                          {
+                              "id":  "kg-acer-al14-44p-r1xh",
+                              "name":  "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+                              "price_idr":  10499000
+                          }
+                      ],
+    "verifications":  [
+                          {
+                              "Name":  "verified",
+                              "Count":  100
+                          }
+                      ],
+    "checksums":  [
+                      {
+                          "path":  "products.json",
+                          "expected":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                          "actual":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                          "match":  true
+                      },
+                      {
+                          "path":  "categories.json",
+                          "expected":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                          "actual":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                          "match":  true
+                      },
+                      {
+                          "path":  "data-provenance.csv",
+                          "expected":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                          "actual":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                          "match":  true
+                      }
+                  ]
+}

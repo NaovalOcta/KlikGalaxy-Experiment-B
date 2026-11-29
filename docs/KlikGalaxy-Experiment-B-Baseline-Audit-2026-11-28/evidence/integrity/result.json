@@ -1,0 +1,29 @@
+{
+    "baseline":  "17a81d23cddfeddff663426c397f18abf1f6a408",
+    "start":  "2026-11-28T12:50:56.0699096+07:00",
+    "end":  "2026-11-28T13:33:49.8989844+07:00",
+    "elapsedSnapshotToSnapshot":  "00:42:53.8290748",
+    "trackedCount":  50,
+    "previousEvidenceCount":  37,
+    "filesCompared":  93,
+    "hashDiffs":  [
+
+                  ],
+    "gitStateUnchanged":  {
+                              "root":  true,
+                              "head":  true,
+                              "branch":  true,
+                              "status":  true,
+                              "staged":  true,
+                              "unstaged":  true,
+                              "index":  true,
+                              "refs":  true
+                          },
+    "gitIndexLastWrite":  "2026-11-22T20:22:40.3219060+07:00",
+    "ownedScratchRemoved":  true,
+    "browserServerPort":  4209,
+    "portProbe":  "ConnectionRefused",
+    "browserServerReleased":  true,
+    "ownedNodeChromeProcessCount":  0,
+    "cleanupProbeAt":  "2026-11-28T13:34:50.1897123+07:00"
+}

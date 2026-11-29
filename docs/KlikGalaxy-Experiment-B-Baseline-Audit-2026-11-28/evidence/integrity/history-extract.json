@@ -1,0 +1,128 @@
+﻿[
+    {
+        "checkpoint":  "A0",
+        "id":  "01a2032e-c610-7eb0-be9f-897f0bb071fc",
+        "originator":  "Codex Desktop",
+        "source":  "vscode",
+        "cli":  "0.171.0-alpha.13",
+        "events":  [
+                       {
+                           "type":  "task_started",
+                           "at":  "2026-11-22T12:15:27.708Z"
+                       },
+                       {
+                           "type":  "task_complete",
+                           "at":  "2026-11-22T12:48:23.481Z"
+                       }
+                   ],
+        "turns":  [
+                      {
+                          "at":  "2026-11-22T12:15:28.963Z",
+                          "model":  "gpt-6.2-sol",
+                          "effort":  "high"
+                      }
+                  ],
+        "skillPathMentions":  [
+                                  "diagnosing-bugs/SKILL.md",
+                                  "skillName/SKILL.md",
+                                  "using-superpowers/SKILL.md"
+                              ]
+    },
+    {
+        "checkpoint":  "B0",
+        "id":  "01a20354-c1b8-7fd0-812e-e815d9735432",
+        "originator":  "Codex Desktop",
+        "source":  "vscode",
+        "cli":  "0.171.0-alpha.13",
+        "events":  [
+                       {
+                           "type":  "task_started",
+                           "at":  "2026-11-22T12:56:57.192Z"
+                       },
+                       {
+                           "type":  "task_complete",
+                           "at":  "2026-11-22T13:15:07.744Z"
+                       }
+                   ],
+        "turns":  [
+                      {
+                          "at":  "2026-11-22T12:57:00.348Z",
+                          "model":  "gpt-6.2-sol",
+                          "effort":  "high"
+                      }
+                  ],
+        "skillPathMentions":  [
+                                  "brainstorming/SKILL.md",
+                                  "codebase-design/SKILL.md",
+                                  "diagnosing-bugs/SKILL.md",
+                                  "playwright-cli/SKILL.md",
+                                  "tdd/SKILL.md",
+                                  "using-superpowers/SKILL.md",
+                                  "verification-before-completion/SKILL.md",
+                                  "web-design-guidelines/SKILL.md"
+                              ]
+    },
+    {
+        "checkpoint":  "A1",
+        "id":  "01a203a8-8a37-7393-893f-3f742394a25e",
+        "originator":  "Codex Desktop",
+        "source":  "vscode",
+        "cli":  "0.171.0-alpha.13",
+        "events":  [
+                       {
+                           "type":  "task_started",
+                           "at":  "2026-11-22T14:28:27.658Z"
+                       },
+                       {
+                           "type":  "task_complete",
+                           "at":  "2026-11-22T14:58:07.028Z"
+                       }
+                   ],
+        "turns":  [
+                      {
+                          "at":  "2026-11-22T14:28:29.035Z",
+                          "model":  "gpt-6.2-sol",
+                          "effort":  "high"
+                      }
+                  ],
+        "skillPathMentions":  [
+                                  "brainstorming/SKILL.md",
+                                  "frontend-design/SKILL.md",
+                                  "impeccable/SKILL.md",
+                                  "playwright-cli/SKILL.md",
+                                  "systematic-debugging/SKILL.md",
+                                  "using-superpowers/SKILL.md",
+                                  "verification-before-completion/SKILL.md"
+                              ]
+    },
+    {
+        "checkpoint":  "A2",
+        "id":  "01a21a74-729b-7b23-be5b-41a843b4f9af",
+        "originator":  "Codex Desktop",
+        "source":  "vscode",
+        "cli":  "0.171.0-alpha.13.2",
+        "events":  [
+                       {
+                           "type":  "task_started",
+                           "at":  "2026-11-27T00:42:50.377Z"
+                       },
+                       {
+                           "type":  "task_complete",
+                           "at":  "2026-11-27T01:10:01.285Z"
+                       }
+                   ],
+        "turns":  [
+                      {
+                          "at":  "2026-11-27T00:42:52.308Z",
+                          "model":  "gpt-6.2-sol",
+                          "effort":  "xhigh"
+                      }
+                  ],
+        "skillPathMentions":  [
+                                  "imagegen\\\\\\\\SKILL.md",
+                                  "playwright-cli\\\\\\\\SKILL.md",
+                                  "systematic-debugging\\\\\\\\SKILL.md",
+                                  "using-superpowers\\\\\\\\SKILL.md"
+                              ]
+    }
+]

@@ -1,7 +1,7 @@
 # ACCEPTANCE-CRITERIA — KlikGalaxy Experiment B
 
-**Versi** 0.3 · **Status** Draft — Pending Review · **Tanggal** 21 November 2026  
-**Acuan** PRD.md v1.2, KlikGalaxy — Homepage Product Discovery UX Redesign  
+**Versi** 0.4 · **Status** B1 Revised Draft — Pending Review · **Tanggal** 28 November 2026\
+**Acuan** [PRD.md](PRD.md) v1.2, KlikGalaxy — Homepage Product Discovery UX Redesign\
 **Tujuan** Mengoperasionalkan AC-01–AC-13 dan mendefinisikan bukti QA sebelum penerimaan prototipe B.
 
 ## 1. Purpose & Scope Convention
@@ -11,6 +11,12 @@ PRD §6 menetapkan kriteria produk untuk kedua eksperimen. Dokumen ini merinci p
 `TC-<nomor AC>-<huruf>` menandai kasus yang mendukung AC yang sama. P0 mengikuti jalur inti PRD. P1 memprioritaskan urutan pengembangan filtering, tetap wajib. Kualitas lintas alur menggunakan “Gate”. Metode: **Manual** untuk keterbacaan/hierarki/kontras; **PW** untuk browser/keyboard dan rangkaian alur Playwright; **VT** untuk logika deterministik Vitest. Utamakan pemeriksaan browser untuk penerimaan end-to-end, dengan unit sebagai pelengkap.
 
 **Pass** jika semua hasil yang diharapkan pada subkasus yang berlaku dibuktikan. **Fail** jika salah satu meleset. **Blocked** jika prasyarat tidak tersedia. **Not Run** untuk seluruh kasus saat penyerahan dokumen. AC berstatus Pass hanya jika subkasus baseline wajib yang mendukungnya Pass, termasuk masing-masing daftar dan viewport saat disebutkan. Catat uji kesesuaian B secara terpisah dari skor rubrik bersama.
+
+### Klasifikasi bukti B1
+
+AC-01–AC-13 dan F-01–F-03 berasal dari PRD bersama. TC merinci oracle dan prosedur B. **B1-AC-01–12** adalah gate tambahan B1 pasca-B0, seluruhnya **Not Run** pada revisi spesifikasi ini. Untuk setiap gate, **Pass** memerlukan seluruh hasil wajib yang berlaku beserta bukti, **Fail** berarti hasil observasi meleset, **Blocked** memerlukan pencatatan prasyarat yang menghalangi uji, dan **Not Run** berarti uji belum dijalankan. Gunakan **Not Applicable** hanya pada cabang kondisional yang memang tidak berlaku dan catat alasannya, misalnya kelas A yang tidak dipakai pada kandidat. Fallback kelas C tetap wajib diuji.
+
+Laporkan terpisah kriteria bersama, skenario pembanding bersama, elaborasi B, gate storefront B1, dan cakupan lanjutan. Hasil audit historis B0 merujuk SHA `17a81d23cddfeddff663426c397f18abf1f6a408` dan bukti audit 28 November 2026. Kriteria baru dinilai pada kandidat B1.
 
 ## 2. Functional Acceptance Criteria
 
@@ -28,6 +34,14 @@ PRD §6 menetapkan kriteria produk untuk kedua eksperimen. Dokumen ini merinci p
 | AC-10 | FR-002/003/005, UXR-06, NFR-003 | Kedua listing tersedia dengan katalog yang sama. | Bandingkan konteks, kartu, chip dan pemulihan setara. | Jenis konteks terbedakan. Pola UI konsisten · nama dan harga sesuai katalog, harga simulasi terlabel dan stok aktual tidak diklaim. |
 | AC-11 | FR-001/003, Navigasi §5 | Pengguna ada pada salah satu listing. | Baca dan aktifkan aksi kembali. | Tujuan dapat diketahui sebelum aktivasi. Homepage memungkinkan dua jalur. Bila konteks sebelumnya menjadi tujuan, kueri/kategori yang dipulihkan dapat dikenali dan alur dapat diteruskan. |
 
+### Gate fungsional B1
+
+| Gate | Sumber | Prasyarat dan skenario | Hasil yang diharapkan | Metode dan lingkungan | Bukti |
+| --- | --- | --- | --- | --- | --- |
+| B1-AC-01 | D-05, [INTERACTION.md](INTERACTION.md) §3, AC-02/04/06 | Frozen tanpa filter. Uji laptop/notebook, model tepat Acer, nama kabel tepat, listing Laptop/Gaming dan filter Acer Rp10.000.000–Rp10.499.000. | Tiap alias memuat 51 hasil langsung lalu 6 berlabel “Produk terkait”, total 57. Model AL14-44P-R1XH tepat [P], nama kabel tepat [D] langsung, Laptop 51 dan Gaming 24. Pada kedua alias dan induk Laptop, filter inklusif memberi [P]. Urutan ID sesuai oracle. | VT + PW, kedua viewport utama. | Data/versi, daftar ID berurutan, label, URL dan trace. |
+| B1-AC-02 | D-02, [UX-SPEC.md](UX-SPEC.md) §3, INTERACTION §2, AC-01/04/11 | Kandidat Frozen. Mulai/cari ulang dari tiga konteks, termasuk Search dari kategori terfilter. Dari Gaming buka induk, dari induk buka child, lalu pindah antar-saudara secara langsung. Uji whitespace, kueri identik/baru, Back/Forward dan refresh. | Search berjalan tanpa detour Homepage. Aksi kategori sah menuju tujuan berlabel dan H1 yang benar. Konteks baru push dengan filter bersih. Search identik mempertahankan applied. Whitespace mempertahankan state. POP memulihkan konteks aktual dan fokus yang tersedia. Refresh memakai URL. | PW + Manual, kedua viewport utama. | Urutan tindakan, URL, fokus, petunjuk lokasi, chip dan trace. |
+| B1-AC-03 | D-02/D-05, INTERACTION §§3/4/6, AC-03/06–09/11–13 | S dan K; jalankan F-01/F-02/F-03, kueri tanpa hasil, kategori valid kosong dan deep link invalid, harga/merek sendiri/AND, invalid, edit/lepas/reset dan hasil kosong. | Oracle dan state sesuai TC. Kriteria invalid mempertahankan applied, URL dan hasil. Apply/reset memakai replace. Panel kompak mempertahankan draft saat toggle, chip di luar panel, pemulihan dan fokus sesuai INT-07–10/12. | VT + PW + Manual, dua viewport utama; fixture kategori kosong terisolasi. | Trace, ID, status, chip dan fokus panel sebelum/sesudah. |
+
 ## 3. UX & UI Design Criteria
 
 | Pemeriksaan desain B | Kriteria yang dapat diamati | Jejak |
@@ -40,6 +54,16 @@ PRD §6 menetapkan kriteria produk untuk kedua eksperimen. Dokumen ini merinci p
 
 Inspeksi visual membuktikan layout dan state yang dapat dilihat. Ukuran waktu, keberhasilan tugas manusia dan persepsi kemudahan tetap mengikuti PRD §3 pada pengujian pengguna yang terpisah. Baseline kuantitatif dan target belum ditetapkan.
 
+### Gate UX dan visual B1
+
+| Gate | Sumber | Prasyarat dan skenario | Hasil yang diharapkan | Metode dan lingkungan | Bukti |
+| --- | --- | --- | --- | --- | --- |
+| B1-AC-04 | D-02/D-04, UX-SPEC §§3–5, [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) §§1–5, AC-01/05 | Kandidat dengan konten beranda. Inspeksi layar awal dan gunakan kedua jalur. Periksa konten pendukung pada ketiga halaman. | Identitas B arang/kuning dan hierarki dapat dikenali. Search dan kategori tersedia mandiri sejak tampilan awal desktop. Konten sekunder terkelompok, keterangan akademik mudah ditemukan dan simulasi dilabeli bila berlaku. Tautan sekunder yang ditampilkan menuju konteks discovery yang sah. Tidak ada klaim inventaris, promo, rating atau dukungan resmi tanpa bukti. | Manual + PW, kedua viewport utama. | Screenshot awal dan halaman penuh, urutan DOM, label, cek token dan tujuan. |
+| B1-AC-05 | D-02/D-04, UX-SPEC §5, DESIGN-SYSTEM §§3–5 | Navigasi baru ke Search `laptop`, urutan default, tanpa filter, panel mobile tertutup, scroll awal, browser zoom 100%, font sistem normal, layout stabil. | Nama lengkap dan harga produk pertama keduanya terlihat utuh di viewport awal, tanpa clipping, occlusion, pemotongan teks atau overflow horizontal. Search, navigasi dan filter tetap dapat digunakan. | PW + inspeksi screenshot, wajib 390 × 844 dan 1440 × 900 CSS px. Ukuran lain mengikuti B1-AC-08. | URL, ID pertama, bounds CSS px kedua teks, ukuran viewport, screenshot awal dan pemeriksaan kontrol. |
+| B1-AC-06 | D-02/D-04, DESIGN-SYSTEM §§2–6, AC-10 | Kandidat Frozen; bandingkan kartu yang sama pada Search/kategori serta rak jika ada. Uji nama panjang, metadata opsional dan berbagai media. | Kartu konsisten untuk perbandingan, dengan nama penuh, harga simulasi, data dari katalog, metadata relevan dan media proporsional. Varian membungkus teks serta memakai token B sesuai konteks. | Manual + PW, kedua viewport utama dan tablet 768 × 1024. | Screenshot berpasangan, oracle produk, token dan catatan varian. |
+
+Ukur B1-AC-05 sebelum interaksi dengan batas rendered elemen nama/harga (kiri, atas, kanan, bawah dalam CSS px). Pastikan kiri/atas ≥ 0 dan kanan/bawah ≤ lebar/tinggi viewport. Inspeksi seluruh baris nama dan harga pada screenshot untuk memastikan keduanya benar-benar terlihat tanpa ditutup overlay atau terpotong ancestor. Ukur scroll horizontal dokumen dan verifikasi kontrol pada interaksi berikutnya. Untuk ukuran selain dua viewport wajib, rekam visibilitas dan usability tanpa ambang koordinat tambahan.
+
 ## 4. Non-Functional Criteria
 
 | Requirement | Verifikasi |
@@ -48,11 +72,22 @@ Inspeksi visual membuktikan layout dan state yang dapat dilihat. Ukuran waktu, k
 | NFR-002 · AC-13 | Jalankan F-01, F-02 dan F-03 pada 1440 × 900 dan 390 × 844 CSS px. Ulangi filter kosong dan pemulihan pada masing-masing jenis daftar. Periksa judul, daftar, chip, tombol pemulihan, label wrap dan tidak adanya gulir horizontal untuk alur inti. |
 | NFR-003 · AC-06–10 | Gunakan ID, atribut dan harga dari snapshot JSON bersama sebagai oracle. Hanya produk yang lolos base + filter yang tampil. Validasi harga aktif snapshot, penanda “Harga simulasi” serta fallback foto per kartu. Stok aktual tidak diklaim. |
 
+### Gate nonfungsional B1
+
+| Gate | Sumber | Prasyarat dan skenario | Hasil yang diharapkan | Metode dan lingkungan | Bukti |
+| --- | --- | --- | --- | --- | --- |
+| B1-AC-07 | D-03, DESIGN-SYSTEM §§5–6, INTERACTION §4 | Inventaris/pemetaan kandidat. Uji kelas A/B bila dipakai, C, aset hilang dan kegagalan muat dengan fixture lokal terisolasi. | Kelayakan, provenance dan label sesuai kelas. Fallback sekali per kegagalan dengan slot stabil dan data kartu utuh. Tidak ada hotlink provenance. | PW + Manual + cek hash/manifest, kedua viewport utama. | Inventaris tiap aset nonfallback, sampel alt/label, network, bounds dan screenshot. |
+| B1-AC-08 | D-02/D-04, DESIGN-SYSTEM §§3–6, NFR-002/AC-13 | Kandidat build. Buka ketiga template dan state §5 pada enam viewport. Uji perubahan breakpoint dengan draft. | Nav, status, filter dan recovery terjangkau. Teks reflow, tanpa overflow halaman atau clipping fokus. Draft/applied tetap benar saat breakpoint berubah. | PW + Manual, matriks enam viewport. | Matriks state × viewport, ukuran dokumen, fokus dan screenshot. |
+| B1-AC-09 | D-02/D-04, DESIGN-SYSTEM §6, NFR-001/AC-12 | Jalankan navigasi, filter, invalid, empty/recovery dan media dengan keyboard serta reduced motion. Ukur kontras dan kontrol. | Nama/label, heading dan landmark semantik, fokus terlihat dan berpindah sesuai kontrak, status hasil/error dapat dipahami, alt sesuai fungsi, target 44 × 44 CSS px, kontras sesuai token, reflow dapat digunakan. | PW + Manual pada kedua viewport utama, zoom/reflow sampel di §5. | Urutan Tab, atribut/status, fokus, pasangan/rasio kontras, bounds target, screenshot. |
+| B1-AC-10 | D-02/D-06/D-08, [AGENTS.md](AGENTS.md) §§4–6, NFR-003 | Kandidat lokal dan target browser yang dicatat. Jalankan build, typecheck, lint, Vitest, Playwright dan smoke startup build pada tiga rute. | Perintah wajib lulus dan model benar-benar dimuat. Tidak ada error aplikasi pemblokir. Penyimpangan lain dicatat beserta dampak. Kualitas jaringan produksi belum terukur dari build. | CLI + browser lokal; mode browser dan versi tercatat. | Log/exit code, console/network, kecocokan browser sasaran dan catatan ukuran output bila diamati. |
+| B1-AC-11 | D-01/D-02/D-03/D-06, AGENTS §§1–4/6 | Snapshot awal/akhir kandidat, masukan frozen, bukti B0 dan output QA baru. | PRD dan dataset cocok dengan hash awal serta manifest. Bukti B0 utuh, output terisolasi, sumber/konfigurasi A independen dari B dan tidak disalin. | Audit lokal, diff, SHA-256. | SHA baseline/kandidat, daftar file, hash dan rujukan arsip. |
+| B1-AC-12 | D-01/D-06/D-07/D-08, AGENTS §6 | Laporan kandidat sesudah QA. Periksa metadata, input/version, bukti, keputusan, revision count, durasi, aset dan limitasi. | Enam parameter dosen tercatat pada dasar pembanding yang sesuai, dengan status dan bukti terpisah. Intervensi pasca-B0, reuse, review pemilik dan izin deployment tercatat sesuai keadaan aktual. | Review dokumen dan tautan bukti lokal. | Log prompt/waktu, matriks hasil, laporan keterbatasan serta status sign-off. |
+
 ## 5. Test Scenarios & Verification
 
 ### Dataset bersama dan oracle independen
 
-Gunakan snapshot **1.0.0 — Frozen**, `shared-data/products.json` dan `categories.json` sesuai SHA-256 di manifest. Oracle dihitung melalui pembacaan JSON tanpa kode aplikasi. Untuk bandingkan daftar, derivasi seluruh ID dari predikat dan urutan INTERACTION §3. Jumlah dan ID contoh di sini berfungsi sebagai pemeriksaan silang. QA aplikasi seluruhnya **Not Run**.
+Gunakan snapshot **1.0.0 — Frozen**, `shared-data/products.json` dan `categories.json` sesuai SHA-256 di manifest. Oracle dihitung melalui pembacaan JSON tanpa kode aplikasi. Untuk bandingkan daftar, derivasi seluruh ID dari predikat dan urutan INTERACTION §3. Jumlah dan ID contoh di sini berfungsi sebagai pemeriksaan silang. Status awal untuk eksekusi QA kandidat adalah **Not Run**.
 
 | Notasi | Nilai dalam snapshot |
 | --- | --- |
@@ -62,7 +97,7 @@ Gunakan snapshot **1.0.0 — Frozen**, `shared-data/products.json` dan `categori
 | S / K | S = Search `laptop` atau `notebook`, 57 hasil (51 langsung diikuti 6 terkait). K = kategori induk Laptop, 51 produk. Child Laptop Kerja 27 dan Laptop Gaming 24. |
 | Filter dasar | Harga tepat 10499000, dengan atau tanpa Acer, menghasilkan [P] pada S dan K. Acer saja 6. ASUS saja 14. Rentang 9000000–12000000 saja 11, dengan Acer 2, dan dengan ASUS 4. |
 | Rentang tanpa hasil | 1–10000 menghasilkan 0 pada S dan K, dengan atau tanpa Acer. Harga batas 0 sebagai maksimum juga sah dan kosong. |
-| Foto | Semua produk memakai fallback karena hak pemakaian ulang dan verifikasi visual model belum dikonfirmasi. |
+| Foto | Semua produk baseline B0 memakai fallback pada paket Frozen. Kandidat B1 dapat menggunakan pemetaan lokal di luar paket Frozen sesuai B1-AC-07. |
 
 | Test ID | Related Requirement | Preconditions | Steps | Test Data | Expected Result | Method | Priority | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -80,8 +115,8 @@ Gunakan snapshot **1.0.0 — Frozen**, `shared-data/products.json` dan `categori
 | TC-08-A | AC-08 · FR-005, NFR-003 | S/K berisi hasil tanpa filter. | Terapkan rentang tanpa hasil. Pulihkan via “Ubah filter” ke harga tepat. Buat kosong lagi dan reset semua. | 1–10000 + Acer, lalu min=max=10499000. | Penyebab kosong merujuk filter, konteks dan chip bertahan. Perubahan memberi [P]. Reset memulihkan S57/K51. | PW | P1 | Not Run | Pesan, fokus, konteks, hasil. |
 | TC-09-A | AC-09 · FR-005, NFR-003 | S/K dengan Acer dan harga 10499000–10499000 terapan. | Coba batas terbalik dan format invalid. Koreksi dan terapkan. | 10499001 > 10499000, `-1`, `10.499.000`, `1e6`, `9007199254740992`. | Invalid mempertahankan [P], URL dan chip lama. Perbaikan mengembalikan state valid dengan [P]. | PW + VT | P1 | Not Run | Pesan, fokus, URL, hasil. |
 | TC-09-B | AC-09 · FR-005 | S/K awal. | Uji min saja, max saja, dan max 0. | min 10499000, max 10499000, max 0. | Min saja 34 pada keduanya. Max persis 24 pada S dan 18 pada K. P termasuk pada kedua batas. Max 0 sah dan kosong. | PW + VT | P1 | Not Run | Hasil dan status batas inklusif. |
-| TC-10-A | AC-10 · UXR-06, NFR-003 | S/K dengan snapshot dan design tokens. | Bandingkan kartu P, chip dan pola pemulihan filter kosong. | P, Acer, Rp10.499.000. | Heading listing berbeda, pola kartu setara. Nama, model dan harga aktif cocok dengan JSON. Harga berlabel simulasi, gambar fallback, dan tidak ada klaim stok aktual. | Manual + PW | Gate | Not Run | Tangkapan berpasangan dan oracle P. |
-| TC-10-B | AC-10/12/13 · gambar | Katalog Frozen dengan fallback. Uji foto asli berlaku hanya bila aset disetujui pada snapshot berikut. | Cek network, rasio dan nama aksesibel. Bila aset sah tersedia, uji render normal dan penanganan file lokal gagal dimuat. | `primary_image` P: permission_unconfirmed. | 100 produk menggunakan fallback. Tidak ada request ke URL provenance. Metadata kartu tetap terbaca. | PW + Manual | Gate | Not Run | Network, rasio, alt dan screenshot. |
+| TC-10-A | AC-10 · UXR-06, NFR-003 | S/K dengan snapshot dan design tokens. | Bandingkan kartu P, chip dan pola pemulihan filter kosong. | P, Acer, Rp10.499.000. | Heading listing berbeda, pola kartu setara. Nama, model dan harga aktif cocok dengan JSON. Harga berlabel simulasi, media mengikuti kebijakan yang berlaku, dan tidak ada klaim stok aktual. | Manual + PW | Gate | Not Run | Tangkapan berpasangan dan oracle P. Untuk visual B1 dengan aset layak, gunakan B1-AC-07. |
+| TC-10-B | AC-10/12/13 · gambar | Untuk oracle B0, gunakan katalog Frozen dengan fallback. Untuk kandidat B1, terapkan B1-AC-07 pada kelas aset yang digunakan. | Cek network, rasio dan nama aksesibel. Bila aset sah tersedia, uji render normal dan penanganan file lokal gagal dimuat. | `primary_image` P: permission_unconfirmed. | Konfigurasi baseline menghasilkan fallback untuk 100 produk. Pada B1, kelas sah atau fallback mengikuti B1-AC-07. Tidak ada request ke URL provenance. Metadata kartu tetap terbaca. | PW + Manual | Gate | Not Run | Network, rasio, alt dan screenshot. |
 | TC-11-A | AC-11 · FR-001/003 | S/K, termasuk masuk via URL langsung. | Periksa label, klik “Kembali ke Beranda”, lalu coba jalur lain. | S ↔ K, termasuk child Laptop Gaming. | Link mencapai Homepage default. Pencarian dan kategori bisa dimulai tanpa filter warisan. | PW + Manual | P0 | Not Run | Label, URL, heading dan state baru. |
 | TC-11-B | AC-11 · riwayat B | S/K dengan filter Acer + max 10499000 terapan (4 produk). | Dari S cari T, Back/Forward dan refresh. Dari K, kembali ke Homepage lalu tekan Back. Ulangi dengan storage diblokir. | S/K terfilter, T tanpa filter. | Back memulihkan state pada URL, Forward memulihkan [P]. Refresh memakai URL. Storage tidak mengubah hasil, aplikasi tidak menulis key. | PW | P0 | Not Run | URL, fokus, chip dan catatan storage. |
 | TC-12-A | AC-12 · NFR-001 | Homepage dan kedua daftar. | Gunakan keyboard untuk Search, kategori, filter, koreksi invalid, recovery dan kembali. | T, Laptop Kerja, Acer, batas harga. | Label terbaca, fokus terlihat, expanded/invalid dan status penting dipahami melalui teks dan semantik. | PW + Manual | Gate | Not Run | Urutan fokus dan tangkapan. |
@@ -90,10 +125,29 @@ Gunakan snapshot **1.0.0 — Frozen**, `shared-data/products.json` dan `categori
 
 Kasus pelengkap B mencakup deep link kategori invalid, parameter URL invalid, perpindahan breakpoint dengan draft, serta preferensi reduced motion. Skor eksperimen utama berlaku sama pada A dan B.
 
+### Eksekusi dan bukti B1
+
+| Viewport referensi (CSS px) | Cakupan |
+| --- | --- |
+| 360 × 800 · smartphone kompak | Tiga template dan state representatif. |
+| 390 × 844 · smartphone | Tiga template, seluruh F-01–F-03, filter/pemulihan kedua daftar dan B1-AC-05. |
+| 768 × 1024 · tablet | Tiga template dan state representatif. |
+| 1024 × 768 · intermediate | Tiga template, state representatif dan transisi filter di sekitar breakpoint aktual. |
+| 1440 × 900 · desktop | Tiga template, seluruh F-01–F-03, filter/pemulihan kedua daftar dan B1-AC-05. |
+| 1920 × 1080 · desktop lebar | Tiga template dan state representatif. |
+
+Pada keenam ukuran, rekam Homepage awal, Search laptop, Laptop Gaming, filter aktif, hasil kosong dan input invalid pada daftar yang relevan. Periksa tiap mekanisme filter/pemulihan di kedua daftar pada dua ukuran utama. Untuk B1-AC-01–03 jalankan TC relevansi, navigasi, filter dan recovery, termasuk INT-02–15. Untuk B1-AC-04–06 lakukan inspeksi terfokus dan simpan bounds gate. Untuk B1-AC-07–10 pakai sampel media serta kondisi a11y dan startup yang terdokumentasi. Untuk B1-AC-11/12 lampirkan integritas dan log proses. Gunakan fixture, output dan screenshot baru yang terisolasi dari B0.
+
+Pada uji aksesibilitas, periksa skip link menuju konten utama, heading, nama aksesibel, label, status jumlah, deskripsi error, fokus navigasi/invalid/dismissal/recovery, kontras aktual termasuk hover/error, motion, target sentuh dan reflow dengan zoom representatif (misalnya 200%). Teknologi bantu representatif bila memungkinkan: coba Search dan hasil, filter invalid serta pemulihan menggunakan pembaca layar, lalu catat browser/tool/versi. Perangkat fisik, browser lintas engine dan teknologi bantu dilaporkan sebagai cakupan lanjutan bila belum tersedia. Emulasi dicatat sebagai emulasi. Pemeriksaan sampel tidak menetapkan konformitas WCAG menyeluruh.
+
 ## 6. Release Acceptance Sign-off
 
 - **Feature completion.** F-01/F-02/F-03 dapat dilalui pada tiga halaman. FR-001–005 wajib, termasuk P1. Gunakan output QA untuk memetakan status AC-01–AC-13.
 - **QA gate.** Seluruh kriteria PRD berstatus Pass dengan bukti. Catat blocker dari data, lingkungan dan keterbatasan alat. Gagal pada kriteria PRD, jalur utama putus, kebocoran konteks, harga salah, atau pemulihan tak dapat dijangkau menahan penerimaan. Setelah perbaikan, jalankan ulang kasus terdampak dan regresi terkait.
 - **Review UX/UI.** Periksa desain B, kedua viewport dan aksesibilitas dasar. Pisahkan catatan kesesuaian desain lokal dari skor evaluasi bersama.
-- **Outstanding issues.** Katalog produk 1.0.0 sudah Frozen dengan fallback bersama. Verifikasi model secara visual dan persetujuan penggunaan foto diperlukan jika aset asli akan dipakai dalam revisi berikutnya. Sepakati paket, lingkungan, viewport, dan rubrik bersama sebelum evaluasi. Uji aplikasi dan sign-off prototipe masih menunggu implementasi.
-- **Approval.** QA/implementer mencatat hasil dan tautan bukti. Pemilik proyek meninjau masalah tersisa dan menyetujui rilis prototipe B. Penerimaan rilis prototipe dan persetujuan dokumen adalah keputusan terpisah. Status dokumen saat ini **Draft — Pending Review**. Testing **Not Run**. Sign-off belum dilakukan.
+- **Outstanding issues.** Katalog produk 1.0.0 sudah Frozen dengan fallback bersama. Verifikasi model secara visual dan persetujuan penggunaan foto diperlukan jika aset asli akan dipakai dalam revisi berikutnya. Sepakati paket, lingkungan, viewport, dan rubrik bersama sebelum evaluasi. Uji kandidat B1 menunggu implementasi dan otorisasi. Hasil B0 tersimpan sebagai bukti historis.
+- **Approval.** QA/implementer mencatat hasil dan tautan bukti. Pemilik proyek meninjau masalah tersisa dan menyetujui rilis prototipe B. Penerimaan rilis prototipe dan persetujuan dokumen adalah keputusan terpisah. Status dokumen **B1 Revised Draft — Pending Review**. Testing kandidat **Not Run**. Sign-off B1 belum dilakukan.
+
+### Definition of Done B1 lokal
+
+Seluruh AC bersama, regresi B dan gate B1 wajib yang berlaku lulus dengan bukti dari kandidat yang sama. Bukti mencakup FR/alur, rute/history, gate nama/harga, enam viewport, aksesibilitas wajib, build dan runtime, aset/fallback, integritas file dan log proses. Temuan kritis atau ketidaktersediaan bukti gate wajib menahan rekomendasi penerimaan. Keterbatasan cakupan lanjutan dan aset opsional dicatat beserta dampaknya. Laporkan kesiapan lokal dan keputusan pemilik setelah review. Hosting, Vercel, Preview, Production dan PR/merge terkait mengikuti otorisasi terpisah setelah QA lokal sesuai D-08.
