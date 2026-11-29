@@ -174,7 +174,7 @@ export function ProductListing({ context, base, applied, brands, categoryNav, me
 
   return (
     <>
-      <SiteHeader>
+      <SiteHeader memory={memory}>
         <SearchForm initialQuery={isSearch ? context.query : memory.read().query}
           onEdit={isSearch ? undefined : (query) => memory.remember({ query })}
           onQuery={(query) => {

@@ -26,15 +26,16 @@ export function SearchForm({ initialQuery = '', onQuery, onEdit }: {
 
   return (
     <form role="search" aria-label="Pencarian produk" className="search-form" onSubmit={submit}>
-      <label htmlFor="product-query">Cari produk</label>
+      <label className="sr-only" htmlFor="product-query">Cari produk</label>
+      <p className="sr-only" id="search-help">Masukkan nama, merek, atau model produk.</p>
       <div className="search-controls">
         <div className="search-field">
           <Search size={20} aria-hidden="true" />
           <input
             id="product-query" ref={input} type="search" value={text}
-            placeholder="Contoh: laptop" autoComplete="off"
+            placeholder="Cari nama, merek, atau model" autoComplete="off"
             aria-invalid={invalid || undefined}
-            aria-describedby={invalid ? 'search-error' : undefined}
+            aria-describedby={invalid ? 'search-help search-error' : 'search-help'}
             onChange={(event) => {
               const value = event.target.value
               setText(value)

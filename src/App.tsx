@@ -2,7 +2,7 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import { BrowserRouter, Route, Routes, useLocation, useNavigationType } from 'react-router'
 import { PageHistory } from './app/history'
 import type { EntryState } from './app/history'
-import { catalog } from './data/discoveryCatalog'
+import { SiteFooter } from './app/SiteFooter'
 import { HomePage } from './pages/HomePage'
 import { DiscoveryPage } from './pages/DiscoveryPage'
 
@@ -47,20 +47,12 @@ function Frame({ entryId, history }: {
         document.getElementById('content')?.focus()
       }}>Lewati ke konten</a>
       <Routes>
-        <Route index element={<HomePage categories={catalog.categories} memory={memory} />} />
+        <Route index element={<HomePage memory={memory} />} />
         <Route path="/search" element={<DiscoveryPage kind="search" memory={memory} entryId={entryId} />} />
         <Route path="/kategori/:parentId?/:childId?" element={<DiscoveryPage kind="category" memory={memory} entryId={entryId} />} />
         <Route path="*" element={<DiscoveryPage kind="category" memory={memory} entryId={entryId} />} />
       </Routes>
-      <footer className="site-footer">
-        <div className="site-container footer-layout">
-          <strong>KlikGalaxy</strong>
-          <section aria-labelledby="prototype-info">
-            <h2 id="prototype-info" tabIndex={-1}>Prototipe akademik</h2>
-            <p>Redesign penelusuran produk dengan katalog dan harga simulasi. Ini adalah proyek akademik independen dari toko Galaxy Solusindo.</p>
-          </section>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   )
 }

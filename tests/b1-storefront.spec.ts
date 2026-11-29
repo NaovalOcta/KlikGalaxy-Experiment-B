@@ -40,12 +40,11 @@ test('B1-AC-02 · navigasi kategori dan pencarian langsung memulihkan entri terf
 
 test('B1-AC-01/04 · notebook, ilustrasi kampanye dan keterangan prototipe', async ({ page }) => {
   await page.goto('/')
-  const campaign = page.getByRole('region', { name: 'Laptop untuk kerja dan gaming' })
+  const campaign = page.getByRole('region', { name: 'Sorotan promosi' })
   await expect(campaign.getByText('Simulasi promosi')).toBeVisible()
-  await campaign.getByRole('link', { name: 'Laptop Kerja' }).click()
+  await campaign.getByRole('link', { name: 'Jelajahi laptop kerja' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Kategori: Laptop / Laptop Kerja')
-  await page.getByRole('link', { name: 'Prototipe akademik' }).click()
-  await expect(page.getByRole('heading', { name: 'Prototipe akademik' })).toBeFocused()
+  await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Prototipe akademik' })).toBeVisible()
   await page.goto('/search?q=notebook&min=10000000&max=10499000&brand=acer')
   await expect(page.locator('[data-product-id]')).toHaveCount(1)
   await expect(page.locator('[data-product-id]')).toHaveAttribute('data-product-id', 'kg-acer-al14-44p-r1xh')

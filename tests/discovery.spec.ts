@@ -71,12 +71,12 @@ async function evidence(page: Page, testInfo: TestInfo, name: string) {
 
 test('AC-01/05/12/13 · Beranda menampilkan dua jalur dan promosi sekunder', async ({ page }, testInfo) => {
   await page.goto('/')
-  await expect(categoryTitle(page)).toHaveText('Temukan produk komputer')
+  await expect(categoryTitle(page)).toHaveText('Jelajahi kategori')
   await expect(input(page)).toBeInViewport()
   await expect(page.getByRole('button', { name: 'Laptop', exact: true })).toBeInViewport()
-  const order = await page.locator('[role="search"], #category-title, #promo-title, #store-title').evaluateAll((nodes) =>
+  const order = await page.locator('[role="search"], #page-title, #promo-title, #store-title').evaluateAll((nodes) =>
     nodes.map((node) => node.id || node.getAttribute('role')))
-  expect(order).toEqual(['search', 'category-title', 'promo-title', 'store-title'])
+  expect(order).toEqual(['search', 'page-title', 'promo-title', 'store-title'])
   await checkViewport(page)
   for (const target of [input(page), page.getByRole('button', { name: 'Cari', exact: true }), page.getByRole('button', { name: 'Laptop', exact: true })]) {
     const box = await target.boundingBox()
@@ -188,7 +188,7 @@ test('AC-01/04/10/11/12/13 · Induk dan subkategori sesuai registry', async ({ p
     await checkViewport(page)
     if (path.childId === 'laptop-kerja') await evidence(page, testInfo, 'kategori-laptop-kerja')
     await page.getByRole('link', { name: 'Kembali ke Beranda' }).press('Enter')
-    await expect(categoryTitle(page)).toHaveText('Temukan produk komputer')
+    await expect(categoryTitle(page)).toHaveText('Jelajahi kategori')
     await expect(group).toHaveAttribute('aria-expanded', 'false')
   }
   await page.getByRole('button', { name: 'Laptop', exact: true }).click()
@@ -340,7 +340,7 @@ test('AC-11 · Back, Forward, refresh, snapshot Beranda dan penyimpanan diblokir
   await page.evaluate(() => window.scrollTo(0, 300))
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(300)
   await page.goForward()
-  await expect(categoryTitle(page)).toHaveText('Temukan produk komputer')
+  await expect(categoryTitle(page)).toHaveText('Jelajahi kategori')
   await page.goBack()
   await expect(page).toHaveURL(categoryUrl)
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(300)

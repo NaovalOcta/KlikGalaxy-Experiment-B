@@ -1,8 +1,10 @@
 import { createElement } from 'react'
-import { Cable, HardDrive, Laptop, Layers3 } from 'lucide-react'
+import { Cable, Gamepad2, HardDrive, Laptop, Layers3 } from 'lucide-react'
 
 const categoryIcons = new Map([
   ['laptop', Laptop],
+  ['laptop-kerja', Laptop],
+  ['laptop-gaming', Gamepad2],
   ['komponen-pc', HardDrive],
   ['aksesori', Cable],
   ['ssd', HardDrive],
