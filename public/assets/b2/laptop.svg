@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="screen" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102a52"/>
+      <stop offset="1" stop-color="#028cdb"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d2dbe6"/><stop offset="1" stop-color="#667588"/>
+    </linearGradient>
+    <pattern id="keys" width="12" height="8" patternUnits="userSpaceOnUse">
+      <rect width="9" height="5" rx="1" fill="#253343"/>
+    </pattern>
+  </defs>
+  <ellipse cx="160" cy="174" rx="142" ry="11" fill="#0f172a" opacity=".12"/>
+  <path d="M50 25q0-8 8-8h204q8 0 8 8l7 115H43z" fill="#141c27" stroke="#536175" stroke-width="3"/>
+  <path d="M60 29h200l6 102H54z" fill="url(#screen)"/>
+  <path d="M55 131 163 66 201 29h59l6 102z" fill="#31b3fa" opacity=".76"/>
+  <path d="m93 131 81-49 23 15 65-49 4 83z" fill="#0e65b3"/>
+  <path d="m55 131 83-54 44-48h33l-86 81z" fill="#9fddf9" opacity=".39"/>
+  <circle cx="160" cy="23" r="1.6" fill="#8d9aaa"/>
+  <path d="M43 140h234l34 23q3 7-7 8H16q-10-1-7-8z" fill="url(#metal)" stroke="#566477" stroke-width="2"/>
+  <path d="M62 143h196l16 13H46z" fill="url(#keys)"/>
+  <path d="M134 158h52l5 4h-62z" fill="#dae0e7" stroke="#637183"/>
+  <path d="M12 168h296l-4 6H16z" fill="#3b4756"/>
+</svg>

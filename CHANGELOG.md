@@ -4,7 +4,36 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 ## [Unreleased]
 
-- Tinjauan pemilik dan sinkronisasi Git manual untuk konfigurasi Vercel B1. Verifikasi hosted menunggu Preview otomatis dari commit konfigurasi.
+- Tinjauan pemilik atas kandidat B2 lokal. Sinkronisasi Git dan verifikasi hosted B2 mengikuti otorisasi terpisah.
+
+<a id="v0-3-0"></a>
+
+## [v0.3.0] - 2026-11-29
+
+**B2 · Storefront UI/UX Refinement.** Refinement atas permintaan pemilik setelah review B1. D-B2-01–10, lima referensi utama, dan lima mockup tambahan terintegrasi menjadi masukan desain. Kandidat lokal menggunakan baseline `development` pada `4a79219`.
+
+### Ditambahkan
+
+- Menambahkan tiga ilustrasi kategori orisinal, variasi editorial Gaming, dan panel editorial SSD. Ketiga editorial simulasi memiliki tujuan katalog yang sah.
+- Menambahkan rak Laptop Kerja dan Laptop Gaming dengan empat produk awal dari urutan ID masing-masing subkategori dan tautan **Lihat semua**.
+- Menambahkan navigasi kategori global yang dapat dioperasikan dengan keyboard, menyimpan keadaan menu saat Back, dan mengembalikan fokus setelah Escape.
+
+### Diubah
+
+- Meringkas header arang dengan Search berikon, placeholder baru, tombol Cari, label programatis dan petunjuk aksesibel. Keterangan akademik berada di footer bersama.
+- Memperbarui kategori dengan hitungan dari katalog dan tautan subkategori bergaya arang. Menata footer gelap dalam grup identitas, katalog, subkategori dan informasi toko.
+- Memperbesar slot media kartu vertikal dan menata ulang nama, metadata dan harga simulasi di kedua listing serta rak. Pemetaan produk dan fallback B1 tetap dipakai.
+- Menyelaraskan tiga bidang versi paket ke 0.3.0 setelah gate pra-versi, dengan resolusi dependensi yang sama.
+
+### Diperbaiki
+
+- Memberi ruang terpisah untuk ilustrasi panel pendamping agar teks tablet tidak bertumpuk. Menyesuaikan placeholder smartphone kompak serta radius panel utama.
+- Melengkapi tangkapan halaman penuh dengan decode gambar lazy-load pada prod build. Menyesuaikan locator daftar induk untuk membedakannya dari tautan rak.
+
+### Bukti dan validasi
+
+- Typecheck, lint, build, **34/34 Vitest**, **31/31 Playwright**, dan **24/24 pemeriksaan HTTP** lulus. Cakupan lokal memenuhi **13/13 AC bersama, 12/12 gate B1, dan 10/10 gate B2**.
+- Nama dan harga pertama Search `laptop` utuh di 390 × 844 dan 1440 × 900. Audit mencakup enam viewport, 60 tangkapan, dan 18 dekode aset. Referensi tambahan VR-11 dan VR-12 belum ditemukan. [Laporan B2](docs/b2-evidence/REPORT.md) · [Keterlacakan](docs/b2-evidence/REQUIREMENTS-TRACEABILITY.md)
 
 <a id="v0-2-0"></a>
 
@@ -87,8 +116,10 @@ Pada audit B0, perpindahan antar konteks kategori masih melalui Beranda dan slot
 | Tanggal | Lingkungan | Cabang dan SHA | Konten aplikasi | Pemicu, status, dan rekaman |
 | --- | --- | --- | --- | --- |
 | 29 November 2026, 06.27 WIB | Production | `main` · `249557be87327b26d32528607d6a64ae283154ea` | React/Vite Starter. Label checkpoint retrospektif v0.0.1, metadata npm `0.0.0`. | Deployment sumber Git dipicu melalui ChatGPT untuk verifikasi infrastruktur. Status `READY`, domain stabil HTTP 200. ID `dpl_DTmey2v1nBb1nn8yLy9qLfxSLEoS`. [Rekaman deployment](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/DTmey2v1nBb1nn8yLy9qLfxSLEoS) |
+| 29 November 2026, 06.58.56 WIB | Preview | `development` · `4a792197eda67c037f5f31c3d9f71b1518faec28` | B1 v0.2.0 dengan konfigurasi deployment. | Sumber Git, `READY`. ID `dpl_8DnrzVtAi4Zq5fyKEiYgBHMCZyzi`. [Rekaman Preview](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/8DnrzVtAi4Zq5fyKEiYgBHMCZyzi) |
+| 29 November 2026, 07.00.50 WIB | Production | `main` · `3d4b23b37d1dc5427341a8a725b374d9a8c08eab` | B1 v0.2.0. | Sumber Git, `READY`, alias domain stabil terkonfirmasi. ID `dpl_9vaeQfNUcg8BBTsuCaadw2xUP1QA`. [Rekaman Production](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/9vaeQfNUcg8BBTsuCaadw2xUP1QA) |
 
-Versi **0.2.0** berada pada checkpoint pengembangan B1. Riwayat ini mencatat verifikasi kandidat yang signifikan, publikasi Production, dan rollback. Rebuild atau deployment ulang pada checkpoint yang sama mempertahankan versinya.
+Status `READY`, sumber, dan alias tercatat pada Vercel. Metadata versi diperiksa dari commit sumber yang tersedia secara lokal. Bukti verifikasi menyeluruh rute, aset, header dan interaksi pada hosted B1 belum tersedia. B2 v0.3.0 berada pada checkpoint kandidat lokal. Rebuild atau deployment ulang pada checkpoint yang sama mempertahankan versinya.
 
 ## Kebijakan versi pengembangan
 
@@ -101,6 +132,6 @@ Experiment B memakai satu urutan versi aplikasi independen untuk Development dan
 | PATCH | Naik untuk perbaikan lebih kecil atau pemeliharaan yang ditetapkan sebagai checkpoint tersendiri. |
 | Versi tetap | Audit, dokumentasi, revisi spesifikasi, serta deployment dan verifikasi yang masih terkait dengan checkpoint yang sama mempertahankan versinya. |
 
-Gunakan **Unreleased** untuk pekerjaan yang belum masuk checkpoint. v0.0.1 dan v0.1.0 mengindeks starter dan B0 secara retrospektif ketika metadata npm masih 0.0.0. B1 adalah satu checkpoint fungsional **0.2.0**. Paket internal pengerjaan dan rerun QA berada pada checkpoint yang sama.
+Gunakan **Unreleased** untuk pekerjaan yang belum masuk checkpoint. v0.0.1 dan v0.1.0 mengindeks starter dan B0 secara retrospektif ketika metadata npm masih 0.0.0. B1 adalah checkpoint fungsional **0.2.0** dan B2 adalah checkpoint refinement **0.3.0**. Paket internal pengerjaan dan rerun QA berada pada checkpoint yang sama.
 
-Versi aplikasi menandai checkpoint dan revisi spesifikasi menandai dokumen. SHA mengidentifikasi revisi sumber, ID deployment mengidentifikasi satu deployment, dan publikasi merupakan peristiwa terverifikasi. Versi Production mengikuti sumber yang berhasil diterapkan dari `main`. Publikasi pertama dapat memakai **0.2.0** jika kandidat yang sama lolos verifikasi. Rollback mengembalikan deployment yang melayani domain stabil dan mempertahankan riwayat pengembangan. [Milestone dan status versi](README.md#milestone-dan-status-versi)
+Versi aplikasi menandai checkpoint dan revisi spesifikasi menandai dokumen. SHA mengidentifikasi revisi sumber dan ID deployment mengidentifikasi satu deployment. Versi Production mengikuti sumber yang berhasil diterapkan dari `main`. Rollback mengembalikan deployment yang melayani domain stabil dan mempertahankan riwayat pengembangan. [Milestone dan status versi](README.md#milestone-dan-status-versi)

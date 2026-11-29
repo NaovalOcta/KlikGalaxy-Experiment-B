@@ -3,6 +3,7 @@ export interface PageSnapshot {
   focus?: string
   query?: string
   category?: string
+  categoryMenuOpen?: boolean
   filterOpen?: boolean
 }
 

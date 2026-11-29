@@ -43,16 +43,17 @@ export function ProductCard({ product, related }: { product: Product; related: b
       <ProductImage product={product} />
       <div className="product-content">
         {related && <p className="related-label">Produk terkait</p>}
-        <p className="product-type">{product.product_type} <span aria-hidden="true">·</span> {product.brand}</p>
         <h3>{product.name}</h3>
+        <p className="product-type">{product.product_type} · {product.brand}
+          {product.model && <> · <span className="product-model">Model {product.model}</span></>}
+        </p>
+        {specs.length > 0 && <ul className="product-specs" aria-label="Spesifikasi ringkas">
+          {specs.map(({ key, summary }) => <li key={key}>{summary}</li>)}
+        </ul>}
         <div className="price-display">
           <span>{formatPrice(product.price_idr)}</span>
           <p>Harga simulasi</p>
         </div>
-        {product.model && <p className="product-model">Model {product.model}</p>}
-        {specs.length > 0 && <ul className="product-specs" aria-label="Spesifikasi ringkas">
-          {specs.map(({ key, summary }) => <li key={key}>{summary}</li>)}
-        </ul>}
       </div>
     </li>
   )

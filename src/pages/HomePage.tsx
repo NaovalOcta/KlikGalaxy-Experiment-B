@@ -2,20 +2,56 @@ import { ArrowRight } from 'lucide-react'
 import { Link, useNavigate } from 'react-router'
 import type { EntryMemory } from '../app/history'
 import { SiteHeader } from '../app/SiteHeader'
-import type { Category } from '../data/catalog'
+import media from '../data/b2-storefront-media.json'
+import { catalog } from '../data/discoveryCatalog'
 import { CategoryNav } from '../features/discovery/components/CategoryNav'
+import { ProductCard } from '../features/discovery/components/ProductCard'
 import { SearchForm } from '../features/discovery/components/SearchForm'
 
-export function HomePage({ categories, memory }: { categories: readonly Category[]; memory: EntryMemory }) {
+const groups = catalog.categories.map((parent) => ({
+  parent,
+  count: catalog.category(parent.id)?.matches.length ?? 0,
+}))
+
+const editorials = [
+  {
+    parentId: 'laptop', childId: 'laptop-kerja', theme: 'work',
+    title: 'Ruang kerja,', accent: 'potensi baru.',
+    description: 'Temukan laptop untuk bekerja, belajar, dan produktivitas harian.',
+    action: 'Jelajahi laptop kerja', artwork: media.reuse.workbench,
+    shelfDescription: 'Bandingkan pilihan laptop untuk bekerja, belajar, dan kebutuhan sehari-hari.',
+  },
+  {
+    parentId: 'laptop', childId: 'laptop-gaming', theme: 'gaming',
+    title: 'Siap menjelajah gaming?',
+    description: 'Jelajahi laptop untuk bermain dan komputasi.',
+    action: 'Lihat laptop gaming', artwork: media.assets.gaming,
+    shelfDescription: 'Jelajahi laptop gaming dan bandingkan spesifikasinya.',
+  },
+  {
+    parentId: 'komponen-pc', childId: 'ssd', theme: 'storage',
+    title: 'Ruang lebih luas.',
+    description: 'Temukan pilihan penyimpanan SSD.',
+    action: 'Lihat SSD', artwork: media.assets.ssd,
+  },
+].flatMap((editorial) => {
+  const scope = catalog.category(editorial.parentId, editorial.childId)
+  if (!scope?.child) return []
+  return [{
+    ...editorial,
+    label: scope.child.label,
+    destination: `/kategori/${encodeURIComponent(scope.parent.id)}/${encodeURIComponent(scope.child.id)}`,
+    products: scope.matches.slice(0, 4).map(({ product }) => product),
+  }]
+})
+
+export function HomePage({ memory }: { memory: EntryMemory }) {
   const navigate = useNavigate()
   const snapshot = memory.read()
-  const laptop = categories.find(({ id }) => id === 'laptop')
-  const work = laptop?.children.find(({ id }) => id === 'laptop-kerja')
-  const gaming = laptop?.children.find(({ id }) => id === 'laptop-gaming')
 
   return (
     <>
-      <SiteHeader isHome>
+      <SiteHeader isHome memory={memory}>
         <SearchForm
           initialQuery={snapshot.query}
           onEdit={(query) => memory.remember({ query })}
@@ -23,35 +59,49 @@ export function HomePage({ categories, memory }: { categories: readonly Category
         />
       </SiteHeader>
       <main id="content" tabIndex={-1} className="site-container home-page">
-        <div className="home-intro">
-          <h1 id="page-title" tabIndex={-1}>Temukan produk komputer</h1>
-          <p>Bandingkan laptop, komponen PC, dan aksesori sesuai kebutuhan dan anggaran.</p>
-        </div>
-        <CategoryNav
-          categories={categories} initialOpen={snapshot.category}
-          onOpen={(category) => memory.remember({ category })}
-        />
-        {laptop && work && gaming && (
+        <CategoryNav groups={groups} initialOpen={snapshot.category}
+          onOpen={(category) => memory.remember({ category })} />
+        {editorials.length > 0 && (
           <section className="campaign" aria-labelledby="promo-title">
-            <div className="campaign-copy">
-              <p className="campaign-label">Simulasi promosi</p>
-              <h2 id="promo-title">Laptop untuk kerja dan gaming</h2>
-              <p>Mulai dari jenis penggunaan, lalu bandingkan spesifikasi dan harga di katalog.</p>
-              <div className="campaign-links">
-                {[work, gaming].map((category) => (
-                  <Link key={category.id} id={`campaign-${category.id}`} to={`/kategori/${laptop.id}/${category.id}`}>
-                    {category.label}<ArrowRight size={16} aria-hidden="true" />
-                  </Link>
-                ))}
-              </div>
+            <div className="section-heading">
+              <h2 id="promo-title">Sorotan promosi</h2>
+              <p>Simulasi promosi</p>
             </div>
-            <img className="campaign-image" src="/assets/b1/workbench.webp" width="900" height="600" alt="" />
+            <div className="campaign-grid">
+              {editorials.map((editorial) => (
+                <article className={`editorial editorial-${editorial.theme}`} key={editorial.childId}>
+                  <div className="editorial-copy">
+                    <h3>{editorial.title}{editorial.accent && <span>{editorial.accent}</span>}</h3>
+                    <p>{editorial.description}</p>
+                    <img className="editorial-image" src={editorial.artwork.path} alt="" decoding="async"
+                      width={editorial.artwork.width} height={editorial.artwork.height} />
+                    <Link id={`campaign-${editorial.childId}`} to={editorial.destination}
+                      className={editorial.theme === 'work' ? 'button primary' : 'editorial-link'}>
+                      {editorial.action}<ArrowRight size={17} aria-hidden="true" />
+                    </Link>
+                  </div>
+                </article>
+              ))}
+            </div>
           </section>
         )}
-        <section className="store-info" aria-labelledby="store-title">
-          <h2 id="store-title">Informasi toko</h2>
-          <p>Galaxy Solusindo (Gasol) · Malang dan Surabaya</p>
-        </section>
+        {editorials.filter(({ shelfDescription }) => shelfDescription).map((shelf) => (
+          <section className="product-shelf" key={shelf.childId} aria-labelledby={`shelf-${shelf.childId}`}>
+            <div className="section-heading shelf-heading">
+              <div>
+                <h2 id={`shelf-${shelf.childId}`}>{shelf.label}</h2>
+                <p>{shelf.shelfDescription}</p>
+              </div>
+              <Link id={`shelf-link-${shelf.childId}`} className="shelf-link" to={shelf.destination}
+                aria-label={`Lihat semua ${shelf.label}`}>
+                Lihat semua <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </div>
+            <ul className="cards-grid shelf-grid" aria-label={`Produk ${shelf.label}`}>
+              {shelf.products.map((product) => <ProductCard key={product.id} product={product} related={false} />)}
+            </ul>
+          </section>
+        ))}
       </main>
     </>
   )

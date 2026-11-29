@@ -1,6 +1,6 @@
 # KlikGalaxy Experiment B — Homepage Product Discovery UX Redesign
 
-Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B1 Independent Storefront v0.2.0** berawal dari implementasi one-shot B0 dan tersedia di GitHub pada `development` mulai commit `04be6f4`. Konfigurasi Vercel B1 telah lulus QA lokal dan menunggu tinjauan pemilik serta sinkronisasi Git manual. [Laporan B1](docs/b1-evidence/REPORT.md)
+Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** memperbarui navbar, kategori, kartu produk, editorial, rak produk, dan footer B1. Kandidat B2 telah diverifikasi secara lokal dan menunggu review pemilik. Domain Production menunjuk ke B1 v0.2.0 berdasarkan rekaman Vercel. [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
 
 ## Masalah dan tujuan redesign
 
@@ -31,19 +31,20 @@ Kelima dokumen berstatus **B1 Revised Draft — Pending Review**. Handoff B1 men
 | **Experiment A — PRD Only** | PRD bersama dan katalog Frozen, dengan implementasi independen. |
 | **Experiment B — PRD + UX Skill** | PRD dan katalog yang sama, ditambah lima spesifikasi UX yang digunakan dalam implementasi. Revisi 0.3 dipakai pada B0 dan revisi 0.4 merupakan intervensi pasca-B0. |
 
-Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum menetapkan penggunaan paket eksternal UX eksklusif B. B1 juga mendapat manfaat dari audit B0, pelajaran proses A, dan reuse ilustrasi produk terkontrol sesuai D-03. [Register dan batas pengukuran](docs/b1-evidence/EVALUATION-METRICS.md)
+Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum menetapkan penggunaan paket eksternal UX eksklusif B. B1 memakai audit B0, pelajaran proses A, dan reuse ilustrasi terkontrol sesuai D-03. B2 merupakan refinement yang diminta pemilik setelah review B1, dengan sepuluh keputusan desain, lima referensi utama, dan lima mockup terintegrasi yang diperiksa. [Evaluasi B2](docs/b2-evidence/EVALUATION-METRICS.md) · [Pemetaan referensi](docs/b2-evidence/VISUAL-REFERENCE-MAPPING.md)
 
 ## Fitur yang tersedia
 
 | Area | Perilaku |
 | --- | --- |
-| Beranda | Gunakan Search di header atau buka salah satu dari tiga kelompok kategori. Subkategori dan **Lihat semua** muncul pada kelompok terbuka. Editorial menawarkan eksplorasi Laptop Kerja dan Laptop Gaming sebagai promosi simulasi. |
+| Beranda | Gunakan Search di header atau buka salah satu dari tiga kelompok kategori bergambar. Subkategori dan tautan daftar induk muncul pada kelompok terbuka. Tiga editorial simulasi menuju Laptop Kerja, Laptop Gaming, dan SSD. |
+| Rak produk | Laptop Kerja dan Laptop Gaming masing-masing menampilkan empat entri awal dalam urutan ID katalog. **Lihat semua** membuka listing subkategori. |
 | Search Results | Cari dari ketiga template dengan **Cari** atau Enter. Judul menunjukkan kueri dan formulir dapat disunting. Untuk alias `laptop` dan `notebook`, 51 kecocokan langsung diikuti 6 **Produk terkait**. Nama atau model tepat diprioritaskan untuk kueri lain. **Ubah kata kunci** memulihkan kueri tanpa hasil. |
 | Category Product Listing | Induk mencakup produk turunannya dan judul menampilkan lokasi. Tautan kontekstual memungkinkan perpindahan langsung ke induk, anak, atau saudara, serta menyediakan alternatif untuk kelompok sah yang kosong. |
-| Kartu produk | Kedua daftar merender nama penuh, jenis, merek, harga aktif simulasi, model bila ada dan maksimal dua spesifikasi sumber. Ilustrasi lokal berlabel memakai slot stabil dengan ikon generik untuk fallback. |
+| Kartu produk | Kedua daftar dan rak memakai kartu yang sama. Media diikuti nama lengkap, jenis, merek, model bila ada, maksimal dua spesifikasi, dan harga aktif berlabel simulasi. Slot media vertikal stabil saat gambar beralih ke fallback. |
 | Filter | Batas minimum dan maksimum inklusif. Harga dan satu merek dapat dikombinasikan dengan AND. Draf berlaku sesudah **Terapkan filter**. Lepas chip, hapus semua filter atau ubah filter untuk memulihkan daftar. Masukan invalid mempertahankan hasil valid terakhir. |
 | URL dan riwayat | `q` menjaga kueri. `min`, `max` dan `brand` berisi filter terapan. Konteks baru memakai push dan perubahan filter memakai replace. Back/Forward memulihkan entri dan UI yang tercatat di memori. Refresh membangun ulang keadaan dari URL. |
-| Responsivitas dan aksesibilitas | Sidebar filter desktop berubah menjadi disclosure inline pada layar kecil. Chip tetap terlihat saat panel tertutup. Kontrol utama menyediakan label, fokus terlihat, navigasi keyboard dan status jumlah hasil. Keterangan akademik dapat dibuka dari header setiap template. |
+| Responsivitas dan aksesibilitas | Search bersama menyediakan nama programatis “Cari produk”, petunjuk, placeholder dan tombol Cari. Sidebar filter berubah menjadi disclosure inline pada layar kecil. Chip tetap tersedia saat panel tertutup. Footer bersama memuat navigasi katalog, informasi toko, dan keterangan akademik. |
 
 ### Alur yang dapat dicoba
 
@@ -55,14 +56,14 @@ Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum m
 
 ## Pratinjau aplikasi
 
-| Tampilan B1 | Desktop 1440 × 900 | Smartphone 390 × 844 |
+| Tampilan B2 | Desktop 1440 × 900 | Smartphone 390 × 844 |
 | --- | --- | --- |
-| Beranda | [Viewport](docs/b1-evidence/screenshots/1440x900-home.png) · [Halaman penuh](docs/b1-evidence/screenshots/1440x900-home-full.png) | [Viewport](docs/b1-evidence/screenshots/390x844-home.png) · [Halaman penuh](docs/b1-evidence/screenshots/390x844-home-full.png) |
-| Search laptop | [Desktop](docs/b1-evidence/screenshots/1440x900-laptop.png) | [Smartphone](docs/b1-evidence/screenshots/390x844-laptop.png) |
-| Laptop Gaming | [Desktop](docs/b1-evidence/screenshots/1440x900-gaming.png) | [Smartphone](docs/b1-evidence/screenshots/390x844-gaming.png) |
-| Filter Acer aktif | [Desktop](docs/b1-evidence/screenshots/1440x900-filtered.png) | [Smartphone](docs/b1-evidence/screenshots/390x844-filtered.png) |
+| Beranda | [Viewport](docs/b2-evidence/screenshots/1440x900-home.png) · [Halaman penuh](docs/b2-evidence/screenshots/1440x900-home-full.png) | [Viewport](docs/b2-evidence/screenshots/390x844-home.png) · [Halaman penuh](docs/b2-evidence/screenshots/390x844-home-full.png) |
+| Search laptop | [Desktop](docs/b2-evidence/screenshots/1440x900-laptop.png) | [Smartphone](docs/b2-evidence/screenshots/390x844-laptop.png) |
+| Laptop Gaming | [Desktop](docs/b2-evidence/screenshots/1440x900-gaming.png) | [Smartphone](docs/b2-evidence/screenshots/390x844-gaming.png) |
+| Filter Acer aktif | [Desktop](docs/b2-evidence/screenshots/1440x900-filtered.png) | [Smartphone](docs/b2-evidence/screenshots/390x844-filtered.png) |
 
-[Galeri enam viewport B1](docs/b1-evidence/evidence-index.md) · [Galeri historis B0](docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/evidence-index.md#tangkapan-layar)
+[Galeri enam viewport B2](docs/b2-evidence/evidence-index.md) · [Galeri historis B1](docs/b1-evidence/evidence-index.md) · [Galeri historis B0](docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/evidence-index.md#tangkapan-layar)
 
 ## Teknologi
 
@@ -82,8 +83,8 @@ Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum m
 
 ## Struktur dan aliran data
 
-- [Router dan shell](src/App.tsx) menangani tiga template, footer, skip link dan fokus navigasi. [SiteHeader](src/app/SiteHeader.tsx) menyajikan formulir Search bersama. [PageHistory](src/app/history.ts) menyimpan snapshot sementara per entri.
-- [HomePage](src/pages/HomePage.tsx) menyusun kategori dan editorial. [DiscoveryPage](src/pages/DiscoveryPage.tsx) membaca konteks, registry dan URL, lalu mengatur daftar dasar serta filter terapan.
+- Router dan shell menangani tiga template, skip link, fokus navigasi, dan snapshot UI per entri. Header dan footer berbagi registry katalog. [App](src/App.tsx) · [SiteHeader](src/app/SiteHeader.tsx) · [SiteFooter](src/app/SiteFooter.tsx) · [PageHistory](src/app/history.ts)
+- Beranda menyusun kategori, editorial, dan rak. DiscoveryPage membaca konteks, registry dan URL, lalu mengatur daftar dasar serta filter terapan. [HomePage](src/pages/HomePage.tsx) · [DiscoveryPage](src/pages/DiscoveryPage.tsx)
 - [Komponen discovery](src/features/discovery/components/) berbagi kartu, navigasi, status hasil, kontrol, pesan validasi dan pemulihan. [Model discovery](src/features/discovery/model/) membentuk indeks, ranking, cakupan kategori, filter dan resolusi aset.
 - [Loader katalog](src/data/catalog.ts) mengimpor JSON beku. Model memvalidasi identitas, harga, alias dan relasi sebelum dipakai. [Manifest visual B1](src/data/b1-product-media.json) memetakan media lokal di luar paket Frozen.
 - [Pengujian browser](tests/) memuat build produksi dan menggunakan fixture terisolasi untuk variasi katalog. [Dokumentasi dan bukti](docs/) menyimpan sumber persyaratan, audit historis dan QA B1.
@@ -106,7 +107,7 @@ npm.cmd run build
 npm.cmd run preview -- --host 127.0.0.1
 ```
 
-Build biasa ditulis ke `dist/`. Prosedur audit menggunakan direktori build dan keluaran tes terisolasi. [Reproduksi QA](docs/b1-evidence/evidence-index.md#reproduksi)
+Build biasa ditulis ke `dist/`. Prosedur audit menggunakan direktori build dan keluaran tes terisolasi. [Reproduksi QA](docs/b2-evidence/evidence-index.md#reproduksi)
 
 ## Hosting dan Deployment
 
@@ -116,10 +117,10 @@ Log starter menunjukkan build dari akar repositori, instalasi npm dengan `packag
 
 | Lingkungan | Cabang dan fungsi | Status pada 29 November 2026 |
 | --- | --- | --- |
-| Preview | `development`, verifikasi dengan Vercel Authentication | Kandidat B1 v0.2.0 lulus QA lokal. Preview otomatis untuk commit konfigurasi menunggu push manual. |
-| Production | `main`, domain stabil | Deployment awal starter dari `249557b` berstatus `READY`. Domain stabil mengembalikan HTTP 200. Publikasi B1 menunggu verifikasi Preview dan persetujuan pemilik. [Domain stabil](https://klikgalaxy-exp-b.vercel.app) · [Rekaman deployment starter](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/DTmey2v1nBb1nn8yLy9qLfxSLEoS) |
+| Preview | `development`, Vercel Authentication | B1 v0.2.0 dari `4a79219` berstatus `READY`. [Deployment Preview B1](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/8DnrzVtAi4Zq5fyKEiYgBHMCZyzi) |
+| Production | `main`, domain stabil | B1 v0.2.0 dari `3d4b23b` berstatus `READY` dan memiliki alias domain stabil. [Domain stabil](https://klikgalaxy-exp-b.vercel.app) · [Deployment Production B1](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-b/9vaeQfNUcg8BBTsuCaadw2xUP1QA) |
 
-Alias starter yang tercatat adalah `klikgalaxy-exp-b-naovaloctas-projects.vercel.app` dan `klikgalaxy-exp-b-git-main-naovaloctas-projects.vercel.app`. URL deployment spesifiknya adalah `klikgalaxy-exp-m4h1sak48-naovaloctas-projects.vercel.app`. [Riwayat deployment](CHANGELOG.md#riwayat-deployment)
+Status, cabang, SHA dan alias dikonfirmasi melalui Vercel. Bukti pemeriksaan end-to-end hosted B1 belum tersedia dalam rekaman lokal. [Riwayat deployment](CHANGELOG.md#riwayat-deployment)
 
 [`vercel.json`](vercel.json) menulis ulang `/search` serta rute induk dan subkategori berslug ke `/index.html` untuk akses langsung dan refresh. Aplikasi menangani pemulihan untuk slug kategori yang tidak terdaftar. File statis yang hilang dan rute di luar cakupan mengikuti penanganan hosting. Konfigurasi menetapkan `X-Robots-Tag: noindex, nofollow` untuk pengendalian pengindeksan. Vercel Authentication mengatur akses.
 
@@ -129,9 +130,9 @@ Alias starter yang tercatat adalah `klikgalaxy-exp-b-naovaloctas-projects.vercel
 2. Pemilik meninjau diff lalu melakukan commit dan push ke `development` secara manual. Integrasi GitHub Vercel memicu Preview otomatis.
 3. Verifikasi Preview berdasarkan SHA dan status `READY`. Periksa akses anonim, rute langsung dan refresh, kueri serta riwayat, aset dan MIME, 404 untuk aset yang hilang, header, runtime, dan isolasi Production.
 4. Setelah verifikasi hosted, penyelesaian temuan kritis, peninjauan izin distribusi, dan persetujuan pemilik, pemilik membuat serta menggabungkan PR secara manual ke `main`. Integrasi GitHub memicu deployment Production.
-5. Verifikasi SHA, versi, domain stabil, dan fungsi Production sebelum mencatat publikasi B1.
+5. Verifikasi SHA, versi, domain stabil, dan fungsi Production sebelum mencatat publikasi checkpoint.
 
-QA konfigurasi pada 29 November 2026 mencakup pemeriksaan skema Vercel untuk properti yang digunakan, simulasi 15 kasus routing, typecheck, lint, build, 34 unit test, 27 E2E, dan 24 pemeriksaan browser tambahan. Build, hasil E2E, dan audit browser ditulis ke subdirektori terisolasi di `test-results-b1/`. Hasil fixture Playwright dan Vite Preview menguji aplikasi lokal. Pemeriksaan respons HTTP dan header B1 di Vercel menunggu Preview dari commit konfigurasi. [Alur deployment Git](https://vercel.com/docs/git)
+QA konfigurasi B1 pada 29 November 2026 mencakup pemeriksaan skema untuk properti yang digunakan dan simulasi 15 kasus routing. Fixture Playwright dan Vite Preview menguji build lokal. Pemeriksaan routing, MIME, header, dan akses hosted berlaku pada tahap deployment. [Alur deployment Git](https://vercel.com/docs/git)
 
 ## Pengujian
 
@@ -157,6 +158,8 @@ QA konfigurasi pada 29 November 2026 mencakup pemeriksaan skema Vercel untuk pro
 
 QA B1 memakai Chrome headless 158.0.8127.38 dan perangkat smartphone emulasi. Pemeriksaan HTTP mencakup enam viewport dan 50 capture, ditambah fixture katalog dalam E2E. [Traceability](docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md) · [Indeks bukti](docs/b1-evidence/evidence-index.md) · [Laporan historis B0](docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/00-Laporan-Audit.md)
 
+QA B2 v0.3.0 mencatat **5/5 FR, 13/13 AC bersama, 12/12 gate B1, dan 10/10 gate B2** untuk cakupan lokal. Typecheck, lint, build, **34/34 Vitest**, **31/31 E2E**, dan **24/24 pemeriksaan HTTP** lulus. Nama dan harga pertama Search `laptop` tampil utuh pada 390 × 844 dan 1440 × 900. Audit Chrome mencakup enam viewport, 60 tangkapan layar, 12 pemeriksaan reflow tambahan, dan 18 dekode aset. [Keterlacakan B2](docs/b2-evidence/REQUIREMENTS-TRACEABILITY.md) · [Indeks bukti B2](docs/b2-evidence/evidence-index.md)
+
 ## Dataset beku dan asal data
 
 Dataset bersama **1.0.0 — Frozen** memuat 100 ID unik, 31 merek, tiga kategori induk, dan lima subkategori. Nama dan nilai harga aktif berasal dari snapshot KlikGalaxy. Harga ditampilkan sebagai simulasi.
@@ -174,11 +177,11 @@ Dataset bersama **1.0.0 — Frozen** memuat 100 ID unik, 31 merek, tiga kategori
 | [Manifest dataset](shared-data/dataset-manifest.json) | Versi, freeze, distribusi dan checksum. |
 | [Provenance](shared-data/data-provenance.csv) | Sumber rekaman dan status verifikasi serta izin foto. |
 
-B1 memakai 13 ilustrasi produk sintetis terkontrol untuk 95 produk, fallback generik untuk lima produk, dan satu visual kampanye orisinal. Seluruh 100 ID memiliki jalur fallback. Snapshot mencatat 100 referensi foto tanpa aset foto yang memenuhi syarat pakai. Kelayakan untuk publikasi perlu ditetapkan terpisah. [Provenance visual B1](docs/b1-evidence/ASSET-REVIEW.md)
+B2 mempertahankan 13 ilustrasi sintetis untuk 95 produk, ikon fallback untuk lima produk, dan jalur fallback untuk seluruh ID. B2 menambah tiga karya kategori dan satu varian gaming, serta memakai ulang Workbench B1. Kelayakan distribusi publik tetap menjadi gate rilis. [Aset B2](docs/b2-evidence/ASSET-REVIEW.md) · [Provenance visual B1](docs/b1-evidence/ASSET-REVIEW.md)
 
 ## Cakupan dan batas evaluasi
 
-Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, PDP penuh, backend, sorting, rekomendasi, dan aplikasi mobile terpisah berada di luar cakupan PRD. Pengukuran lokal mencakup Chromium dan emulasi responsif. Perangkat fisik, lintas engine, pembaca layar aktual, penggunaan peserta, dan kandidat B1 di Vercel belum diuji. [Enam parameter evaluasi](docs/b1-evidence/EVALUATION-METRICS.md)
+Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, PDP penuh, backend, sorting, rekomendasi, dan aplikasi mobile terpisah berada di luar cakupan PRD. Pengukuran lokal mencakup Chrome dan emulasi responsif. Perangkat fisik, browser lintas engine, pembaca layar aktual, pengujian peserta, verifikasi hosted B2, dan penerimaan akhir pemilik masih terbuka. [Enam parameter evaluasi](docs/b2-evidence/EVALUATION-METRICS.md)
 
 ## Milestone dan status versi
 
@@ -186,11 +189,14 @@ Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranj
 | --- | --- | --- |
 | [v0.0.1](CHANGELOG.md#v0-0-1) | Starter `249557b` | Label retrospektif. Metadata saat itu 0.0.0. |
 | [v0.1.0](CHANGELOG.md#v0-1-0) | B0 `17a81d2`, audit dan persiapan B1 | Label retrospektif. Metadata saat itu 0.0.0. |
-| [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22`, implementasi `04be6f4` | Checkpoint implementasi dan konfigurasi deployment lulus QA lokal. Metadata npm dan root lockfile 0.2.0. Preview konfigurasi menunggu sinkronisasi manual. |
+| [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22`, implementasi `04be6f4` | Checkpoint B1 lulus QA lokal. Preview dan Production berstatus `READY` berdasarkan rekaman Vercel. |
+| [v0.3.0](CHANGELOG.md#v0-3-0) | B2 dari `4a79219` | Kandidat lokal terverifikasi, menunggu review pemilik dan sinkronisasi manual. Metadata npm dan kedua bidang lockfile 0.3.0. |
 
 PRD **1.2**, dokumentasi B **0.4**, dataset Frozen **1.0.0**, dan manifest visual B1 **1.0.0** memiliki urutan revisi masing-masing. Development dan Production mengikuti satu urutan versi aplikasi. [Kebijakan versi](CHANGELOG.md#kebijakan-versi-pengembangan)
 
 ## Dokumentasi dan pemeliharaan
+
+- [Laporan B2](docs/b2-evidence/REPORT.md) · [Keterlacakan B2](docs/b2-evidence/REQUIREMENTS-TRACEABILITY.md)
 
 - [Laporan dan kesiapan B1](docs/b1-evidence/REPORT.md)
 - [Matriks persyaratan](docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md)

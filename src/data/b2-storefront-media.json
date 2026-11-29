@@ -1,0 +1,52 @@
+{
+  "assets": {
+    "laptop": {
+      "path": "/assets/b2/laptop.svg",
+      "context": "Kategori Laptop",
+      "format": "svg",
+      "width": 320,
+      "height": 200,
+      "sha256": "425f210362c5ebec6b0ad8e3dada2dc16504cf7a55a63a5f6c1309b5154fda0d"
+    },
+    "ssd": {
+      "path": "/assets/b2/ssd.svg",
+      "context": "Kategori Komponen PC dan editorial SSD",
+      "format": "svg",
+      "width": 320,
+      "height": 200,
+      "sha256": "3237aa0498923e06b9f8cea989d34e3e31fa67db46b095e5ae60f428f8ce2339"
+    },
+    "accessories": {
+      "path": "/assets/b2/accessories.svg",
+      "context": "Kategori Aksesori, kabel daya dan dudukan laptop",
+      "format": "svg",
+      "width": 320,
+      "height": 200,
+      "sha256": "d2bc3f72a4bdeb0f66826b2267a0312dc833fa50f4757df02a23e48d55c5fc7f"
+    },
+    "gaming": {
+      "path": "/assets/b2/gaming.svg",
+      "context": "Editorial Laptop Gaming",
+      "format": "svg",
+      "width": 320,
+      "height": 200,
+      "sha256": "6c0cf35ca14021ef7ebe6aca33cdda8c15f6f6c96c688adda28c1442a02edfd3"
+    }
+  },
+  "classification": "Ilustrasi representatif dekoratif, tanpa identitas model",
+  "origin": "Vektor orisinal B2. Gaming memakai geometri Laptop dengan palet dan grafis layar tersendiri.",
+  "eligibility": "Kandidat akademik lokal. Status lisensi proyek dan distribusi publik menunggu review.",
+  "disclosure": "Gambar kategori mengulang label tekstual. Visual editorial berada dalam bagian berlabel Simulasi promosi.",
+  "fallback": "Nama, hitungan, judul dan tautan tetap tersedia saat visual gagal dimuat.",
+  "reuse": {
+    "workbench": {
+      "path": "/assets/b1/workbench.webp",
+      "context": "Editorial Laptop Kerja",
+      "format": "webp",
+      "width": 900,
+      "height": 600,
+      "sha256": "5d35f22c08616270f441a97caa3c1162bb207e7815a0a134929dc20df67ddece",
+      "origin": "Aset editorial orisinal B1, digunakan kembali dengan komposisi B2"
+    }
+  }
+}

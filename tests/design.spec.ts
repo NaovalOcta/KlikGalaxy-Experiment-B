@@ -2,7 +2,9 @@ import type { Locator } from '@playwright/test'
 import { expect, test } from './fixtures.ts'
 
 function luminance(cssColor: string) {
-  const rgb = cssColor.match(/[\d.]+/g)?.slice(0, 3).map(Number)
+  const rgb = cssColor.startsWith('#')
+    ? cssColor.slice(1).match(/.{2}/g)?.map((value) => Number.parseInt(value, 16))
+    : cssColor.match(/[\d.]+/g)?.slice(0, 3).map(Number)
   if (!rgb || rgb.length !== 3) throw new Error(`Expected a computed RGB color, got ${cssColor}`)
   const linear = rgb.map((value) => {
     const channel = value / 255
@@ -29,7 +31,17 @@ test('AC-12 · Kontras dasar header, CTA, kolom, filter aktif dan pesan', async 
   await checkContrast(search, 'color', 'background-color')
   const group = page.getByRole('button', { name: 'Laptop', exact: true })
   await group.press('Enter')
-  await checkContrast(group, 'color', 'background-color')
+  await checkContrast(group, 'color', '--color-accent-selected')
+  const categoryColors = await group.evaluate((element) => ({
+    color: getComputedStyle(element).color,
+    gradient: getComputedStyle(element.parentElement!).backgroundImage,
+  }))
+  for (const stop of categoryColors.gradient.match(/rgb\([^)]+\)/g) ?? []) {
+    expect((luminance(stop) + 0.05) / (luminance(categoryColors.color) + 0.05)).toBeGreaterThanOrEqual(4.5)
+  }
+  await checkContrast(page.getByRole('link', { name: 'Lihat semua Laptop', exact: true }), 'color', 'background-color')
+  await checkContrast(page.getByRole('contentinfo'), 'color', 'background-color')
+  await checkContrast(page.getByRole('contentinfo'), '--color-footer-muted', 'background-color')
   await page.goto('/kategori/laptop?brand=acer')
   const chip = page.getByRole('button', { name: /Hapus filter merek/ })
   await checkContrast(chip, 'color', 'background-color')

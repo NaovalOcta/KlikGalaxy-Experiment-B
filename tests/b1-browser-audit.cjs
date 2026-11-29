@@ -4,9 +4,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 // Replays the 24 checks from the committed Experiment B B0 browser audit over real HTTP.
-const evidence = path.resolve(process.env.KLIKGALAXY_AUDIT_DIR ?? 'test-results-b1/browser-audit');
+const evidence = path.resolve(process.env.KLIKGALAXY_AUDIT_DIR ?? 'test-results/b2/browser-audit');
 const buildDir = process.env.KLIKGALAXY_BUILD_DIR ?? 'dist';
 const manifest = require('../src/data/b1-product-media.json');
+const storefrontMedia = require('../src/data/b2-storefront-media.json');
 const { createHash } = require('node:crypto');
 const sha256 = file => createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 fs.mkdirSync(evidence, { recursive: true });
@@ -18,7 +19,7 @@ const sortedIds = (records) => records.map(p => p.id).sort();
 const compare = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 const buildFiles = fs.readdirSync(path.join(buildDir, 'assets')).filter(name => /\.(js|css)$/.test(name));
 const report = {
-  started: new Date().toISOString(), baseline: 'e9d8b22858beabab551fb8fe5ecf29884ecc0d5c',
+  started: new Date().toISOString(), version: require('../package.json').version,
   build: Object.fromEntries(buildFiles.map(name => [name, sha256(path.join(buildDir, 'assets', name))])),
   screens: [], checks: [], extended: [], diagnostics: [], navigationCancellations: [],
 };
@@ -48,7 +49,7 @@ function metrics() {
     });
     return { left, top, right, bottom, visible };
   };
-  const undersizedTargets = [...document.querySelectorAll('a[href], button, input, select')]
+  const undersizedTargets = [...document.querySelectorAll('a[href], button, input, select, summary')]
     .filter(el => el.id !== 'skip-link' && el.getClientRects().length > 0)
     .flatMap(el => {
       const { width, height } = el.getBoundingClientRect();
@@ -58,6 +59,12 @@ function metrics() {
   const clipped = [...document.querySelectorAll('main h1, main h2, .product-card h3, .button, .category-trigger')]
     .filter(el => el.getClientRects().length && el.scrollWidth > el.clientWidth + 1)
     .map(el=>el.textContent.trim().slice(0,70));
+  const editorialOverlap = [...document.querySelectorAll('.editorial:not(.editorial-work)')].filter(el => {
+    const image = el.querySelector('img').getBoundingClientRect();
+    const text = el.querySelector('p').getBoundingClientRect();
+    return image.top < text.bottom && image.bottom > text.top &&
+      image.left < text.right && image.right > text.left;
+  }).length;
   return {
     innerWidth, innerHeight, scrollY, devicePixelRatio, pageWidth:document.documentElement.scrollWidth,
     firstId: cards[0]?.dataset.productId,
@@ -75,7 +82,7 @@ function metrics() {
     back:rect(one('#back-home')), chip:rect(one('.chip')), slot:rect(one('.product-image')),
     cols:one('.cards-grid') ? getComputedStyle(one('.cards-grid')).gridTemplateColumns : null,
     header:style(one('.site-header')), primary:style(one('.button.primary')), body:style(document.body),
-    h1:style(one('h1')), price:style(one('.price-display span')), focus:style(active), clipped,
+    h1:style(one('h1')), price:style(one('.price-display span')), focus:style(active), clipped, editorialOverlap,
   };
 }
 
@@ -160,6 +167,14 @@ async function waitForVisibleImages(page) {
       const ids = () => cards.evaluateAll(els=>els.map(el=>el.dataset.productId));
       async function capture(name, fullPage=false) {
         const filename = mode+'-'+name+(fullPage?'-full':'')+'.png';
+        if (fullPage) {
+          // Bring lazy shelf images into view before capturing the full document.
+          for (const image of await page.locator('.product-shelf .product-image img').all()) {
+            await image.scrollIntoViewIfNeeded();
+            await image.evaluate(img => img.decode());
+          }
+          await page.evaluate(() => window.scrollTo(0, 0));
+        }
         await waitForVisibleImages(page);
         const observation = await page.evaluate(metrics);
         await page.screenshot({ path:path.join(screenshots, filename), fullPage, timeout:10000 });
@@ -174,7 +189,12 @@ async function waitForVisibleImages(page) {
         phase=name;
         await go(kindPaths[name]);
         await capture(name);
-        if (standard && name === 'home') await capture(name, true);
+        if (name === 'home') {
+          await capture(name, true);
+          await page.locator('#category-laptop').press('Space');
+          await expect(page.locator('#category-laptop')).toHaveAttribute('aria-expanded', 'true');
+          await capture('home-expanded');
+        }
       }
       phase = 'invalid';
       await go(kindPaths.filtered);
@@ -227,7 +247,9 @@ async function waitForVisibleImages(page) {
         await check('S05-parent-discovery',async()=>{
           await go('/');
           await page.getByRole('button',{name:'Laptop',exact:true}).press('Space');
-          await page.getByRole('link',{name:'Lihat semua Laptop'}).press('Enter'); await expect(status).toHaveText('51 produk');
+          await page.getByRole('navigation', { name: 'Jelajahi kategori' })
+            .getByRole('link', { name: 'Lihat semua Laptop', exact: true }).press('Enter');
+          await expect(status).toHaveText('51 produk');
           const actual=await ids();
           return {pass:compare([...actual].sort(),sortedIds(direct)),count:actual.length,heading:await page.locator('h1').innerText()};
         });
@@ -237,7 +259,7 @@ async function waitForVisibleImages(page) {
           await page.getByRole('navigation', { name: 'Jelajahi kategori' })
             .getByRole('link', { name: 'Laptop Gaming', exact: true }).click(); await expect(status).toHaveText('24 produk');
           const actual=await ids();
-          await page.getByRole('link',{name:'Kembali ke Beranda'}).click(); await expect(page.getByRole('heading',{name:'Temukan produk komputer'})).toBeVisible();
+          await page.getByRole('link',{name:'Kembali ke Beranda'}).click(); await expect(page.getByRole('heading',{name:'Jelajahi kategori'})).toBeVisible();
           return {pass:compare([...actual].sort(),sortedIds(products.filter(p=>p.subcategory_id==='laptop-gaming'))) && new URL(page.url()).pathname==='/',count:actual.length};
         });
         for(const kind of ['search','category']) {
@@ -309,7 +331,7 @@ async function waitForVisibleImages(page) {
           await go(kindPaths.laptop);
           const headings=await page.getByRole('heading').count();
           const landmark=await page.getByRole('region',{name:'57 produk'}).count();
-          return {pass:first.active==='skip-link' && skip==='content' && next.active==='category-laptop' && preceding === 'prototype-link' && headings>3 && landmark===1,first:first.active,skip,next:next.active,preceding,visibleFocus:next.focus,headings,landmark};
+          return {pass:first.active==='skip-link' && skip==='content' && next.active==='category-laptop' && preceding === 'header-categories' && headings>3 && landmark===1,first:first.active,skip,next:next.active,preceding,visibleFocus:next.focus,headings,landmark};
         });
         await check('categories-all-direct-and-invalid',async()=>{
           const observed={};
@@ -345,10 +367,11 @@ async function waitForVisibleImages(page) {
     const assetPage = await browser.newPage();
     try {
       await assetPage.goto(origin);
-      const assets = [...Object.entries(manifest.assets), ['workbench', {
-        path: '/assets/b1/workbench.webp', width: 900, height: 600,
-        sha256: '5d35f22c08616270f441a97caa3c1162bb207e7815a0a134929dc20df67ddece',
-      }]];
+      const assets = [
+        ...Object.entries(manifest.assets),
+        ...Object.entries(storefrontMedia.assets).map(([id, asset]) => [`b2-${id}`, asset]),
+        ...Object.entries(storefrontMedia.reuse),
+      ];
       const decoded = await assetPage.evaluate(async entries => {
         return Promise.all(entries.map(async ([id, asset]) => {
           const image = new Image();
@@ -374,7 +397,7 @@ async function waitForVisibleImages(page) {
           }
           const layout = await assetPage.evaluate(metrics);
           report.extended.push({ width, state, pass: layout.pageWidth === width &&
-            !layout.clipped.length && !layout.undersizedTargets.length });
+            !layout.clipped.length && !layout.undersizedTargets.length && !layout.editorialOverlap });
         }
       }
     } finally {
@@ -391,8 +414,8 @@ async function waitForVisibleImages(page) {
     if(server) await new Promise((resolve,reject)=>server.httpServer.close(e=>e?reject(e):resolve()));
     report.closed = new Date().toISOString();
     fs.writeFileSync(path.join(evidence, 'browser-audit.json'), JSON.stringify(report, null, 2) + '\n');
-    const matrix = report.screens.every(({ observation: m }) =>
-      m.pageWidth === m.innerWidth && !m.clipped.length && !m.undersizedTargets.length);
+    const matrix = report.screens.length === 60 && report.screens.every(({ observation: m }) =>
+      m.pageWidth === m.innerWidth && !m.clipped.length && !m.undersizedTargets.length && !m.editorialOverlap);
     const visibility = report.screens.filter(({ mode, id }) =>
       ['390x844', '1440x900'].includes(mode) && id === mode + '-laptop');
     const visible = visibility.length === 2 && visibility.every(({ observation: m }) =>
@@ -400,10 +423,14 @@ async function waitForVisibleImages(page) {
       m.firstName.bottom <= m.innerHeight && m.firstPrice.bottom <= m.innerHeight &&
       m.scrollY === 0 && m.devicePixelRatio === 1 && m.filterExpanded === 'false');
     const success = report.checks.filter(check => check.pass).length;
+    const http = report.localHttp;
+    // Vite Preview applies its own SPA fallback. Hosted 404 and response headers require a Vercel check.
+    const smoke = http?.existingJs.status === 200 &&
+      /javascript/.test(http.existingJs.mime) && http.directRoute.status === 200 && /text\/html/.test(http.directRoute.mime);
     console.log(JSON.stringify({ browser: report.browser, checks: [success, report.checks.length],
-      screenshots: report.screens.length, matrix, visible, diagnostics: report.diagnostics.length,
+      screenshots: report.screens.length, matrix, visible, smoke, diagnostics: report.diagnostics.length,
       assetDecodes: report.assets?.length, extended: report.extended.filter(check => check.pass).length }));
-    if (report.checks.length !== 24 || success !== 24 || !matrix || !visible ||
+    if (report.checks.length !== 24 || success !== 24 || !matrix || !visible || !smoke ||
       report.diagnostics.length || !report.assets?.every(asset => asset.pass) ||
       report.extended.some(check => !check.pass)) process.exitCode = 1;
   }
