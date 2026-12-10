@@ -1,0 +1,25 @@
+﻿{
+    "evidenceId":  "UB-E-01",
+    "baselineCommit":  "e324b74f58f05953a897cb334090a2514e75e940",
+    "branch":  "development",
+    "applicationVersion":  "0.4.0",
+    "packageLockVersion":  "0.4.0",
+    "packageLockRootVersion":  "0.4.0",
+    "worktreeWasCleanAtCapture":  true,
+    "gitIndexSha256":  "d19b909b5bb4f295ed4b5a9157cb6c86d4145c792dbfaae1c5db9aa0607ff319",
+    "trackedFileCount":  319,
+    "capturedAtUtc":  "2026-12-10T04:59:15.664Z",
+    "datasetManifestSha256":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+    "baselineHtmlSha256":  "f1a21e8e1ecce46ff77dde4345c889c49da17f35e1a6512e0fa91ed715e2e747",
+    "dependencyResolutionFingerprint":  "1622e844362759f0531a7b27c0aa161d1f2ebeff6f0c06ca8fbc04fe2dbd9c6b",
+    "baselineVerification":  {
+                                 "build":  "PASS, 2230 modules",
+                                 "typecheck":  "PASS",
+                                 "vitest":  "46 passed in 5 files",
+                                 "b1BrowserAudit":  "24/24 checks, 60 screenshots, 18 asset decodes, 12 extended checks, 0 diagnostics",
+                                 "lint":  "PASS",
+                                 "b3BrowserAudit":  "44 screenshots, six viewport matrix and local route/config checks passed",
+                                 "playwright":  "68 passed, 1 intentional skip"
+                             },
+    "integrityInventoryPath":  "integrity.json"
+}

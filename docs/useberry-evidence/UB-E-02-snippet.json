@@ -1,0 +1,25 @@
+﻿{
+    "evidenceId":  "UB-E-02",
+    "candidateVersion":  "0.4.1",
+    "sourceFile":  "index.html",
+    "builtHtmlPath":  "test-results/useberry/v0.4.1/build/index.html",
+    "exactOwnerSnippet":  "\u003c!-- Useberry Integration — Worksheet 13 --\u003e\n\u003cscript type=\"text/javascript\" src=\"https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js\"\u003e\u003c/script\u003e",
+    "sourceBodyCommentOccurrences":  1,
+    "sourceBodyScriptOccurrences":  1,
+    "sourceReactEntryPosition":  31,
+    "sourceCommentPosition":  87,
+    "sourceScriptPosition":  136,
+    "sourceOrderPass":  true,
+    "builtBodyCommentOccurrences":  1,
+    "builtBodyScriptOccurrences":  1,
+    "builtExactScriptTagOccurrences":  1,
+    "builtReactModuleEntryInHead":  true,
+    "viteMovesModuleEntryToHead":  true,
+    "productionSnippetPass":  true,
+    "builtHtmlSha256":  "a69713314727dde323c6a3385a6146c03e22dacd210cdc1305204dc01c22151c",
+    "testEvidence":  {
+                         "greenOnV041Build":  "logs/UB-E-02-static-green.log",
+                         "redOnBaselineBuild":  "test-results/useberry/v0.4.1/static-red.log",
+                         "baselineBuildPath":  "test-results/useberry/baseline-0.4.0/build"
+                     }
+}

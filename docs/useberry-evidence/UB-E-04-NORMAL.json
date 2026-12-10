@@ -1,0 +1,153 @@
+{
+    "id":  "UB-E-04-NORMAL",
+    "buildVersion":  "0.4.1",
+    "browser":  "chrome",
+    "url":  "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+    "source":  "fresh local production build in a new browser context; the page script request is satisfied by one real Playwright route fetch with automatic redirects disabled, then the actual response is delivered to the script element",
+    "elapsedToLoadMs":  694,
+    "responseStatus":  200,
+    "contentType":  "text/javascript",
+    "responseBytes":  77399,
+    "scriptSha256":  "397481ae5fa155a0c1afaf18f7a68ac3e61f44f1fe24489c4c258343dec0c7f8",
+    "scriptTiming":  {
+                         "exactUrlRouteFetchElapsedMs":  482,
+                         "browserBodyReadCompleteAfterNavigationMs":  702
+                     },
+    "browserScriptLoadState":  "load",
+    "scriptElementCountAfterSpaNavigation":  [
+                                                 1,
+                                                 1,
+                                                 1,
+                                                 1,
+                                                 1
+                                             ],
+    "routes":  [
+                   {
+                       "route":  "/",
+                       "heading":  "Jelajahi kategori",
+                       "scriptCount":  1
+                   },
+                   {
+                       "route":  "/search?q=AL14-44P-R1XH",
+                       "heading":  "Hasil pencarian: â€œAL14-44P-R1XHâ€",
+                       "scriptCount":  1
+                   },
+                   {
+                       "route":  "/produk/kg-acer-al14-44p-r1xh",
+                       "heading":  "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+                       "scriptCount":  1
+                   },
+                   {
+                       "route":  "/kategori/laptop",
+                       "heading":  "Kategori: Laptop",
+                       "scriptCount":  1
+                   },
+                   {
+                       "route":  "/produk/kg-acer-al14-44p-r1xh",
+                       "heading":  "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+                       "scriptCount":  1
+                   }
+               ],
+    "thirdPartyRequests":  [
+                               {
+                                   "origin":  "https://api.useberry.com",
+                                   "path":  "/integrations/liveUrl/scripts/useberryScript.js",
+                                   "method":  "GET",
+                                   "resourceType":  "script",
+                                   "elapsedSinceNavigationStartMs":  76
+                               }
+                           ],
+    "thirdPartyResponses":  [
+                                {
+                                    "origin":  "https://api.useberry.com",
+                                    "path":  "/integrations/liveUrl/scripts/useberryScript.js",
+                                    "status":  200,
+                                    "contentType":  "text/javascript",
+                                    "elapsedSinceNavigationStartMs":  566,
+                                    "requestToFirstByteMs":  null,
+                                    "bodyTransferMs":  null
+                                }
+                            ],
+    "thirdPartyFailures":  [
+
+                           ],
+    "exactUrlNetworkObservations":  [
+                                        {
+                                            "status":  200,
+                                            "elapsedMs":  482,
+                                            "redirectLocation":  null,
+                                            "redirectBlocked":  false
+                                        }
+                                    ],
+    "redirectsBlocked":  [
+
+                         ],
+    "additionalOffOriginRequestsBlockedByTestHarness":  [
+
+                                                        ],
+    "passiveObservation":  {
+                               "activeUseberryStudySessionConfigured":  false,
+                               "observationAfterHomeLoadMs":  1000,
+                               "scriptLoadState":  "load",
+                               "thirdPartyRequests":  [
+                                                          {
+                                                              "origin":  "https://api.useberry.com",
+                                                              "path":  "/integrations/liveUrl/scripts/useberryScript.js",
+                                                              "method":  "GET",
+                                                              "resourceType":  "script",
+                                                              "elapsedSinceNavigationStartMs":  76
+                                                          }
+                                                      ],
+                               "thirdPartyResponses":  [
+                                                           {
+                                                               "origin":  "https://api.useberry.com",
+                                                               "path":  "/integrations/liveUrl/scripts/useberryScript.js",
+                                                               "status":  200,
+                                                               "contentType":  "text/javascript",
+                                                               "elapsedSinceNavigationStartMs":  566,
+                                                               "requestToFirstByteMs":  null,
+                                                               "bodyTransferMs":  null
+                                                           }
+                                                       ],
+                               "thirdPartyFailures":  [
+
+                                                      ],
+                               "additionalOffOriginRequestsBlockedByHarness":  [
+
+                                                                               ],
+                               "storage":  {
+                                               "localStorageKeys":  [
+
+                                                                    ],
+                                               "sessionStorageKeys":  [
+
+                                                                      ],
+                                               "documentCookieNames":  [
+
+                                                                       ]
+                                           },
+                               "browserCookieNamesAndDomains":  [
+
+                                                                ],
+                               "interpretation":  "Observed on the local Home page without a Useberry study session; this finite sample does not establish platform behavior for a configured study or other environments."
+                           },
+    "localStorageAndCookieNamesAfterSpaNavigation":  {
+                                                         "localStorageKeys":  [
+
+                                                                              ],
+                                                         "sessionStorageKeys":  [
+
+                                                                                ],
+                                                         "cookieNames":  [
+
+                                                                         ]
+                                                     },
+    "pageErrors":  [
+
+                   ],
+    "consoleWarningsOrErrors":  [
+
+                                ],
+    "screenshot":  "screenshots/useberry-loaded-home-1440x900.png",
+    "interpretation":  "The browser executed the exact fetched HTTP response and emitted the script load event. The route fetched only the exact URL with maxRedirects=0; dashboard detection, recording, task completion and study behavior are not established."
+}

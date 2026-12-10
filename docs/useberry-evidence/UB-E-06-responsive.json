@@ -1,0 +1,51 @@
+﻿{
+    "evidenceId":  "UB-E-06",
+    "candidateVersion":  "0.4.1",
+    "requiredViewports":  [
+                              {
+                                  "height":  844,
+                                  "width":  390
+                              },
+                              {
+                                  "height":  900,
+                                  "width":  1440
+                              }
+                          ],
+    "historicalSixViewportMatrix":  [
+                                        "360x800",
+                                        "390x844",
+                                        "768x1024",
+                                        "1024x768",
+                                        "1440x900",
+                                        "1920x1080"
+                                    ],
+    "b1":  {
+               "screenshots":  60,
+               "screenshotsDirectory":  "b1-browser-audit/screenshots",
+               "matrixPass":  true,
+               "report":  "b1-browser-audit/browser-audit.json"
+           },
+    "b3":  {
+               "screenshots":  44,
+               "screenshotsDirectory":  "b3-browser-audit/screenshots",
+               "matrix":  [
+                              "360x800",
+                              "390x844",
+                              "768x1024",
+                              "1024x768",
+                              "1440x900",
+                              "1920x1080"
+                          ],
+               "pass":  true,
+               "report":  "b3-browser-audit/browser-audit.json"
+           },
+    "useberry":  {
+                     "normalHomeScreenshot":  "screenshots/useberry-loaded-home-1440x900.png",
+                     "blockedHomeScreenshot":  "screenshots/useberry-blocked-home-1440x900.png",
+                     "directedTaskEvidence":  [
+                                                  "UB-E-05-FX-desktop.json",
+                                                  "UB-E-05-FX-smartphone.json"
+                                              ]
+                 },
+    "method":  "Chrome local production build checks; Playwright smartphone is emulated; no physical device or cross-engine claim."
+}

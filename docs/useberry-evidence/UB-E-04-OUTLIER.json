@@ -1,0 +1,45 @@
+{
+    "evidenceId":  "UB-E-04-OUTLIER",
+    "candidateVersion":  "0.4.1",
+    "environment":  "Chrome 158.0.8127.109; full local Playwright suite; two workers",
+    "outlier":  {
+                    "pageErrors":  0,
+                    "consoleWarningsOrErrors":  0,
+                    "requestTiming":  "NOT COLLECTED in this earlier full-suite sample",
+                    "additionalOffOriginRequests":  0,
+                    "scriptResponseStatus":  200,
+                    "browserScriptLoadEvent":  "load",
+                    "scriptElementsAcrossFiveRoutes":  [
+                                                           1,
+                                                           1,
+                                                           1,
+                                                           1,
+                                                           1
+                                                       ],
+                    "scriptResponseBytes":  77399,
+                    "elapsedToLoadMs":  9914
+                },
+    "retests":  {
+                    "previousDirectBrowserHarness":  {
+                                                         "dedicatedFocusedElapsedToLoadMs":  504,
+                                                         "dedicatedFocusedRequestToFirstByteMs":  71.56300000000002,
+                                                         "dedicatedFocusedResponseBodyTransferMs":  123.31900000000002,
+                                                         "priorFullSuiteElapsedToLoadMs":  548,
+                                                         "priorFullSuiteRequestToFirstByteMs":  73.441,
+                                                         "methodNote":  "Earlier direct browser continuation timing is retained as historical context; not directly compared with redirect-safe route-fetch retests."
+                                                     },
+                    "finalRedirectSafeFocused":  {
+                                                     "elapsedToLoadMs":  646,
+                                                     "exactUrlRouteFetchElapsedMs":  446,
+                                                     "responseStatus":  200,
+                                                     "redirectsFollowed":  0
+                                                 },
+                    "finalRedirectSafeFullSuite":  {
+                                                       "elapsedToLoadMs":  694,
+                                                       "exactUrlRouteFetchElapsedMs":  482,
+                                                       "responseStatus":  200,
+                                                       "redirectsFollowed":  0
+                                                   }
+                },
+    "interpretation":  "One earlier full-suite load sample was 9.914 s. Its cause is NOT VERIFIED. Focused and final full-suite retests with the redirect-safe route fetch measured 646 ms and the final recorded value, respectively. Older direct-browser measurements are retained separately because the harness method differs. Do not attribute the outlier to Useberry latency; monitor actual hosted performance before participant use."
+}

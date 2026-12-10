@@ -1,0 +1,22 @@
+{
+    "evidenceId":  "UB-E-04-NETWORK-ISOLATION",
+    "url":  "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+    "initialSandboxAttempt":  {
+                                  "dnsResolved":  true,
+                                  "browserRequestFailure":  "net::ERR_NETWORK_ACCESS_DENIED",
+                                  "tcp443Test":  false
+                              },
+    "resolution":  "The final exact URL request uses Playwright route.fetch with maxRedirects=0, then fulfills the actual response to the script element; every other off-origin page request remains blocked by the harness.",
+    "successfulScopedCheck":  {
+                                  "sha256":  "397481ae5fa155a0c1afaf18f7a68ac3e61f44f1fe24489c4c258343dec0c7f8",
+                                  "browserLoadEvent":  "load",
+                                  "responseBytes":  77399,
+                                  "candidateVersion":  "0.4.1",
+                                  "additionalOffOriginRequests":  0,
+                                  "contentType":  "text/javascript",
+                                  "responseStatus":  200,
+                                  "source":  "redirect-safe Playwright route fetch for the exact URL, followed by browser script execution of the actual HTTP response",
+                                  "redirectsFollowed":  0
+                              },
+    "classification":  "The initial sandbox network restriction was resolved for the exact authorized URL. Redirects are not followed, other off-origin requests remain blocked, and no acceptance criterion remains blocked."
+}

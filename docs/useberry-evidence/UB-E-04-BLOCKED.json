@@ -1,0 +1,62 @@
+{
+  "id": "UB-E-04-BLOCKED",
+  "buildVersion": "0.4.1",
+  "browser": "chrome",
+  "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+  "action": "fresh browser context aborts the exact Useberry request before response",
+  "browserScriptLoadState": "error",
+  "scriptRequestAttempts": 1,
+  "routes": [
+    {
+      "route": "/",
+      "heading": "Jelajahi kategori",
+      "scriptCount": 1
+    },
+    {
+      "route": "/search?q=AL14-44P-R1XH",
+      "heading": "Hasil pencarian: “AL14-44P-R1XH”",
+      "scriptCount": 1
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "heading": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+      "scriptCount": 1
+    },
+    {
+      "route": "/kategori/laptop",
+      "heading": "Kategori: Laptop",
+      "scriptCount": 1
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "heading": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+      "scriptCount": 1
+    }
+  ],
+  "thirdPartyRequests": [
+    {
+      "origin": "https://api.useberry.com",
+      "path": "/integrations/liveUrl/scripts/useberryScript.js",
+      "method": "GET",
+      "resourceType": "script",
+      "elapsedSinceNavigationStartMs": 70
+    }
+  ],
+  "thirdPartyFailures": [
+    {
+      "origin": "https://api.useberry.com",
+      "path": "/integrations/liveUrl/scripts/useberryScript.js",
+      "error": "net::ERR_FAILED",
+      "elapsedSinceNavigationStartMs": 85
+    }
+  ],
+  "additionalOffOriginRequests": [],
+  "pageErrors": [],
+  "consoleWarningsOrErrors": [
+    {
+      "type": "error",
+      "message": "Failed to load resource: net::ERR_FAILED"
+    }
+  ],
+  "screenshot": "screenshots/useberry-blocked-home-1440x900.png"
+}

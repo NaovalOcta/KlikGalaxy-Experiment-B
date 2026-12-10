@@ -249,6 +249,10 @@
   .cards-grid { @apply grid gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-3; }
   .shelf-grid { @apply lg:grid-cols-4; }
   .product-card { @apply grid min-w-0 grid-rows-[auto_1fr] gap-2.5 rounded-panel border border-border-soft bg-surface p-2.5 shadow-card; }
+  .product-card:hover { @apply border-secondary shadow-md; }
+  .product-card-link { @apply grid h-full min-w-0 grid-rows-[auto_1fr] gap-2.5 rounded-control text-ink no-underline; }
+  .product-card-link:hover { @apply text-ink; }
+  .product-card-link:hover h3 { @apply underline underline-offset-2; }
   .product-image { @apply grid h-[208px] min-w-0 grid-rows-[minmax(0,1fr)_auto] place-items-center rounded-control bg-media p-1 sm:h-[204px] lg:h-[208px]; }
   .product-image img, .image-placeholder { grid-row: 1; }
   .product-image img { @apply h-full w-auto max-w-full min-h-0 rounded-[5px] object-contain; }
@@ -268,6 +272,47 @@
   .empty-state { @apply grid justify-items-start gap-4; }
   .empty-icon { @apply grid size-12 place-items-center rounded-control bg-info-bg text-info; }
   .empty-actions { @apply flex flex-wrap gap-2; }
+
+  .product-detail-page { @apply pb-12 pt-3 sm:pt-4 lg:pt-5; }
+  .product-breadcrumb { @apply mb-1; }
+  .product-breadcrumb ol { @apply flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted; }
+  .product-breadcrumb li { @apply inline-flex min-h-11 items-center gap-2; }
+  .product-breadcrumb a { @apply inline-flex min-h-11 min-w-11 items-center rounded-control; }
+  .product-breadcrumb li + li::before { color: var(--color-muted); content: "/"; }
+  .product-breadcrumb [aria-current="page"] { @apply font-semibold text-ink; }
+  .product-return-row { @apply mb-3; }
+  .product-return { @apply cursor-pointer border-0 bg-transparent p-0; }
+  .product-overview { @apply grid min-w-0 items-start gap-4 sm:gap-5 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] lg:gap-6; }
+  .product-detail-image { height: clamp(14rem, 62vw, 24rem); @apply min-w-0 p-3 sm:p-5; }
+  .product-detail-image img { @apply h-full w-full object-contain; }
+  .product-detail-image .image-placeholder { @apply min-h-0 content-center; }
+  .product-overview-copy { @apply grid min-w-0 content-start gap-2; }
+  .product-identity { @apply text-sm font-semibold text-muted; overflow-wrap: anywhere; }
+  .product-overview h1 { @apply text-[25px]/[1.2] font-extrabold tracking-[-.025em] sm:text-[30px]/[1.2] lg:text-[34px]/[1.16]; }
+  .product-category-line { @apply text-sm text-muted; }
+  .product-detail-price { @apply mt-1 rounded-panel bg-accent-selected px-4 py-3 sm:px-5; }
+  .product-detail-price > span { @apply block text-[26px]/[1.2] font-extrabold tracking-tight tabular-nums sm:text-[30px]; overflow-wrap: anywhere; }
+  .product-detail-price p { @apply mt-1 text-sm font-medium text-muted; }
+  .key-specifications { @apply mt-2 grid min-w-0 gap-3; }
+  .key-specifications h2 { @apply text-lg; }
+  .key-specification-grid { @apply grid grid-cols-2 gap-2.5; }
+  .key-specification { @apply grid min-w-0 content-start gap-1 rounded-panel border border-border-soft bg-surface p-3; }
+  .key-specification dt { @apply text-sm font-semibold text-muted; }
+  .key-specification dd { @apply text-sm font-medium text-ink; overflow-wrap: anywhere; }
+  .specification-empty { @apply text-sm text-muted; }
+  .detailed-specifications { @apply mt-6; }
+  .detailed-specifications h2 { @apply mb-3; }
+  .detailed-specification-list { @apply grid; }
+  .detailed-specification-row { @apply grid min-w-0 gap-1 border-t border-border-soft py-3 sm:grid-cols-[minmax(10rem,0.36fr)_minmax(0,1fr)] sm:gap-4; }
+  .detailed-specification-row dt { @apply text-sm font-semibold text-muted; }
+  .detailed-specification-row dd { @apply min-w-0 text-sm leading-6 text-ink; overflow-wrap: anywhere; }
+  .detailed-specification-row dd ul { @apply grid gap-1.5; }
+  .specification-disclosure { @apply mt-3 border-t border-border-soft pt-3 text-sm text-muted; }
+  .similar-products { @apply mt-7 sm:mt-8; }
+  .similar-products-grid { @apply grid-cols-1 sm:grid-cols-2 xl:grid-cols-4; }
+  .product-not-found { @apply grid flex-1 content-center py-10 sm:py-16; }
+  .product-not-found .panel { @apply w-full; }
+  .product-not-found h1 { @apply text-page-title; }
 }
 
 @media (prefers-reduced-motion: reduce) {

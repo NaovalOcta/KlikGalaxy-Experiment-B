@@ -1,6 +1,6 @@
 # KlikGalaxy Experiment B — Homepage Product Discovery UX Redesign
 
-Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** memperbarui navbar, kategori, kartu produk, editorial, rak produk, dan footer B1. Kandidat B2 telah diverifikasi secara lokal dan menunggu review pemilik. Domain Production menunjuk ke B1 v0.2.0 berdasarkan rekaman Vercel. [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
+Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** menjadi baseline B3. **B3 Product Detail Page Extension v0.4.0** menambahkan halaman detail produk untuk Worksheet 13 sebagai ekstensi pasca-perbandingan; tinjauan visual pemilik atas kandidat B3 diterima pada 2026-12-10. Verifikasi hosted B3 belum dilakukan. Domain Production tercatat menunjuk ke B1 v0.2.0. [Laporan B3](docs/b3-evidence/REPORT.md) · [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
 
 ## Masalah dan tujuan redesign
 
@@ -42,6 +42,7 @@ Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum m
 | Search Results | Cari dari ketiga template dengan **Cari** atau Enter. Judul menunjukkan kueri dan formulir dapat disunting. Untuk alias `laptop` dan `notebook`, 51 kecocokan langsung diikuti 6 **Produk terkait**. Nama atau model tepat diprioritaskan untuk kueri lain. **Ubah kata kunci** memulihkan kueri tanpa hasil. |
 | Category Product Listing | Induk mencakup produk turunannya dan judul menampilkan lokasi. Tautan kontekstual memungkinkan perpindahan langsung ke induk, anak, atau saudara, serta menyediakan alternatif untuk kelompok sah yang kosong. |
 | Kartu produk | Kedua daftar dan rak memakai kartu yang sama. Media diikuti nama lengkap, jenis, merek, model bila ada, maksimal dua spesifikasi, dan harga aktif berlabel simulasi. Slot media vertikal stabil saat gambar beralih ke fallback. |
+| Product Detail (B3) | Rute `/produk/:productId` menyajikan identitas, harga simulasi, media yang layak, ringkasan dan detail spesifikasi, breadcrumb katalog, konteks kembali, serta maksimal empat produk sejenis. B3 tidak menambah transaksi, ketersediaan stok, atau data katalog. [Spesifikasi B3](docs/B3-PRODUCT-DETAIL-SPEC.md) · [Laporan dan bukti](docs/b3-evidence/evidence-index.md) |
 | Filter | Batas minimum dan maksimum inklusif. Harga dan satu merek dapat dikombinasikan dengan AND. Draf berlaku sesudah **Terapkan filter**. Lepas chip, hapus semua filter atau ubah filter untuk memulihkan daftar. Masukan invalid mempertahankan hasil valid terakhir. |
 | URL dan riwayat | `q` menjaga kueri. `min`, `max` dan `brand` berisi filter terapan. Konteks baru memakai push dan perubahan filter memakai replace. Back/Forward memulihkan entri dan UI yang tercatat di memori. Refresh membangun ulang keadaan dari URL. |
 | Responsivitas dan aksesibilitas | Search bersama menyediakan nama programatis “Cari produk”, petunjuk, placeholder dan tombol Cari. Sidebar filter berubah menjadi disclosure inline pada layar kecil. Chip tetap tersedia saat panel tertutup. Footer bersama memuat navigasi katalog, informasi toko, dan keterangan akademik. |
@@ -53,6 +54,20 @@ Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum m
 | **F-01 — Direct Product Search** | Dari `/`, ketik `laptop`, tekan Enter atau **Cari**. | `/search?q=laptop` menampilkan 57 hasil. Kueri model `AL14-44P-R1XH` menampilkan satu produk. |
 | **F-02 — Category Exploration** | Buka **Laptop**, pilih **Laptop Gaming**, lalu pilih **Laptop** di navigasi kategori. | `/kategori/laptop/laptop-gaming` memuat 24 produk dan `/kategori/laptop` memuat 51 produk. |
 | **F-03 — Product Filtering** | Dari `/search?q=laptop` atau `/kategori/laptop`, isi minimum `10000000`, maksimum `10499000`, pilih **Acer**, lalu terapkan. Pada smartphone, buka **Filter**. | Tersisa `kg-acer-al14-44p-r1xh` dengan harga Rp10.499.000. Reset memulihkan daftar dasar dari konteks yang sama. |
+
+## Pratinjau B3 v0.4.0
+
+B3 menambahkan template detail untuk semua 100 ID katalog pada `/produk/:productId`, melengkapi empat template aplikasi. Satu halaman menyajikan identitas katalog, kategori, harga simulasi, media sesuai klasifikasi A/B/C, maksimal empat spesifikasi utama, atribut teknis yang tersedia, dan maksimal empat produk sejenis deterministik. Breadcrumb mengikuti registry katalog; tindakan kembali memulihkan entri, filter, gulir, dan fokus hanya ketika riwayat internal terverifikasi. Akses langsung dan ID tidak dikenal memiliki jalur pemulihan. Search, navigasi kategori, header, footer, dan identitas arang-kuning B2 dipakai bersama.
+
+Data tetap dibatasi oleh Frozen Dataset 1.0.0. Dari 100 produk, 95 memakai ilustrasi representatif yang diizinkan manifest (kelas B) dan lima memakai fallback (kelas C); tidak ada foto produk persis kelas A yang memenuhi syarat pada baseline. Nilai kosong tidak ditebak. Ketersediaan spesifikasi teknis tidak seragam. Harga ditampilkan sebagai simulasi. B3 tidak menambahkan transaksi, stok, rating, atau data rekomendasi.
+
+| Rute/tampilan | Smartphone 390 × 844 | Desktop 1440 × 900 |
+| --- | --- | --- |
+| Detail Acer, nama lengkap dan harga | [Capture awal](docs/b3-evidence/screenshots/b3-v-acer-390x844-initial.png) · [Halaman penuh](docs/b3-evidence/screenshots/b3-v-acer-390x844-full.png) | [Capture awal](docs/b3-evidence/screenshots/b3-v-acer-1440x900-initial.png) · [Halaman penuh](docs/b3-evidence/screenshots/b3-v-acer-1440x900-full.png) |
+| ID tidak dikenal | [Recovery](docs/b3-evidence/screenshots/b3-v-invalid-390x844-initial.png) | [Recovery](docs/b3-evidence/screenshots/b3-v-invalid-1440x900-initial.png) |
+| Fallback media kelas C | [Capture](docs/b3-evidence/screenshots/b3-v-media-fallback-390x844-initial.png) | [Capture](docs/b3-evidence/screenshots/b3-v-media-fallback-1440x900-initial.png) |
+
+Typecheck, lint, build, **46/46 Vitest**, **68 Playwright passed dengan satu duplikasi terencana dilewati**, **24/24 pemeriksaan browser regresi**, dan **44 capture visual pada enam viewport** lulus untuk kandidat lokal. Capture menyimpan ukuran dan geometri tiap viewport; Chrome 158.0.8127.109 tidak melaporkan error halaman, error console, permintaan lintas origin, atau kegagalan layout. Bukti hosted, perilaku Vercel setelah deployment, dan pengujian peserta belum dilakukan. [Spesifikasi B3](docs/B3-PRODUCT-DETAIL-SPEC.md) · [Laporan](docs/b3-evidence/REPORT.md) · [Traceability](docs/b3-evidence/REQUIREMENTS-TRACEABILITY.md) · [Hasil QA](docs/b3-evidence/QA-RESULTS.md) · [Indeks bukti](docs/b3-evidence/evidence-index.md)
 
 ## Pratinjau aplikasi
 
@@ -181,7 +196,21 @@ B2 mempertahankan 13 ilustrasi sintetis untuk 95 produk, ikon fallback untuk lim
 
 ## Cakupan dan batas evaluasi
 
-Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, PDP penuh, backend, sorting, rekomendasi, dan aplikasi mobile terpisah berada di luar cakupan PRD. Pengukuran lokal mencakup Chrome dan emulasi responsif. Perangkat fisik, browser lintas engine, pembaca layar aktual, pengujian peserta, verifikasi hosted B2, dan penerimaan akhir pemilik masih terbuka. [Enam parameter evaluasi](docs/b2-evidence/EVALUATION-METRICS.md)
+PRD bersama tetap mendefinisikan tiga template Product Discovery. B3 menambahkan PDP lokal untuk Worksheet 13 tanpa mengubah atau menafsirkan ulang perlakuan A/B asli. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, backend, sorting, rekomendasi bertenaga data tambahan, dan aplikasi mobile terpisah tetap di luar cakupan. Pemeriksaan B3 memakai Chrome dan emulasi responsif; perangkat fisik, browser lintas engine, pembaca layar aktual, pengujian peserta, perilaku hosted B3, dan penerimaan akhir pemilik masih terbuka. [Laporan evaluasi B3](docs/b3-evidence/EVALUATION-METRICS.md) · [Evaluasi B2](docs/b2-evidence/EVALUATION-METRICS.md)
+
+## Integrasi Useberry dan kesiapan Worksheet 13
+
+Kandidat lokal **v0.4.1** menambahkan tepat satu snippet resmi Useberry di akhir `body` pada [index.html](index.html), sesudah entry React. Script eksternal ini diperlukan agar Useberry dapat memuat halaman saat studi dikonfigurasi; aplikasi tetap dapat digunakan ketika request script gagal atau diblokir. Perubahan ini tidak menambah dependency npm atau telemetry khusus.
+
+Verifikasi lokal pada Chrome 158.0.8127.109 memperoleh respons script **200 `text/javascript`**, 77.399 byte, SHA-256 `397481ae5fa155a0c1afaf18f7a68ac3e61f44f1fe24489c4c258343dec0c7f8`. Harness browser mengizinkan hanya URL tersebut, mengambil respons HTTP dengan redirect otomatis dinonaktifkan, lalu memberikannya ke elemen script; request off-origin lain tetap diblokir. Navigasi Search, Category Listing, Product Detail, serta kembali ke Homepage mempertahankan satu elemen script tanpa memuat ulangnya. Dalam satu observasi Home lokal selama satu detik tanpa sesi studi Useberry, tidak terlihat request eksternal tambahan, local/session storage key, atau cookie. Bukti terbatas pada sesi dan lingkungan tersebut; hasil ini tidak membuktikan bahwa konfigurasi studi Useberry merekam atau menyelesaikan tugas.
+
+Dengan harness redirect-safe, satu retest fokus mencatat `load` 646 ms dan fetch URL 446 ms; suite penuh final mencatat `load` 694 ms dan fetch 482 ms. Waktu fetch diukur di handler Playwright; browser Resource Timing tidak mengukur transfer upstream karena respons HTTP diberikan kembali ke browser oleh route handler. Satu sampel suite sebelumnya mencatat 9.914 ms hingga `load`; penyebabnya belum terverifikasi dan nilai lama dari metode direct-browser tidak dibandingkan langsung dengan harness baru. Pada kontrol sintetis 1.500 ms, MutationObserver mengukur heading pertama yang terlihat pada 1.701 ms dan `load` pada 1.611 ms; ini bukan latensi Useberry. Lihat [bukti timing](docs/useberry-evidence/UB-E-04-OUTLIER.json) dan [uji delay sintetis](docs/useberry-evidence/UB-E-04-SLOW.json); verifikasi Preview tetap diperlukan untuk menilai jaringan hosted.
+
+Panduan Useberry menjelaskan bahwa studi website dapat mengumpulkan klik, alur, rekaman sesi, dan media sesuai fitur yang dipilih. Sebelum hosted preview atau peserta dilibatkan, pemilik perlu meninjau pemberitahuan privasi, masking, akses, retensi, dan persetujuan yang relevan, terutama untuk audio, video, atau gambar. Baca [panduan website usability testing](https://www.useberry.com/blog/website-usability-testing-all-you-need-to-know/) dan [kebijakan privasi peserta](https://www.useberry.com/participants-privacy-policy/).
+
+Typecheck, lint, build produksi, **46/46 Vitest**, dan **75/75 Playwright yang tidak dilewati** lulus; empat pengulangan/skenario yang sengaja dilewati dicatat di laporan. Audit regresi B1 lulus **24/24** dengan 60 screenshot, enam viewport, 18 dekode aset, 12 pemeriksaan tambahan, dan nol diagnostic. Audit B3 menghasilkan 44 screenshot pada enam viewport dan lulus pemeriksaan rute lokal, viewport, konfigurasi, serta diagnostic. Lihat [laporan eksekusi v0.4.1](docs/useberry-evidence/REPORT.md) dan [bukti integrasi](docs/useberry-evidence/).
+
+Verifikasi dashboard Useberry, hosted preview, deteksi snippet di studi aktif, pelacakan penyelesaian tugas SPA, analitik/rekaman studi, dan pengujian peserta ditunda ke tahap berikutnya. Pemilik menerima implementasi lokal dan hasil QA pada 2026-12-10; sinkronisasi development memerlukan konfirmasi staging akhir. Production tidak diubah.
 
 ## Milestone dan status versi
 
@@ -191,10 +220,14 @@ Prototipe mencakup tiga template Product Discovery. Checkout, pembayaran, keranj
 | [v0.1.0](CHANGELOG.md#v0-1-0) | B0 `17a81d2`, audit dan persiapan B1 | Label retrospektif. Metadata saat itu 0.0.0. |
 | [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22`, implementasi `04be6f4` | Checkpoint B1 lulus QA lokal. Preview dan Production berstatus `READY` berdasarkan rekaman Vercel. |
 | [v0.3.0](CHANGELOG.md#v0-3-0) | B2 dari `4a79219` | Kandidat lokal terverifikasi, menunggu review pemilik dan sinkronisasi manual. Metadata npm dan kedua bidang lockfile 0.3.0. |
+| [v0.4.0](CHANGELOG.md#v0-4-0) | B3 dari baseline `798a097` | Kandidat PDP setelah QA komprehensif; tinjauan visual pemilik diterima pada 2026-12-10. B3 merupakan ekstensi Worksheet 13 pasca-perbandingan. |
+| [v0.4.1](CHANGELOG.md#v0-4-1) | Integrasi Useberry setelah B3 v0.4.0 | Implementasi dan QA lokal diterima pemilik pada 2026-12-10; menunggu konfirmasi sinkronisasi. Hosted dan studi peserta belum diverifikasi. |
 
 PRD **1.2**, dokumentasi B **0.4**, dataset Frozen **1.0.0**, dan manifest visual B1 **1.0.0** memiliki urutan revisi masing-masing. Development dan Production mengikuti satu urutan versi aplikasi. [Kebijakan versi](CHANGELOG.md#kebijakan-versi-pengembangan)
 
 ## Dokumentasi dan pemeliharaan
+
+- [Laporan B3](docs/b3-evidence/REPORT.md) · [Keterlacakan](docs/b3-evidence/REQUIREMENTS-TRACEABILITY.md) · [Hasil QA](docs/b3-evidence/QA-RESULTS.md) · [Metrik evaluasi](docs/b3-evidence/EVALUATION-METRICS.md) · [Indeks bukti](docs/b3-evidence/evidence-index.md)
 
 - [Laporan B2](docs/b2-evidence/REPORT.md) · [Keterlacakan B2](docs/b2-evidence/REQUIREMENTS-TRACEABILITY.md)
 
