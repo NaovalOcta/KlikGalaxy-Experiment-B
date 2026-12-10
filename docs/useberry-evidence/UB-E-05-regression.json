@@ -1,0 +1,84 @@
+{
+    "evidenceId":  "UB-E-05",
+    "candidateVersion":  "0.4.1",
+    "environment":  {
+                        "playwright":  "1.65.1",
+                        "viewports":  [
+                                          "1440x900",
+                                          "390x844"
+                                      ],
+                        "node":  "v24.20.0",
+                        "chrome":  "158.0.8127.109",
+                        "npm":  "11.19.0",
+                        "os":  "Windows local workspace"
+                    },
+    "fullPlaywright":  {
+                           "workers":  2,
+                           "discoveredTests":  79,
+                           "passed":  75,
+                           "command":  "$env:KLIKGALAXY_BUILD_DIR=\u0027test-results/useberry/v0.4.1/build\u0027; npm.cmd run test:e2e -- --output=test-results/useberry/v0.4.1/e2e-final-review-logged",
+                           "skipped":  4,
+                           "log":  "logs/UB-E-05-playwright.log",
+                           "exitCode":  0,
+                           "ignoredTestOutput":  "test-results/useberry/v0.4.1/e2e-final-review-logged",
+                           "duration":  "1.2m"
+                       },
+    "directedTaskFixtures":  {
+                                 "outcomes":  {
+                                                  "acerPriceRange":  "3 products; exact category/brand/inclusive price ID set matched",
+                                                  "laptopGamingCategory":  "24 products; exact category ID set matched",
+                                                  "macBookAirSearch":  "1 product; exact Frozen ID matched"
+                                              },
+                                 "smartphone":  "UB-E-05-FX-smartphone.json",
+                                 "desktop":  "UB-E-05-FX-desktop.json"
+                             },
+    "regressionAudits":  {
+                             "b3":  {
+                                        "pageErrors":  0,
+                                        "localHttpPass":  true,
+                                        "failedRequests":  0,
+                                        "httpErrors":  0,
+                                        "passed":  true,
+                                        "report":  "b3-browser-audit/browser-audit.json",
+                                        "routeCoverage":  {
+                                                              "catalogProducts":  100,
+                                                              "productTypes":  {
+                                                                                   "laptop":  51,
+                                                                                   "ssd":  26,
+                                                                                   "kabel-daya":  20,
+                                                                                   "dudukan-laptop":  3
+                                                                               }
+                                                          },
+                                        "vercelConfigPass":  true,
+                                        "consoleErrors":  0,
+                                        "viewportMatrix":  [
+                                                               "360x800",
+                                                               "390x844",
+                                                               "768x1024",
+                                                               "1024x768",
+                                                               "1440x900",
+                                                               "1920x1080"
+                                                           ],
+                                        "screenshots":  44
+                                    },
+                             "b1":  {
+                                        "checks":  24,
+                                        "diagnostics":  0,
+                                        "isolatedExactUseberryRequests":  90,
+                                        "passed":  24,
+                                        "report":  "b1-browser-audit/browser-audit.json",
+                                        "extendedChecks":  12,
+                                        "assetDecodes":  18,
+                                        "viewportMatrix":  [
+                                                               "1024x768",
+                                                               "1440x900",
+                                                               "1920x1080",
+                                                               "360x800",
+                                                               "390x844",
+                                                               "768x1024"
+                                                           ],
+                                        "screenshots":  60
+                                    }
+                         },
+    "existingContracts":  "Full suite exercises product cards, search and category filters, browser history, direct entry and refresh, 100 product detail IDs, and smartphone/desktop variants."
+}

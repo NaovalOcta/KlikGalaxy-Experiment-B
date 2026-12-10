@@ -1,0 +1,27 @@
+﻿{
+    "evidenceId":  "UB-E-07",
+    "candidateVersion":  "0.4.1",
+    "packageJsonVersion":  "0.4.1",
+    "packageLockTopVersion":  "0.4.1",
+    "packageLockRootVersion":  "0.4.1",
+    "allVersionFieldsAligned":  true,
+    "baselineToCandidateLockfileComparison":  {
+                                                  "baselineRootVersion":  "0.4.0",
+                                                  "candidateTopVersion":  "0.4.1",
+                                                  "candidateRootVersion":  "0.4.1",
+                                                  "method":  "Read-only JSON comparison against baseline commit after normalizing the two requested version fields",
+                                                  "allOtherLockfileContentIdentical":  true,
+                                                  "baselineTopVersion":  "0.4.0"
+                                              },
+    "readme":  "README.md",
+    "changelog":  "CHANGELOG.md",
+    "report":  "REPORT.md",
+    "documentationIncludes":  [
+                                  "integration location and exact script",
+                                  "actual local verification results",
+                                  "privacy limits and owner acceptance recorded on 2026-12-10",
+                                  "hosted and Useberry study checks deferred"
+                              ],
+    "noDependenciesInstalled":  true,
+    "noHistoricalB0B3InputsEdited":  true
+}

@@ -9,6 +9,7 @@ const buildDir = process.env.KLIKGALAXY_BUILD_DIR ?? 'dist';
 const manifest = require('../src/data/b1-product-media.json');
 const storefrontMedia = require('../src/data/b2-storefront-media.json');
 const { createHash } = require('node:crypto');
+const useberryScriptUrl = 'https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js';
 const sha256 = file => createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 fs.mkdirSync(evidence, { recursive: true });
 const products = require('../shared-data/products.json');
@@ -22,6 +23,7 @@ const report = {
   started: new Date().toISOString(), version: require('../package.json').version,
   build: Object.fromEntries(buildFiles.map(name => [name, sha256(path.join(buildDir, 'assets', name))])),
   screens: [], checks: [], extended: [], diagnostics: [], navigationCancellations: [],
+  authorizedUseberryIsolations: [], unexpectedUseberryFailures: [],
 };
 const screenshots = path.join(evidence, 'screenshots');
 const kindPaths = {
@@ -139,6 +141,10 @@ async function waitForVisibleImages(page) {
       page.on('requestfailed', request => {
         const failure = request.failure()?.errorText;
         const entry = { mode, phase, type: 'requestfailed', url: request.url(), failure };
+        if (request.url() === useberryScriptUrl) {
+          report.unexpectedUseberryFailures.push({ ...entry, expected: 'the inert test response should not fail' });
+          return;
+        }
         if (documentTransition && request.resourceType() === 'image' && failure === 'net::ERR_ABORTED') {
           report.navigationCancellations.push({ ...entry, ...documentTransition });
         } else report.diagnostics.push(entry);
@@ -146,6 +152,10 @@ async function waitForVisibleImages(page) {
       page.on('response', res=>{if(res.status()>=400)report.diagnostics.push({mode,phase,type:'http',url:res.url(),status:res.status()});});
       await page.route('**/*', async route=>{
         const url = new URL(route.request().url());
+        if(url.href === useberryScriptUrl) {
+          report.authorizedUseberryIsolations.push({ mode, phase, url: url.href, action: 'fulfill an inert empty JavaScript response; external script is not contacted' });
+          return route.fulfill({ status: 200, contentType: 'text/javascript', body: '' });
+        }
         if(url.origin !== origin) { report.diagnostics.push({mode,phase,type:'off-origin',url:url.href}); return route.abort(); }
         await route.continue();
       });
@@ -429,9 +439,10 @@ async function waitForVisibleImages(page) {
       /javascript/.test(http.existingJs.mime) && http.directRoute.status === 200 && /text\/html/.test(http.directRoute.mime);
     console.log(JSON.stringify({ browser: report.browser, checks: [success, report.checks.length],
       screenshots: report.screens.length, matrix, visible, smoke, diagnostics: report.diagnostics.length,
+      useberryIsolationRequests: report.authorizedUseberryIsolations.length,
       assetDecodes: report.assets?.length, extended: report.extended.filter(check => check.pass).length }));
     if (report.checks.length !== 24 || success !== 24 || !matrix || !visible || !smoke ||
-      report.diagnostics.length || !report.assets?.every(asset => asset.pass) ||
+      !report.authorizedUseberryIsolations.length || report.unexpectedUseberryFailures.length || report.diagnostics.length || !report.assets?.every(asset => asset.pass) ||
       report.extended.some(check => !check.pass)) process.exitCode = 1;
   }
 })().catch(err=>{ console.error(err); process.exitCode=1; });

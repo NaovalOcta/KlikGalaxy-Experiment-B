@@ -1,0 +1,835 @@
+{
+  "started": "2026-12-10T05:34:33.512Z",
+  "version": "0.4.1",
+  "origin": "http://127.0.0.1:4211",
+  "browser": "158.0.8127.109",
+  "transport": "local Vite Preview of the actual production build",
+  "routeCoverage": {
+    "catalogProducts": 100,
+    "productTypes": {
+      "laptop": 51,
+      "ssd": 26,
+      "kabel-daya": 20,
+      "dudukan-laptop": 3
+    }
+  },
+  "vercelConfig": {
+    "productRewrite": true,
+    "searchAndCategoryRetained": true,
+    "globalNoindex": true
+  },
+  "localHttp": {
+    "/": {
+      "status": 200,
+      "contentType": "text/html"
+    },
+    "/search": {
+      "status": 200,
+      "contentType": "text/html"
+    },
+    "/kategori/laptop/laptop-kerja": {
+      "status": 200,
+      "contentType": "text/html"
+    },
+    "/produk/kg-acer-al14-44p-r1xh": {
+      "status": 200,
+      "contentType": "text/html"
+    },
+    "/produk/not-a-frozen-product": {
+      "status": 200,
+      "contentType": "text/html"
+    },
+    "unknownAssetInVitePreview": {
+      "status": 200,
+      "contentType": "text/html",
+      "interpretation": "Vite Preview applies its own SPA fallback; deployed Vercel asset behavior is not verified here."
+    },
+    "hostedHeaders": "NOT VERIFIED: Vite Preview is local and does not exercise deployed Vercel headers or rewrites."
+  },
+  "viewportMetrics": [
+    {
+      "viewport": "360x800",
+      "pageWidth": 360,
+      "documentHeight": 5308,
+      "heading": {
+        "x": 16,
+        "y": 499,
+        "width": 328,
+        "height": 120,
+        "top": 499,
+        "right": 344,
+        "bottom": 619,
+        "left": 16
+      },
+      "price": {
+        "x": 16,
+        "y": 659,
+        "width": 328,
+        "height": 79.1875,
+        "top": 659,
+        "right": 344,
+        "bottom": 738.1875,
+        "left": 16
+      },
+      "identityAndPriceAboveFold": true,
+      "mediaClass": "B",
+      "summaryCount": 4,
+      "detailRowCount": 15,
+      "similarCount": 4,
+      "clipped": [],
+      "undersizedTargets": []
+    },
+    {
+      "viewport": "390x844",
+      "pageWidth": 390,
+      "documentHeight": 5224,
+      "heading": {
+        "x": 16,
+        "y": 516.796875,
+        "width": 358,
+        "height": 90,
+        "top": 516.796875,
+        "right": 374,
+        "bottom": 606.796875,
+        "left": 16
+      },
+      "price": {
+        "x": 16,
+        "y": 646.796875,
+        "width": 358,
+        "height": 79.1875,
+        "top": 646.796875,
+        "right": 374,
+        "bottom": 725.984375,
+        "left": 16
+      },
+      "identityAndPriceAboveFold": true,
+      "mediaClass": "B",
+      "summaryCount": 4,
+      "detailRowCount": 15,
+      "similarCount": 4,
+      "clipped": [],
+      "undersizedTargets": []
+    },
+    {
+      "viewport": "768x1024",
+      "pageWidth": 768,
+      "documentHeight": 3763,
+      "heading": {
+        "x": 24,
+        "y": 623,
+        "width": 720,
+        "height": 72,
+        "top": 623,
+        "right": 744,
+        "bottom": 695,
+        "left": 24
+      },
+      "price": {
+        "x": 24,
+        "y": 735,
+        "width": 720,
+        "height": 84,
+        "top": 735,
+        "right": 744,
+        "bottom": 819,
+        "left": 24
+      },
+      "identityAndPriceAboveFold": true,
+      "mediaClass": "B",
+      "summaryCount": 4,
+      "detailRowCount": 15,
+      "similarCount": 4,
+      "clipped": [],
+      "undersizedTargets": []
+    },
+    {
+      "viewport": "1024x768",
+      "pageWidth": 1024,
+      "documentHeight": 3193,
+      "heading": {
+        "x": 439.75,
+        "y": 235,
+        "width": 552.25,
+        "height": 118.3125,
+        "top": 235,
+        "right": 992,
+        "bottom": 353.3125,
+        "left": 439.75
+      },
+      "price": {
+        "x": 439.75,
+        "y": 393.3125,
+        "width": 552.25,
+        "height": 84,
+        "top": 393.3125,
+        "right": 992,
+        "bottom": 477.3125,
+        "left": 439.75
+      },
+      "identityAndPriceAboveFold": true,
+      "mediaClass": "B",
+      "summaryCount": 4,
+      "detailRowCount": 15,
+      "similarCount": 4,
+      "clipped": [],
+      "undersizedTargets": []
+    },
+    {
+      "viewport": "1440x900",
+      "pageWidth": 1440,
+      "documentHeight": 2688,
+      "heading": {
+        "x": 621.109375,
+        "y": 235,
+        "width": 726.875,
+        "height": 78.875,
+        "top": 235,
+        "right": 1347.984375,
+        "bottom": 313.875,
+        "left": 621.109375
+      },
+      "price": {
+        "x": 621.109375,
+        "y": 353.875,
+        "width": 726.875,
+        "height": 84,
+        "top": 353.875,
+        "right": 1347.984375,
+        "bottom": 437.875,
+        "left": 621.109375
+      },
+      "identityAndPriceAboveFold": true,
+      "mediaClass": "B",
+      "summaryCount": 4,
+      "detailRowCount": 15,
+      "similarCount": 4,
+      "clipped": [],
+      "undersizedTargets": []
+    },
+    {
+      "viewport": "1920x1080",
+      "pageWidth": 1920,
+      "documentHeight": 2688,
+      "heading": {
+        "x": 861.109375,
+        "y": 235,
+        "width": 726.875,
+        "height": 78.875,
+        "top": 235,
+        "right": 1587.984375,
+        "bottom": 313.875,
+        "left": 861.109375
+      },
+      "price": {
+        "x": 861.109375,
+        "y": 353.875,
+        "width": 726.875,
+        "height": 84,
+        "top": 353.875,
+        "right": 1587.984375,
+        "bottom": 437.875,
+        "left": 861.109375
+      },
+      "identityAndPriceAboveFold": true,
+      "mediaClass": "B",
+      "summaryCount": 4,
+      "detailRowCount": 15,
+      "similarCount": 4,
+      "clipped": [],
+      "undersizedTargets": []
+    }
+  ],
+  "screenshots": [
+    {
+      "evidenceId": "B3-V-ACER-360x800-INITIAL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "360x800",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-360x800-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-360x800-FULL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "360x800",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-360x800-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-390x844-INITIAL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-390x844-FULL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-768x1024-INITIAL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "768x1024",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-768x1024-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-768x1024-FULL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "768x1024",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-768x1024-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-1024x768-INITIAL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1024x768",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-1024x768-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-1024x768-FULL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1024x768",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-1024x768-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-1440x900-INITIAL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-1440x900-FULL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-1920x1080-INITIAL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1920x1080",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-1920x1080-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ACER-1920x1080-FULL",
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1920x1080",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Primary Acer detail layout, full authoritative name, price and responsive reflow.",
+      "path": "screenshots/b3-v-acer-1920x1080-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ssd-390x844-INITIAL",
+      "route": "/produk/kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "productId": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative ssd identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-ssd-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ssd-390x844-FULL",
+      "route": "/produk/kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "productId": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative ssd identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-ssd-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-ssd-1440x900-INITIAL",
+      "route": "/produk/kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "productId": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative ssd identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-ssd-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-ssd-1440x900-FULL",
+      "route": "/produk/kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "productId": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative ssd identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-ssd-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-kabel-daya-390x844-INITIAL",
+      "route": "/produk/kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "productId": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative kabel-daya identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-kabel-daya-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-kabel-daya-390x844-FULL",
+      "route": "/produk/kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "productId": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative kabel-daya identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-kabel-daya-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-kabel-daya-1440x900-INITIAL",
+      "route": "/produk/kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "productId": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative kabel-daya identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-kabel-daya-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-kabel-daya-1440x900-FULL",
+      "route": "/produk/kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "productId": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative kabel-daya identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-kabel-daya-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-dudukan-laptop-390x844-INITIAL",
+      "route": "/produk/kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "productId": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative dudukan-laptop identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-dudukan-laptop-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-dudukan-laptop-390x844-FULL",
+      "route": "/produk/kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "productId": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative dudukan-laptop identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-dudukan-laptop-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-dudukan-laptop-1440x900-INITIAL",
+      "route": "/produk/kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "productId": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative dudukan-laptop identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-dudukan-laptop-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-dudukan-laptop-1440x900-FULL",
+      "route": "/produk/kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "productId": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Representative dudukan-laptop identity, price, media policy, specifications and alternatives.",
+      "path": "screenshots/b3-v-dudukan-laptop-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-long-name-390x844-INITIAL",
+      "route": "/produk/kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "productId": "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Longest catalog product name wraps without truncation or horizontal overflow.",
+      "path": "screenshots/b3-v-long-name-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-long-name-390x844-FULL",
+      "route": "/produk/kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "productId": "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Longest catalog product name wraps without truncation or horizontal overflow.",
+      "path": "screenshots/b3-v-long-name-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-invalid-390x844-INITIAL",
+      "route": "/produk/not-a-frozen-product",
+      "productId": null,
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Unknown product recovery with shared header, Search, Homepage action and no substitute product.",
+      "path": "screenshots/b3-v-invalid-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-invalid-390x844-FULL",
+      "route": "/produk/not-a-frozen-product",
+      "productId": null,
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Unknown product recovery with shared header, Search, Homepage action and no substitute product.",
+      "path": "screenshots/b3-v-invalid-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-media-fallback-390x844-INITIAL",
+      "route": "/produk/kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "productId": "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing class C media fallback and disclosure behavior.",
+      "path": "screenshots/b3-v-media-fallback-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-media-fallback-390x844-FULL",
+      "route": "/produk/kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "productId": "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing class C media fallback and disclosure behavior.",
+      "path": "screenshots/b3-v-media-fallback-390x844-full.png"
+    },
+    {
+      "evidenceId": "B3-V-long-name-1440x900-INITIAL",
+      "route": "/produk/kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "productId": "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Longest catalog product name wraps without truncation or horizontal overflow.",
+      "path": "screenshots/b3-v-long-name-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-long-name-1440x900-FULL",
+      "route": "/produk/kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "productId": "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Longest catalog product name wraps without truncation or horizontal overflow.",
+      "path": "screenshots/b3-v-long-name-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-invalid-1440x900-INITIAL",
+      "route": "/produk/not-a-frozen-product",
+      "productId": null,
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Unknown product recovery with shared header, Search, Homepage action and no substitute product.",
+      "path": "screenshots/b3-v-invalid-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-invalid-1440x900-FULL",
+      "route": "/produk/not-a-frozen-product",
+      "productId": null,
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Unknown product recovery with shared header, Search, Homepage action and no substitute product.",
+      "path": "screenshots/b3-v-invalid-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-media-fallback-1440x900-INITIAL",
+      "route": "/produk/kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "productId": "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing class C media fallback and disclosure behavior.",
+      "path": "screenshots/b3-v-media-fallback-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-media-fallback-1440x900-FULL",
+      "route": "/produk/kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "productId": "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing class C media fallback and disclosure behavior.",
+      "path": "screenshots/b3-v-media-fallback-1440x900-full.png"
+    },
+    {
+      "evidenceId": "B3-V-shared-home-390x844-INITIAL",
+      "route": "/",
+      "productId": null,
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing home appearance after ProductCard navigation integration.",
+      "path": "screenshots/b3-v-shared-home-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-shared-home-1440x900-INITIAL",
+      "route": "/",
+      "productId": null,
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing home appearance after ProductCard navigation integration.",
+      "path": "screenshots/b3-v-shared-home-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-shared-search-390x844-INITIAL",
+      "route": "/search?q=laptop",
+      "productId": null,
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing search appearance after ProductCard navigation integration.",
+      "path": "screenshots/b3-v-shared-search-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-shared-search-1440x900-INITIAL",
+      "route": "/search?q=laptop",
+      "productId": null,
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing search appearance after ProductCard navigation integration.",
+      "path": "screenshots/b3-v-shared-search-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-shared-category-390x844-INITIAL",
+      "route": "/kategori/laptop/laptop-kerja",
+      "productId": null,
+      "viewport": "390x844",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing category appearance after ProductCard navigation integration.",
+      "path": "screenshots/b3-v-shared-category-390x844-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-shared-category-1440x900-INITIAL",
+      "route": "/kategori/laptop/laptop-kerja",
+      "productId": null,
+      "viewport": "1440x900",
+      "interaction": "direct entry",
+      "version": "0.4.1",
+      "purpose": "Existing category appearance after ProductCard navigation integration.",
+      "path": "screenshots/b3-v-shared-category-1440x900-initial.png"
+    },
+    {
+      "evidenceId": "B3-V-card-hover",
+      "route": "/search?q=AL14-44P-R1XH",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1440x900",
+      "interaction": "pointer hover",
+      "version": "0.4.1",
+      "purpose": "ProductCard hover feedback without a persistent accent border.",
+      "path": "screenshots/b3-card-hover-1440x900.png"
+    },
+    {
+      "evidenceId": "B3-V-card-keyboard-focus",
+      "route": "/search?q=AL14-44P-R1XH",
+      "productId": "kg-acer-al14-44p-r1xh",
+      "viewport": "1440x900",
+      "interaction": "keyboard focus-visible",
+      "version": "0.4.1",
+      "purpose": "Visible keyboard focus and one tab stop per ProductCard.",
+      "path": "screenshots/b3-card-keyboard-focus-1440x900.png"
+    }
+  ],
+  "diagnostics": {
+    "pageErrors": [],
+    "consoleErrors": [],
+    "offOriginRequests": [],
+    "failedRequests": [],
+    "navigationCancellations": [
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/gaming-standard.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/gaming-large.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/gaming-standard.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/work-full.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/work-slim.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/work-full.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://127.0.0.1:4211/assets/b1/work-slim.webp",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "httpErrors": [],
+    "authorizedUseberryIsolations": [
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      },
+      {
+        "url": "https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js",
+        "action": "fulfill an inert empty JavaScript response; external script is not contacted"
+      }
+    ],
+    "unexpectedUseberryFailures": []
+  },
+  "closed": "2026-12-10T05:34:46.873Z",
+  "result": {
+    "screenshotCount": 44,
+    "viewportPass": true,
+    "vercelConfigPass": true,
+    "localHttpPass": true,
+    "useberryIsolationPass": true,
+    "diagnosticsPass": true
+  },
+  "pass": true
+}

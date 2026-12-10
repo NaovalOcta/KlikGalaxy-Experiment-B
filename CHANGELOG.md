@@ -6,6 +6,32 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 - Tinjauan visual pemilik atas kandidat B3 v0.4.0 diterima pada 2026-12-10. Verifikasi hosted B3 belum dilakukan.
 
+<a id="v0-4-1"></a>
+
+## [v0.4.1] - 2026-12-10
+
+**Useberry Integration & Testing Readiness.** Checkpoint Worksheet 13 setelah B3 v0.4.0 pada baseline `e324b74`. Pemilik menerima implementasi lokal dan hasil QA pada 2026-12-10; sinkronisasi development dan hosted Preview masih menunggu.
+
+### Ditambahkan
+
+- Menambahkan tepat satu snippet owner-supplied Useberry ke `index.html` setelah entry aplikasi React, tanpa loader, konfigurasi tambahan, atau dependency baru.
+- Menambahkan pengujian HTML dan browser untuk load aktual, request yang diblokir, respons sintetis lambat, navigasi SPA, dan tiga fixture tugas historis sebagai smoke test engineering lokal.
+- Mengisolasi request Useberry hanya pada URL script yang tepat selama audit regresi; request lain tetap diblokir dan dilaporkan.
+- Menambahkan bukti baseline, respons browser, hasil smoke test, audit B1/B3, integritas, dan laporan kandidat di `docs/useberry-evidence/`.
+
+### Diubah
+
+- Menyelaraskan versi `package.json`, versi root `package-lock.json`, dan `packages[""].version` ke 0.4.1 setelah gate pra-versi lulus; versi dependency dan resolusi lockfile tetap sama.
+- Memperbarui README mengenai lokasi integrasi, hasil lokal, batas pemeriksaan privasi, serta hosted/platform checks yang ditunda.
+
+### Bukti dan validasi
+
+- Typecheck, lint, build lokal, **46/46 Vitest**, dan **75/75 Playwright yang tidak dilewati** lulus. Empat skip disengaja untuk pemeriksaan satu-kali atau pengujian Useberry desktop saja.
+- Chrome 158.0.8127.109 menerima script Useberry dengan status 200, tipe `text/javascript`, 77.399 byte, dan satu elemen script di seluruh lima state rute. Satu observasi Home tanpa sesi studi tidak menemukan request eksternal lain, storage key, atau cookie. Uji terpisah membuktikan aplikasi tetap bisa digunakan ketika request diblokir.
+- Harness redirect-safe mencatat `load` 646 ms / fetch URL 446 ms pada retest fokus dan `load` 694 ms / fetch 482 ms pada suite final. Satu sampel sebelumnya 9.914 ms tetap tidak terjelaskan; sampel lama dengan direct-browser harness tidak dibandingkan langsung. Pada kontrol delay sintetis 1.500 ms, heading pertama terlihat pada 1.701 ms dan `load` pada 1.611 ms. Fetch diukur oleh handler Playwright; browser Resource Timing tidak mengukur transfer upstream.
+- Audit browser B1 lulus 24/24 dengan 60 capture, enam viewport, 18 dekode aset, 12 pemeriksaan tambahan, dan nol diagnostic. Audit B3 lulus dengan 44 capture, pemeriksaan enam viewport, rewrite/config, rute HTTP lokal, dan diagnostic browser.
+- Hasil hanya berlaku untuk build lokal dan sesi browser yang diuji. Deteksi dashboard, hosted Preview, task completion SPA, recording/analytics studi, consent peserta, dan distribusi publik masih menunggu langkah yang diotorisasi. [Laporan](docs/useberry-evidence/REPORT.md) · [Bukti browser](docs/useberry-evidence/UB-E-04-NORMAL.json) · [Bukti regresi](docs/useberry-evidence/UB-E-05-FX-desktop.json)
+
 <a id="v0-4-0"></a>
 
 ## [v0.4.0] - 2026-12-09

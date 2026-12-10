@@ -1,0 +1,26 @@
+{
+  "id": "UB-E-04-SLOW",
+  "buildVersion": "0.4.1",
+  "browser": "chrome",
+  "action": "test-only route handler waits 1500 ms, then serves a non-Useberry no-op probe at the exact script URL",
+  "syntheticDelayMs": 1500,
+  "timeToAppHeadingMs": 1701,
+  "documentLoadMs": 1611,
+  "headingObservation": "A MutationObserver records the first visible h1 with browser performance.now() while navigation continues after the commit event.",
+  "browserScriptLoadState": "load",
+  "syntheticProbeExecuted": true,
+  "scriptRequestAttempts": 1,
+  "additionalOffOriginRequests": [],
+  "thirdPartyRequests": [
+    {
+      "origin": "https://api.useberry.com",
+      "path": "/integrations/liveUrl/scripts/useberryScript.js",
+      "method": "GET",
+      "resourceType": "script",
+      "elapsedSinceNavigationStartMs": 84
+    }
+  ],
+  "pageErrors": [],
+  "consoleWarningsOrErrors": [],
+  "interpretation": "This controlled response measures the first visible application heading during a synthetic 1500 ms script delay; it is not an observed Useberry network latency measurement."
+}

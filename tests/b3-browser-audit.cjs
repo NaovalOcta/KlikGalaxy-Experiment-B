@@ -6,6 +6,7 @@ const registry = require('../shared-data/categories.json');
 const media = require('../src/data/b1-product-media.json');
 const packageInfo = require('../package.json');
 const vercel = require('../vercel.json');
+const useberryScriptUrl = 'https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js';
 
 const root = path.resolve(process.env.KLIKGALAXY_B3_EVIDENCE_DIR ?? 'docs/b3-evidence');
 const screenshots = path.join(root, 'screenshots');
@@ -30,7 +31,8 @@ const report = {
   localHttp: {},
   viewportMetrics: [],
   screenshots: [],
-  diagnostics: { pageErrors: [], consoleErrors: [], offOriginRequests: [], failedRequests: [], navigationCancellations: [], httpErrors: [] },
+  diagnostics: { pageErrors: [], consoleErrors: [], offOriginRequests: [], failedRequests: [], navigationCancellations: [], httpErrors: [],
+    authorizedUseberryIsolations: [], unexpectedUseberryFailures: [] },
 };
 
 function screenshotName(value) {
@@ -160,6 +162,10 @@ function checkVercelConfig() {
     page.on('requestfailed', (request) => {
       const failure = request.failure()?.errorText;
       const event = { url: request.url(), failure };
+      if (request.url() === useberryScriptUrl) {
+        report.diagnostics.unexpectedUseberryFailures.push({ ...event, expected: 'the inert test response should not fail' });
+        return;
+      }
       if (failure === 'net::ERR_ABORTED') report.diagnostics.navigationCancellations.push(event);
       else report.diagnostics.failedRequests.push(event);
     });
@@ -168,6 +174,11 @@ function checkVercelConfig() {
     });
     await page.route('**/*', async (route) => {
       const url = new URL(route.request().url());
+      if (url.href === useberryScriptUrl) {
+        report.diagnostics.authorizedUseberryIsolations.push({ url: url.href, action: 'fulfill an inert empty JavaScript response; external script is not contacted' });
+        await route.fulfill({ status: 200, contentType: 'text/javascript', body: '' });
+        return;
+      }
       if (url.origin !== report.origin) {
         report.diagnostics.offOriginRequests.push(url.href);
         await route.abort();
@@ -284,6 +295,7 @@ function checkVercelConfig() {
       viewportPass: visualPass,
       vercelConfigPass: Object.values(report.vercelConfig).every(Boolean),
       localHttpPass: httpPass,
+      useberryIsolationPass: report.diagnostics.authorizedUseberryIsolations.length > 0 && !report.diagnostics.unexpectedUseberryFailures.length,
       diagnosticsPass: !report.diagnostics.pageErrors.length && !report.diagnostics.consoleErrors.length &&
         !report.diagnostics.offOriginRequests.length && !report.diagnostics.failedRequests.length && !report.diagnostics.httpErrors.length,
     };

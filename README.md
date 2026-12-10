@@ -198,6 +198,20 @@ B2 mempertahankan 13 ilustrasi sintetis untuk 95 produk, ikon fallback untuk lim
 
 PRD bersama tetap mendefinisikan tiga template Product Discovery. B3 menambahkan PDP lokal untuk Worksheet 13 tanpa mengubah atau menafsirkan ulang perlakuan A/B asli. Checkout, pembayaran, keranjang, akun, inventaris live, administrasi, backend, sorting, rekomendasi bertenaga data tambahan, dan aplikasi mobile terpisah tetap di luar cakupan. Pemeriksaan B3 memakai Chrome dan emulasi responsif; perangkat fisik, browser lintas engine, pembaca layar aktual, pengujian peserta, perilaku hosted B3, dan penerimaan akhir pemilik masih terbuka. [Laporan evaluasi B3](docs/b3-evidence/EVALUATION-METRICS.md) · [Evaluasi B2](docs/b2-evidence/EVALUATION-METRICS.md)
 
+## Integrasi Useberry dan kesiapan Worksheet 13
+
+Kandidat lokal **v0.4.1** menambahkan tepat satu snippet resmi Useberry di akhir `body` pada [index.html](index.html), sesudah entry React. Script eksternal ini diperlukan agar Useberry dapat memuat halaman saat studi dikonfigurasi; aplikasi tetap dapat digunakan ketika request script gagal atau diblokir. Perubahan ini tidak menambah dependency npm atau telemetry khusus.
+
+Verifikasi lokal pada Chrome 158.0.8127.109 memperoleh respons script **200 `text/javascript`**, 77.399 byte, SHA-256 `397481ae5fa155a0c1afaf18f7a68ac3e61f44f1fe24489c4c258343dec0c7f8`. Harness browser mengizinkan hanya URL tersebut, mengambil respons HTTP dengan redirect otomatis dinonaktifkan, lalu memberikannya ke elemen script; request off-origin lain tetap diblokir. Navigasi Search, Category Listing, Product Detail, serta kembali ke Homepage mempertahankan satu elemen script tanpa memuat ulangnya. Dalam satu observasi Home lokal selama satu detik tanpa sesi studi Useberry, tidak terlihat request eksternal tambahan, local/session storage key, atau cookie. Bukti terbatas pada sesi dan lingkungan tersebut; hasil ini tidak membuktikan bahwa konfigurasi studi Useberry merekam atau menyelesaikan tugas.
+
+Dengan harness redirect-safe, satu retest fokus mencatat `load` 646 ms dan fetch URL 446 ms; suite penuh final mencatat `load` 694 ms dan fetch 482 ms. Waktu fetch diukur di handler Playwright; browser Resource Timing tidak mengukur transfer upstream karena respons HTTP diberikan kembali ke browser oleh route handler. Satu sampel suite sebelumnya mencatat 9.914 ms hingga `load`; penyebabnya belum terverifikasi dan nilai lama dari metode direct-browser tidak dibandingkan langsung dengan harness baru. Pada kontrol sintetis 1.500 ms, MutationObserver mengukur heading pertama yang terlihat pada 1.701 ms dan `load` pada 1.611 ms; ini bukan latensi Useberry. Lihat [bukti timing](docs/useberry-evidence/UB-E-04-OUTLIER.json) dan [uji delay sintetis](docs/useberry-evidence/UB-E-04-SLOW.json); verifikasi Preview tetap diperlukan untuk menilai jaringan hosted.
+
+Panduan Useberry menjelaskan bahwa studi website dapat mengumpulkan klik, alur, rekaman sesi, dan media sesuai fitur yang dipilih. Sebelum hosted preview atau peserta dilibatkan, pemilik perlu meninjau pemberitahuan privasi, masking, akses, retensi, dan persetujuan yang relevan, terutama untuk audio, video, atau gambar. Baca [panduan website usability testing](https://www.useberry.com/blog/website-usability-testing-all-you-need-to-know/) dan [kebijakan privasi peserta](https://www.useberry.com/participants-privacy-policy/).
+
+Typecheck, lint, build produksi, **46/46 Vitest**, dan **75/75 Playwright yang tidak dilewati** lulus; empat pengulangan/skenario yang sengaja dilewati dicatat di laporan. Audit regresi B1 lulus **24/24** dengan 60 screenshot, enam viewport, 18 dekode aset, 12 pemeriksaan tambahan, dan nol diagnostic. Audit B3 menghasilkan 44 screenshot pada enam viewport dan lulus pemeriksaan rute lokal, viewport, konfigurasi, serta diagnostic. Lihat [laporan eksekusi v0.4.1](docs/useberry-evidence/REPORT.md) dan [bukti integrasi](docs/useberry-evidence/).
+
+Verifikasi dashboard Useberry, hosted preview, deteksi snippet di studi aktif, pelacakan penyelesaian tugas SPA, analitik/rekaman studi, dan pengujian peserta ditunda ke tahap berikutnya. Pemilik menerima implementasi lokal dan hasil QA pada 2026-12-10; sinkronisasi development memerlukan konfirmasi staging akhir. Production tidak diubah.
+
 ## Milestone dan status versi
 
 | Checkpoint | Acuan | Status |
@@ -207,6 +221,7 @@ PRD bersama tetap mendefinisikan tiga template Product Discovery. B3 menambahkan
 | [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22`, implementasi `04be6f4` | Checkpoint B1 lulus QA lokal. Preview dan Production berstatus `READY` berdasarkan rekaman Vercel. |
 | [v0.3.0](CHANGELOG.md#v0-3-0) | B2 dari `4a79219` | Kandidat lokal terverifikasi, menunggu review pemilik dan sinkronisasi manual. Metadata npm dan kedua bidang lockfile 0.3.0. |
 | [v0.4.0](CHANGELOG.md#v0-4-0) | B3 dari baseline `798a097` | Kandidat PDP setelah QA komprehensif; tinjauan visual pemilik diterima pada 2026-12-10. B3 merupakan ekstensi Worksheet 13 pasca-perbandingan. |
+| [v0.4.1](CHANGELOG.md#v0-4-1) | Integrasi Useberry setelah B3 v0.4.0 | Implementasi dan QA lokal diterima pemilik pada 2026-12-10; menunggu konfirmasi sinkronisasi. Hosted dan studi peserta belum diverifikasi. |
 
 PRD **1.2**, dokumentasi B **0.4**, dataset Frozen **1.0.0**, dan manifest visual B1 **1.0.0** memiliki urutan revisi masing-masing. Development dan Production mengikuti satu urutan versi aplikasi. [Kebijakan versi](CHANGELOG.md#kebijakan-versi-pengembangan)
 

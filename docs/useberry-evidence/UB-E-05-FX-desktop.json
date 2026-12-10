@@ -1,0 +1,81 @@
+{
+  "id": "UB-E-05-FX",
+  "buildVersion": "0.4.1",
+  "browser": "chrome",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "tasksAreLocalEngineeringSmokeChecks": true,
+  "fixtures": {
+    "macBookAirIds": [
+      "kg-apple-macbook-air-m5-chip-13-inch-512gb-ssd-16gb-ram-sky-blue"
+    ],
+    "macBookAirOracle": [
+      "kg-apple-macbook-air-m5-chip-13-inch-512gb-ssd-16gb-ram-sky-blue"
+    ],
+    "gamingIds": [
+      "kg-acer-nitro-v15-anv15-52-71pz",
+      "kg-asus-gaming-v16-v3607vh-i5n55k6t-hm",
+      "kg-asus-gaming-v16-v3607vj-i535k1t-hm",
+      "kg-asus-gaming-v16-v3607vu-i545k6t-hm",
+      "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "kg-asus-rog-flow-z13-gz302ea-rza86n9g-hm",
+      "kg-asus-rog-strix-g16-g614ph-r9n55j6g-hm",
+      "kg-asus-rog-strix-scar-16-g634jzr-i948m6g-o",
+      "kg-asus-tuf-a15-fa506ncq-r735b1t-hm",
+      "kg-asus-tuf-a15-fa506ncq-r735b6t-hm",
+      "kg-hp-hyperx-omen-16-ap1888ax-valorant-limited-edition-gratis-gopay",
+      "kg-hp-victus-15-fa2666tx",
+      "kg-lenovo-legion-5-15iax10-64id",
+      "kg-lenovo-legion-5-15iax11-14id",
+      "kg-lenovo-legion-7-16iax10-6aid",
+      "kg-lenovo-loq-15ahp11-0sid",
+      "kg-lenovo-loq-15ahp11-0tid",
+      "kg-lenovo-loq-15arp10e-1bid",
+      "kg-lenovo-loq-15iph11e-0did",
+      "kg-lenovo-loq-15irh11e-50id",
+      "kg-msi-15-a13ve-2470id-cyborg",
+      "kg-msi-15-max-c13wfo-694id-cyborg",
+      "kg-msi-16-hx-b2wh-253id-raider",
+      "kg-msi-16-hx-e14wfk-090id-crosshair"
+    ],
+    "gamingOracle": [
+      "kg-acer-nitro-v15-anv15-52-71pz",
+      "kg-asus-gaming-v16-v3607vh-i5n55k6t-hm",
+      "kg-asus-gaming-v16-v3607vj-i535k1t-hm",
+      "kg-asus-gaming-v16-v3607vu-i545k6t-hm",
+      "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+      "kg-asus-rog-flow-z13-gz302ea-rza86n9g-hm",
+      "kg-asus-rog-strix-g16-g614ph-r9n55j6g-hm",
+      "kg-asus-rog-strix-scar-16-g634jzr-i948m6g-o",
+      "kg-asus-tuf-a15-fa506ncq-r735b1t-hm",
+      "kg-asus-tuf-a15-fa506ncq-r735b6t-hm",
+      "kg-hp-hyperx-omen-16-ap1888ax-valorant-limited-edition-gratis-gopay",
+      "kg-hp-victus-15-fa2666tx",
+      "kg-lenovo-legion-5-15iax10-64id",
+      "kg-lenovo-legion-5-15iax11-14id",
+      "kg-lenovo-legion-7-16iax10-6aid",
+      "kg-lenovo-loq-15ahp11-0sid",
+      "kg-lenovo-loq-15ahp11-0tid",
+      "kg-lenovo-loq-15arp10e-1bid",
+      "kg-lenovo-loq-15iph11e-0did",
+      "kg-lenovo-loq-15irh11e-50id",
+      "kg-msi-15-a13ve-2470id-cyborg",
+      "kg-msi-15-max-c13wfo-694id-cyborg",
+      "kg-msi-16-hx-b2wh-253id-raider",
+      "kg-msi-16-hx-e14wfk-090id-crosshair"
+    ],
+    "acerPriceIds": [
+      "kg-acer-aspire-lite-14-al14-44p-r64e-ryzen-5-5-7430u-512gb-ssd-8gb-ram-silver",
+      "kg-acer-aspire-lite-14-al14-45p-r1qh-ryzen-3-5400u-512gb-ssd-8gb-ram-rose-sakura",
+      "kg-acer-aspire-lite-14-al14-45p-r8jn-ryzen-3-5400u-512gb-ssd-8gb-ram-silver"
+    ],
+    "acerPriceOracle": [
+      "kg-acer-aspire-lite-14-al14-44p-r64e-ryzen-5-5-7430u-512gb-ssd-8gb-ram-silver",
+      "kg-acer-aspire-lite-14-al14-45p-r1qh-ryzen-3-5400u-512gb-ssd-8gb-ram-rose-sakura",
+      "kg-acer-aspire-lite-14-al14-45p-r8jn-ryzen-3-5400u-512gb-ssd-8gb-ram-silver"
+    ]
+  },
+  "offOriginRequestsBlockedByHarness": []
+}

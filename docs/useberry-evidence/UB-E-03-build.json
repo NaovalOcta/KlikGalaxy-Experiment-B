@@ -1,0 +1,137 @@
+﻿{
+    "evidenceId":  "UB-E-03",
+    "candidateVersion":  "0.4.1",
+    "nodeVersion":  "v24.20.0",
+    "npmVersion":  "11.19.0",
+    "chromeVersion":  "158.0.8127.109",
+    "playwrightVersion":  "1.65.1",
+    "viteVersion":  "8.3.8",
+    "command":  "npm.cmd run build -- --outDir test-results/useberry/v0.4.1/build",
+    "exitCode":  0,
+    "modulesTransformed":  2230,
+    "outputPath":  "test-results/useberry/v0.4.1/build",
+    "files":  [
+                  {
+                      "path":  "favicon.svg",
+                      "sizeBytes":  9522,
+                      "sha256":  "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66"
+                  },
+                  {
+                      "path":  "icons.svg",
+                      "sizeBytes":  5031,
+                      "sha256":  "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a"
+                  },
+                  {
+                      "path":  "index.html",
+                      "sizeBytes":  569,
+                      "sha256":  "a69713314727dde323c6a3385a6146c03e22dacd210cdc1305204dc01c22151c"
+                  },
+                  {
+                      "path":  "assets/index-B1vyBB08.js",
+                      "sizeBytes":  460053,
+                      "sha256":  "ab269b17b5a153b89da8b70ed070d42cb5d4b02983f72375a0ddb968287160b8"
+                  },
+                  {
+                      "path":  "assets/index-BLezfWYm.css",
+                      "sizeBytes":  48890,
+                      "sha256":  "9353bac8e28f07aaf894e64f201f95d7a696f3bd3247bd1ae2002514ca091f7c"
+                  },
+                  {
+                      "path":  "assets/b1/cable-a-c.webp",
+                      "sizeBytes":  14280,
+                      "sha256":  "5ba20ff861c33ffe079f996cbf4d69f250566021f4262abedd5f3d6b4bcb3352"
+                  },
+                  {
+                      "path":  "assets/b1/cable-ac.webp",
+                      "sizeBytes":  11826,
+                      "sha256":  "83c1050f385ab3bd29de9d8164cec85f5c8f79bc2c8c7c60b7f41322eb4e08c1"
+                  },
+                  {
+                      "path":  "assets/b1/cable-c-c.webp",
+                      "sizeBytes":  12284,
+                      "sha256":  "72a38de591266251baf091f0c0173f08b6cf7adca5cd46cbe416ee16f6231dd0"
+                  },
+                  {
+                      "path":  "assets/b1/cable-neutral.webp",
+                      "sizeBytes":  13690,
+                      "sha256":  "aeb6bb2a1956d47eb7f5d331cad6c15a0b2c3ac490155ce415847029d12532e5"
+                  },
+                  {
+                      "path":  "assets/b1/gaming-large.webp",
+                      "sizeBytes":  23000,
+                      "sha256":  "0f8e0fd1966cafc917765c9f1ce845fde4a2dd88d59c64ccc83cf4183f3199ec"
+                  },
+                  {
+                      "path":  "assets/b1/gaming-standard.webp",
+                      "sizeBytes":  26276,
+                      "sha256":  "3bf8154c9784a6597782e1ec21ba6d049398388cfa2d00da6ca289ba01b085f9"
+                  },
+                  {
+                      "path":  "assets/b1/ssd-m2.webp",
+                      "sizeBytes":  20392,
+                      "sha256":  "3a03a784ac58cf50e8e084035feee983828bf67d95590bb4e8bb1df7b20532a7"
+                  },
+                  {
+                      "path":  "assets/b1/ssd-sata.webp",
+                      "sizeBytes":  12544,
+                      "sha256":  "72f6bd8987a1178adcb11fe45426bd0331a8f4679217bd7e1f3a9cb6ff9a9f90"
+                  },
+                  {
+                      "path":  "assets/b1/stand-arm.webp",
+                      "sizeBytes":  37038,
+                      "sha256":  "03b2b43c166632546b41b0bb2efa82cf8c5436d89a25bc7b5f7dcdb8c44a38f6"
+                  },
+                  {
+                      "path":  "assets/b1/stand-folding.webp",
+                      "sizeBytes":  15170,
+                      "sha256":  "1524cc55cebda9f37776559a0393aff85d96786b7b959779c269ad50db59d858"
+                  },
+                  {
+                      "path":  "assets/b1/work-compact.webp",
+                      "sizeBytes":  25560,
+                      "sha256":  "dde633da22682eddeab35c15d42abe199bda09eba9b848dfac6c57d502731344"
+                  },
+                  {
+                      "path":  "assets/b1/work-full.webp",
+                      "sizeBytes":  19696,
+                      "sha256":  "d9e045fb1445af61b741a0693424d74981bf1db52d4f1479d94f5c2c8c8fe8c0"
+                  },
+                  {
+                      "path":  "assets/b1/work-slim.webp",
+                      "sizeBytes":  16816,
+                      "sha256":  "a1648cf67adfad58a984b940fa3f71ea8cb6b8fd77859f852b280a418614e110"
+                  },
+                  {
+                      "path":  "assets/b1/workbench.webp",
+                      "sizeBytes":  49714,
+                      "sha256":  "5d35f22c08616270f441a97caa3c1162bb207e7815a0a134929dc20df67ddece"
+                  },
+                  {
+                      "path":  "assets/b2/accessories.svg",
+                      "sizeBytes":  1650,
+                      "sha256":  "d2bc3f72a4bdeb0f66826b2267a0312dc833fa50f4757df02a23e48d55c5fc7f"
+                  },
+                  {
+                      "path":  "assets/b2/gaming.svg",
+                      "sizeBytes":  1394,
+                      "sha256":  "6c0cf35ca14021ef7ebe6aca33cdda8c15f6f6c96c688adda28c1442a02edfd3"
+                  },
+                  {
+                      "path":  "assets/b2/laptop.svg",
+                      "sizeBytes":  1394,
+                      "sha256":  "425f210362c5ebec6b0ad8e3dada2dc16504cf7a55a63a5f6c1309b5154fda0d"
+                  },
+                  {
+                      "path":  "assets/b2/ssd.svg",
+                      "sizeBytes":  1557,
+                      "sha256":  "3237aa0498923e06b9f8cea989d34e3e31fa67db46b095e5ae60f428f8ce2339"
+                  }
+              ],
+    "logs":  [
+                 "logs/UB-E-03-typecheck.log",
+                 "logs/UB-E-03-lint.log",
+                 "logs/UB-E-03-vitest.log",
+                 "logs/UB-E-03-build.log",
+                 "logs/UB-E-02-static-green.log"
+             ]
+}
