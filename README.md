@@ -1,6 +1,6 @@
 # KlikGalaxy Experiment B — Homepage Product Discovery UX Redesign
 
-Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** menjadi baseline B3. **B3 Product Detail Page Extension v0.4.0** menambahkan halaman detail produk untuk Worksheet 13 sebagai ekstensi pasca-perbandingan; kandidat lokal menunggu review pemilik. Domain Production tercatat menunjuk ke B1 v0.2.0. [Laporan B3](docs/b3-evidence/REPORT.md) · [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
+Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** menjadi baseline B3. **B3 Product Detail Page Extension v0.4.0** menambahkan halaman detail produk untuk Worksheet 13 sebagai ekstensi pasca-perbandingan; tinjauan visual pemilik atas kandidat B3 diterima pada 2026-12-10. Verifikasi hosted B3 belum dilakukan. Domain Production tercatat menunjuk ke B1 v0.2.0. [Laporan B3](docs/b3-evidence/REPORT.md) · [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
 
 ## Masalah dan tujuan redesign
 
@@ -206,7 +206,7 @@ PRD bersama tetap mendefinisikan tiga template Product Discovery. B3 menambahkan
 | [v0.1.0](CHANGELOG.md#v0-1-0) | B0 `17a81d2`, audit dan persiapan B1 | Label retrospektif. Metadata saat itu 0.0.0. |
 | [v0.2.0](CHANGELOG.md#v0-2-0) | B1 dari `e9d8b22`, implementasi `04be6f4` | Checkpoint B1 lulus QA lokal. Preview dan Production berstatus `READY` berdasarkan rekaman Vercel. |
 | [v0.3.0](CHANGELOG.md#v0-3-0) | B2 dari `4a79219` | Kandidat lokal terverifikasi, menunggu review pemilik dan sinkronisasi manual. Metadata npm dan kedua bidang lockfile 0.3.0. |
-| [v0.4.0](CHANGELOG.md#v0-4-0) | B3 dari baseline `798a097` | Kandidat PDP lokal setelah QA komprehensif, menunggu review pemilik. B3 merupakan ekstensi Worksheet 13 pasca-perbandingan. |
+| [v0.4.0](CHANGELOG.md#v0-4-0) | B3 dari baseline `798a097` | Kandidat PDP setelah QA komprehensif; tinjauan visual pemilik diterima pada 2026-12-10. B3 merupakan ekstensi Worksheet 13 pasca-perbandingan. |
 
 PRD **1.2**, dokumentasi B **0.4**, dataset Frozen **1.0.0**, dan manifest visual B1 **1.0.0** memiliki urutan revisi masing-masing. Development dan Production mengikuti satu urutan versi aplikasi. [Kebijakan versi](CHANGELOG.md#kebijakan-versi-pengembangan)
 

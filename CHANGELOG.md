@@ -4,13 +4,13 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 ## [Unreleased]
 
-- Tinjauan pemilik atas kandidat B3 lokal. Sinkronisasi Git dan verifikasi hosted mengikuti otorisasi terpisah.
+- Tinjauan visual pemilik atas kandidat B3 v0.4.0 diterima pada 2026-12-10. Verifikasi hosted B3 belum dilakukan.
 
 <a id="v0-4-0"></a>
 
 ## [v0.4.0] - 2026-12-09
 
-**B3 · Product Detail Page Extension & Comprehensive QA.** Kandidat lokal Worksheet 13 berangkat dari baseline B2 v0.3.0 pada `development` / `798a097`. PDP data-driven mencakup 100 produk Frozen dan merupakan ekstensi pasca-perbandingan, bukan bagian dari perlakuan A/B awal. Kandidat menunggu review pemilik; tidak ada perubahan Git, deployment, atau verifikasi hosted.
+**B3 · Product Detail Page Extension & Comprehensive QA.** Kandidat Worksheet 13 berangkat dari baseline B2 v0.3.0 pada `development` / `798a097`. PDP data-driven mencakup 100 produk Frozen dan merupakan ekstensi pasca-perbandingan, bukan bagian dari perlakuan A/B awal. Tinjauan visual pemilik diterima pada 2026-12-10; verifikasi hosted belum dilakukan.
 
 ### Ditambahkan
 

@@ -1,11 +1,11 @@
 # Laporan Eksekusi dan Verifikasi B3
 
 **Jenis dokumen:** Laporan Eksekusi/Verifikasi  
-**Status dokumen:** Final — kandidat lokal siap untuk tinjauan pemilik  
+**Status dokumen:** Final — QA checkpoint 2026-12-09; tinjauan visual pemilik tercatat pada addendum 2026-12-10  
 **Instruksi utama:** Master Execution Instruction Set — KlikGalaxy Experiment B: B3 Product Detail Page Extension & Comprehensive QA, revision v1.0, 9 Desember 2026  
 **Proyek:** KlikGalaxy Experiment B — PRD + UX Skill  
 **Baseline:** B2 v0.3.0, cabang `development`, HEAD `798a09744d85782515417f6f5d74dbbda9cd994a`  
-**Kandidat:** B3 v0.4.0, lokal, belum commit  
+**Kandidat pada checkpoint QA:** B3 v0.4.0, lokal dan belum commit  
 **Tanggal:** 9 Desember 2026 WIB  
 **Tujuan:** Ekstensi halaman detail untuk persiapan Worksheet 13
 
@@ -15,7 +15,7 @@ Implementasi B3 menambahkan satu template Product Detail Page data-driven pada `
 
 Seluruh 13 kriteria B3, implementasi, regresi lokal, dokumentasi, version alignment, dan perbandingan integritas selesai dengan status **PASS**. Hasil segar: typecheck dan lint lulus; 46/46 Vitest; 68 Playwright lulus dengan satu eksekusi duplikat yang sengaja dilewati; audit regresi B1/B2 24/24; audit visual B3 44 capture pada enam viewport; seluruh 100 rute produk cocok dengan sumber Frozen. Hash dan status repositori ada di [integrity.json](integrity.json).
 
-**Klasifikasi akhir: A — B3 IMPLEMENTATION COMPLETE — READY FOR OWNER REVIEW AND MANUAL COMMIT.** Ini adalah kandidat lokal pada checkpoint tinjauan pemilik, bukan rilis yang telah dipublikasikan. Tinjauan visual pemilik, commit/push manual, Preview dan QA hosted, kelayakan distribusi publik media, serta pengujian peserta tetap menunggu tahapan dan otorisasi berikutnya.
+**Klasifikasi pada 2026-12-09: A — B3 IMPLEMENTATION COMPLETE — READY FOR OWNER REVIEW AND MANUAL COMMIT.** Pemilik kemudian menyelesaikan tinjauan visual dan menerima implementasi B3 pada 2026-12-10; lihat addendum di akhir laporan. Klasifikasi ini adalah hasil kesiapan kandidat lokal, bukan klaim rilis yang telah dipublikasikan. Preview dan QA hosted, kelayakan distribusi publik media, serta pengujian peserta masih belum diverifikasi atau ditunda.
 
 B3 merupakan ekstensi pemilik untuk Worksheet 13 setelah perbandingan. B3 tidak mengubah, menilai ulang, atau menambahkan fitur PDP ke perlakuan komparatif asli Experiment A v0.3.0 dan Experiment B v0.3.0.
 
@@ -105,10 +105,10 @@ Satu refinement responsif/aksesibilitas dilakukan sebelum QA final, termasuk tar
 
 Status yang perlu dipertahankan untuk tahap berikutnya:
 
-- **DEFERRED:** tinjauan visual/implementasi pemilik, manual Git commit/push, Preview deploy, QA routing/aset/headers/MIME hosted, konfirmasi kelayakan distribusi publik, PR/merge/Production, dokumentasi deployment, dan Worksheet 13 participant testing.
+- **DEFERRED:** Preview deploy, QA routing/aset/headers/MIME hosted, konfirmasi kelayakan distribusi publik, PR/merge/Production, dokumentasi deployment, dan Worksheet 13 participant testing. Git synchronization ditangani pada checkpoint terpisah setelah review inventaris final.
 - **NOT VERIFIED:** screen reader aktual, perangkat fisik, browser lintas engine, status Vercel terbaru, hosted rendering dan host headers. Run lokal tidak membuktikannya.
 - **Batas data:** spesifikasi tidak merata; kelas B adalah ilustrasi perwakilan, bukan foto produk. Tidak ada fakta yang diinferensikan.
-- **Owner acceptance:** belum dilakukan; pemilik masih perlu memeriksa hasil visual dan diff lokal.
+- **Owner visual acceptance:** implementasi B3 diterima pada 2026-12-10; hal ini tidak menyatakan hosted verification atau participant testing selesai.
 
 Tidak ada kriteria implementasi lokal yang gagal atau terblokir. Penangguhan di atas adalah tahapan eksplisit setelah local owner-review checkpoint, bukan klaim bahwa pekerjaan hosted/riset telah selesai.
 
@@ -124,7 +124,7 @@ Perbandingan `integrity.json` mencatat semua path yang berubah pada worktree; ti
 - **Artefak B3:** `docs/B3-PRODUCT-DETAIL-SPEC.md` dan paket `docs/b3-evidence/`, termasuk 44 screenshot.
 - **Run output terabaikan:** build, logs, Playwright output dan capture audit sementara berada di `test-results/b3/`; output historis B1/B2 tidak dibersihkan.
 
-Final worktree memang memiliki perubahan B3 yang belum di-stage. `git diff --cached --quiet` kosong; index SHA-256, cabang `development` dan HEAD tetap sama dengan baseline. Tidak ada stage, commit, push, merge, deploy, Notion write atau perubahan Vercel project.
+Snapshot integritas pada 2026-12-09 mencatat perubahan B3 belum di-stage; `git diff --cached --quiet` kosong dan index SHA-256, cabang `development`, serta HEAD sama dengan baseline pada saat itu. Ini adalah bukti historis checkpoint QA, bukan status index saat ini. Tidak ada commit, push, merge, deploy, Notion write atau perubahan Vercel project pada checkpoint tersebut.
 
 ## Usulan Conventional Commit
 
@@ -134,9 +134,9 @@ Subject:
 feat(product-detail): extend Experiment B storefront for B3 v0.4.0
 ```
 
-Deskripsi usulan: add the dynamic 100-product detail route and scoped SPA rewrite; project truthful type-specific summaries and full available specifications; integrate one accessible ProductCard link, validated context return, taxonomy breadcrumb and deterministic similar products; retain the existing media policy and disclosures; record responsive, accessibility-smoke, regression, visual, traceability and integrity evidence; update README/CHANGELOG and align package version to 0.4.0. This is a Worksheet 13 post-comparison extension. The local candidate remains pending owner review; no deployment or hosted verification is claimed.
+Deskripsi usulan: add the dynamic 100-product detail route and scoped SPA rewrite; project truthful type-specific summaries and full available specifications; integrate one accessible ProductCard link, validated context return, taxonomy breadcrumb and deterministic similar products; retain the existing media policy and disclosures; record responsive, accessibility-smoke, regression, visual, traceability and integrity evidence; update README/CHANGELOG and align package version to 0.4.0. This is a Worksheet 13 post-comparison extension. Owner visual acceptance was recorded on 2026-12-10; no deployment or hosted verification is claimed.
 
-Commit **belum dibuat**. Pengguna menetapkan stop pada kandidat lokal dan checkpoint review pemilik.
+Pada saat laporan eksekusi ini disusun (2026-12-09), commit belum dibuat. Hasil Git synchronization dicatat terpisah dari hasil QA lokal.
 
 ## Ringkasan untuk tinjauan pemilik
 
@@ -156,4 +156,10 @@ Commit **belum dibuat**. Pengguna menetapkan stop pada kandidat lokal dan checkp
 | README dan CHANGELOG | Memuat scope, bukti, versi dan batas B3 | PASS · root docs |
 | Version alignment | Tiga lokasi metadata 0.4.0 | PASS · integrity.json |
 | Protected-input integrity | 213/213, lima perubahan yang diizinkan; branch/HEAD/index sama | PASS · integrity.json |
-| Kesiapan review pemilik | Kandidat lokal lengkap; tinjauan pemilik belum dilakukan | **A — READY FOR OWNER REVIEW** |
+| Hasil tinjauan visual pemilik | Implementasi B3 diterima pada 2026-12-10; hasil QA teknis tetap ditautkan pada bukti di atas | **ACCEPTED** |
+
+## Addendum — tinjauan visual pemilik (2026-12-10)
+
+Pemilik menyelesaikan tinjauan visual dan menerima implementasi B3 yang tercatat dalam laporan ini pada 2026-12-10. Catatan ini memperbarui status owner-review yang sebelumnya masih pending pada snapshot QA 2026-12-09. Hasil tes, screenshot, metrik, dan verdict QA historis dipertahankan tanpa ditulis ulang.
+
+`integrity.json` tetap menjadi bukti perbandingan protected-input pada checkpoint 2026-12-09: 213/213 file dasar tersedia, 208 tidak berubah, lima perubahan dasar sesuai otorisasi B3, dan versi kandidat 0.4.0. Klaim bahwa index saat itu sama dengan baseline hanya berlaku pada snapshot pra-staging tersebut. README, CHANGELOG, checklist, traceability, dan laporan ini kemudian diperbarui untuk mencatat penerimaan visual; karena itu, hash README/CHANGELOG dalam record integritas tetap merujuk pada kandidat QA tanggal 9 Desember. File Frozen dan input historis tetap tidak berubah. Inventaris Git untuk sinkronisasi ditinjau terpisah; Preview atau perilaku hosted tidak disimpulkan dari penerimaan visual lokal.

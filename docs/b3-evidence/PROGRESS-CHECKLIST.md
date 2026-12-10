@@ -12,7 +12,7 @@
 | B3-T-06 Similar Products | PASS | Stable ordering checked for every Frozen product; priority, exclusion, dedupe, four-item limit and sparse/empty cases pass. B3-E-003/006. |
 | B3-T-07 Responsive refinement and accessibility | PASS | All six sizes have no overflow, measured clipping or undersized targets; Acer H1 and price above fold including 360×800. Final visual, keyboard and fallback evidence: B3-E-008/009. |
 | B3-T-08 Comprehensive regression and visual QA | PASS | Final 0.4.0 run: 68 Playwright passed, one intentional duplicate smartphone skip; B1/B2 browser regression 24/24; B3 visual audit 44 captures, six viewports, zero diagnostics. `QA-RESULTS.md`, B3-E-006–009. |
-| B3-T-09 Documentation, version alignment, final integrity | PASS | README, CHANGELOG, spec, evidence, traceability and report complete; three package version fields 0.4.0; 213/213 hashes compared, five authorized edits only; branch/HEAD/index match baseline. `integrity.json`, B3-E-010/011. |
+| B3-T-09 Documentation, version alignment, final integrity | PASS | README, CHANGELOG, spec, evidence, traceability and report complete; three package version fields 0.4.0; 213/213 hashes compared, five authorized edits only; branch/HEAD/index matched baseline in the 2026-12-09 pre-staging snapshot. `integrity.json`, B3-E-010/011. |
 
 ## Acceptance checklist
 
@@ -67,14 +67,14 @@
 - [x] Evidence, traceability, QA, evaluation, integrity and execution report complete.
 - [x] Package and two lockfile version locations aligned to 0.4.0 after pre-version gates; dependency resolution unchanged.
 - [x] All 213 protected baseline files present; 208 unchanged and only five authorized baseline files changed.
-- [x] Historical evidence and eligible product assets preserved; branch, HEAD and index unchanged.
+- [x] Historical evidence and eligible product assets preserved; branch, HEAD and index matched baseline in the 2026-12-09 pre-staging snapshot.
 - [x] Proposed Conventional Commit is documented, not executed.
-- [x] Local owner-review readiness established; actual owner review remains pending.
+- [x] Owner visual review completed and current B3 implementation accepted on 2026-12-10; synchronization review is recorded separately.
 
 ## Decision and scope notes
 
 - The B3 Master narrowly supersedes the historical PRD and B1/B2 instructions that excluded full PDP work; those sources remain unchanged.
 - No new high-fidelity mockup cycle is required. The approved B3 concept and D-01–D-15 govern structure and interaction.
-- Git remains read-only; no staging, commit, push, switch, merge, or deployment. No Notion writes.
+- The 2026-12-09 implementation checkpoint kept Git read-only. On 2026-12-10 the owner accepted the visual review and separately authorized development-branch synchronization, gated on confirmation of the exact staging inventory and commit message. This checklist does not record a commit or push result.
 - B3 v0.4.0 is a post-comparison Worksheet 13 extension and must not be described as part of the original A/B treatment.
-- Classification A is limited to this verified local owner-review checkpoint. Hosted checks, public media eligibility and participant testing remain deferred as specified by the Master.
+- The 2026-12-09 Classification A records local owner-review readiness; the owner visual review was accepted on 2026-12-10. Hosted checks, public media eligibility and participant testing remain deferred as specified by the Master.
