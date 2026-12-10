@@ -4,7 +4,30 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 ## [Unreleased]
 
-- Tinjauan pemilik atas kandidat B2 lokal. Sinkronisasi Git dan verifikasi hosted B2 mengikuti otorisasi terpisah.
+- Tinjauan pemilik atas kandidat B3 lokal. Sinkronisasi Git dan verifikasi hosted mengikuti otorisasi terpisah.
+
+<a id="v0-4-0"></a>
+
+## [v0.4.0] - 2026-12-09
+
+**B3 · Product Detail Page Extension & Comprehensive QA.** Kandidat lokal Worksheet 13 berangkat dari baseline B2 v0.3.0 pada `development` / `798a097`. PDP data-driven mencakup 100 produk Frozen dan merupakan ekstensi pasca-perbandingan, bukan bagian dari perlakuan A/B awal. Kandidat menunggu review pemilik; tidak ada perubahan Git, deployment, atau verifikasi hosted.
+
+### Ditambahkan
+
+- Menambahkan rute `/produk/:productId` untuk 100 ID katalog, recovery ID yang tidak tersedia, breadcrumb dari registry, ringkasan spesifikasi per jenis, semua atribut teknis yang tersedia, serta pilihan produk sejenis yang deterministik.
+- Memperluas kartu produk dengan satu tautan aksesibel per produk dan menambahkan pemulihan konteks kembali berbasis entri riwayat yang tervalidasi. Media mematuhi manifest yang ada, memberi label ilustrasi, dan memakai fallback tanpa mengambil sumber jarak jauh.
+- Menambahkan rewrite Vercel khusus slug produk serta paket spesifikasi, traceability, QA, evaluasi, integritas, dan bukti visual B3.
+
+### Diubah
+
+- Menyelaraskan metadata `package.json` dan dua bidang versi root `package-lock.json` ke 0.4.0 setelah gate pra-versi B3 lulus; resolusi dependensi tidak berubah.
+- Memperbarui README untuk mengidentifikasi B3 sebagai ekstensi Worksheet 13 dan menjaga catatan perlakuan A/B asli tetap terpisah.
+
+### Bukti dan validasi
+
+- Typecheck dan lint lulus tanpa diagnostic; build produksi lokal berhasil dengan 2.230 modul; **46/46 Vitest** dan **68/68 Playwright yang tidak dilewati** lulus (satu duplikasi smartphone untuk sweep sekali-jalan 100 produk sengaja dilewati). B3-QA mencakup seluruh 100 ID dan nilai spesifikasi katalog, alur, empat jenis produk, input jarang, media, dan pemulihan.
+- Regresi browser B1/B2 lulus **24/24**, dengan 60 capture, 18 dekode aset, 12 pemeriksaan responsif tambahan, dan nol diagnostic. Audit B3 menghasilkan 44 capture dan lulus pada enam viewport, rewrite scoped, lima rute HTML lokal, serta pemeriksaan diagnostic browser.
+- Hasil adalah verifikasi lokal terhadap build kandidat 0.4.0 di Chrome 158.0.8127.109. Header atau rewrite Vercel hosted, publikasi, eligibility distribusi publik aset, dan usability peserta tetap belum diverifikasi atau ditunda. [Laporan B3](docs/b3-evidence/REPORT.md) · [Traceability](docs/b3-evidence/REQUIREMENTS-TRACEABILITY.md) · [Hasil QA](docs/b3-evidence/QA-RESULTS.md) · [Indeks bukti](docs/b3-evidence/evidence-index.md)
 
 <a id="v0-3-0"></a>
 
@@ -132,6 +155,6 @@ Experiment B memakai satu urutan versi aplikasi independen untuk Development dan
 | PATCH | Naik untuk perbaikan lebih kecil atau pemeliharaan yang ditetapkan sebagai checkpoint tersendiri. |
 | Versi tetap | Audit, dokumentasi, revisi spesifikasi, serta deployment dan verifikasi yang masih terkait dengan checkpoint yang sama mempertahankan versinya. |
 
-Gunakan **Unreleased** untuk pekerjaan yang belum masuk checkpoint. v0.0.1 dan v0.1.0 mengindeks starter dan B0 secara retrospektif ketika metadata npm masih 0.0.0. B1 adalah checkpoint fungsional **0.2.0** dan B2 adalah checkpoint refinement **0.3.0**. Paket internal pengerjaan dan rerun QA berada pada checkpoint yang sama.
+Gunakan **Unreleased** untuk pekerjaan yang belum masuk checkpoint. v0.0.1 dan v0.1.0 mengindeks starter dan B0 secara retrospektif ketika metadata npm masih 0.0.0. B1 adalah checkpoint fungsional **0.2.0**, B2 checkpoint refinement **0.3.0**, dan B3 **0.4.0** adalah ekstensi PDP Worksheet 13 pasca-perbandingan. Paket internal pengerjaan dan rerun QA berada pada checkpoint yang sama.
 
 Versi aplikasi menandai checkpoint dan revisi spesifikasi menandai dokumen. SHA mengidentifikasi revisi sumber dan ID deployment mengidentifikasi satu deployment. Versi Production mengikuti sumber yang berhasil diterapkan dari `main`. Rollback mengembalikan deployment yang melayani domain stabil dan mempertahankan riwayat pengembangan. [Milestone dan status versi](README.md#milestone-dan-status-versi)

@@ -1,0 +1,26 @@
+# B3 Requirements Traceability
+
+**Document type:** Requirements and evidence matrix  
+**Status:** Final for local v0.4.0 owner review  
+**Authority:** B3 Master Execution Instruction Set revision v1.0 and approved decisions D-01–D-15  
+**Baseline:** B2 v0.3.0, `development`, `798a09744d85782515417f6f5d74dbbda9cd994a`  
+**Candidate:** B3 v0.4.0, local and uncommitted  
+**Date:** 2026-12-09
+
+| Requirement / decision | Task | Acceptance criterion | Implementation | QA | Actual result | Evidence | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| D-02, D-12: all Frozen IDs have unique detail destinations | T-03 | AC-01 | `src/App.tsx` route; `src/features/product-detail/model/productDetail.ts` `getProduct` | QA-01, QA-11 | All 100 exact IDs rendered their own product identity, summary values, and every available detail value. Direct entry is independent of Search/filter state. | B3-E-003, B3-E-006 | PASS |
+| D-11: entire card is an accessible product link | T-05 | AC-02 | `src/features/discovery/components/ProductCard.tsx` `ProductCard` | QA-02–05, QA-22 | Home, Search (direct and related), parent and child listings expose one native link per card; keyboard activation and focus return pass. | B3-E-003, B3-E-006, B3-E-008 | PASS |
+| D-03, D-06, D-09: truthful product overview and existing media policy | T-04 | AC-03 | `ProductDetailPage.tsx`, `ProductMedia.tsx`, existing `productMedia` resolver | QA-14, QA-21 | Four types render source identity, category, `price_idr`, simulation disclosure and eligible media. 95 records use class B illustration; five use class C fallback; no eligible class A image exists in the baseline. | B3-E-002, B3-E-008, B3-E-009 | PASS |
+| D-07: relevant compact summary | T-04 | AC-04 | `productDetail.ts` `keySpecifications` | QA-14, QA-16 | Type-priority order is applied; unavailable/empty fields are skipped and no more than four values appear. | B3-E-003, B3-E-006 | PASS |
+| D-08, D-12: preserve available technical values | T-04 | AC-05 | `productDetail.ts` `detailedSpecifications` | QA-01, QA-15, QA-16 | All meaningful values for all 100 records matched source records in the route sweep. Strings, arrays, Unicode, long caveats, null, missing and empty values are covered; no product facts are inferred. | B3-E-003, B3-E-006 | PASS |
+| D-04: taxonomy-aware breadcrumb | T-04 | AC-06 | `ProductDetailPage.tsx`; category registry integration | QA-05, QA-19 | Homepage, actual parent, actual child and current-page breadcrumb destinations match the catalog registry. | B3-E-006, B3-E-008 | PASS |
+| D-05: context-aware return | T-05 | AC-07 | `src/app/history.ts` `isSafeProductOrigin` / `canReturnTo`; `ProductDetailPage.tsx` | QA-06–12 | Verified in-memory origins restore query/filter, category or Home entry, scroll and card focus; Back/Forward works. Direct and new-tab entries use safe taxonomy fallback. | B3-E-003, B3-E-006 | PASS |
+| D-10: deterministic related products | T-06 | AC-08 | `productDetail.ts` `selectSimilarProducts` / `similarProducts`; `ProductDetailPage.tsx` | QA-09, QA-17, QA-18 | Stable ID order; same-subcategory priority then same-type fill; active ID excluded, no duplicates, maximum four, and truthful fewer-than-four/empty cases. | B3-E-003, B3-E-006 | PASS |
+| D-03, D-14: shared discovery shell | T-04/T-07 | AC-09 | `src/App.tsx` shared `Frame`, `SiteHeader`, and `SiteFooter` | QA-20, QA-23, QA-25 | Shared Search, category navigation and footer remain available and work from detail; B2 shared pages retain their regression behavior. | B3-E-006–B3-E-009 | PASS |
+| D-02, D-05: direct, refresh and invalid recovery | T-03/T-05 | AC-10 | `App.tsx`; `ProductDetailPage.tsx` not-found state | QA-11–13, QA-26 | Direct entry and refresh resolve; unknown ID shows no substitute identity and provides working Home/Search recovery. Production-build local smoke routes return HTML. | B3-E-006, B3-E-008 | PASS |
+| D-03, D-14: responsive and keyboard-operable UI | T-07 | AC-11 | `src/index.css`; `ProductDetailPage.tsx`; `ProductCard.tsx` | QA-22, QA-23 | Six reference viewports have no document overflow, clipped measured text, or visible interactive target below 44 CSS px; complete Acer name and price remain above fold. Keyboard link/focus checks pass. | B3-E-008, B3-E-009 | PASS |
+| D-01–D-15: preserve shared/B1/B2 contracts | T-08 | AC-12 | Shared discovery components and routes retained | QA-24–26 | Fresh full Playwright run: 68 passed, one intentional skip; existing browser audit: 24/24, 60 captures, 18 asset decodes, 12 responsive extensions, zero diagnostics. | B3-E-006–B3-E-008 | PASS |
+| D-12, D-15: protect inputs and repository state | T-01/T-09 | AC-13 | `docs/b3-evidence/integrity.json` | QA-27 | All 213 initial protected files compare unchanged except the five explicitly authorized B3 files (`README.md`, `CHANGELOG.md`, package manifests, `vercel.json`). Branch, HEAD and Git index hash match baseline. | B3-E-001, B3-E-010, B3-E-011 | PASS |
+
+The AC statuses refer to the local candidate only. Hosted Vercel behavior, public-distribution eligibility, participant testing and owner visual acceptance are not implied by these results; they are listed as deferred in [REPORT.md](REPORT.md).

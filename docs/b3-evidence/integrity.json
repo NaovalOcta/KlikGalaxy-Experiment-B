@@ -1,0 +1,2893 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "recordedAt": "2026-12-09T14:04:58+07:00",
+    "branch": "development",
+    "head": "798a09744d85782515417f6f5d74dbbda9cd994a",
+    "origin": "https://github.com/NaovalOcta/KlikGalaxy-Experiment-B.git",
+    "gitIndexSha256": "1cd67deb7ed3b75e061a1305306f48ac99a39beb08e2182fa38864b63fb7f001",
+    "worktreeClean": true,
+    "applicationVersion": "0.3.0",
+    "protectedFileCount": 213,
+    "protectedFiles": [
+      {
+        "path": "CHANGELOG.md",
+        "size": 13542,
+        "sha256": "723671698623d7402bce002ee593a92d46d3a1af6e55699bf51710e6b92fda2b"
+      },
+      {
+        "path": "docs/ACCEPTANCE-CRITERIA.md",
+        "size": 29406,
+        "sha256": "6be3fdb028122f5c8c1f22de40f2c9a82f315128002ebc0ddc6746776e2a46e0"
+      },
+      {
+        "path": "docs/AGENTS.md",
+        "size": 20785,
+        "sha256": "a48cc060f9016194054567d6ad783748e7f01ddea60585719eb3555903880f4d"
+      },
+      {
+        "path": "docs/b1-evidence/ASSET-REVIEW.md",
+        "size": 3939,
+        "sha256": "936c931dedf7060c4ab9f0b7b7c68f2955f7964226edeecadf8f28fb5984f5af"
+      },
+      {
+        "path": "docs/b1-evidence/browser-audit.json",
+        "size": 210373,
+        "sha256": "39326cf499546b61637680e0b09d72ee7d3e3722352bc877ea8716c840fdeac5"
+      },
+      {
+        "path": "docs/b1-evidence/DESIGN-DECISIONS.md",
+        "size": 3586,
+        "sha256": "649abc5f15f89c14275e70508ff735c39584f2462441c1976ce4d1e2d07a1301"
+      },
+      {
+        "path": "docs/b1-evidence/EVALUATION-METRICS.md",
+        "size": 5272,
+        "sha256": "77f393a7686090e0e4fecd0b81cfa84630e8b7148740bccd16dca23e12442990"
+      },
+      {
+        "path": "docs/b1-evidence/evidence-index.md",
+        "size": 7148,
+        "sha256": "6de983500e7768010b53230044e016eee48a66a1b1b825bd76176f4b35769b4b"
+      },
+      {
+        "path": "docs/b1-evidence/integrity.json",
+        "size": 82637,
+        "sha256": "6979c1312486715b685f4cf59a69f498ba3f2fc301d864756b977ea572b6d264"
+      },
+      {
+        "path": "docs/b1-evidence/REPORT.md",
+        "size": 15183,
+        "sha256": "d6e91a0a8e702dc211ac9ff0882991c3bd4d4fb6a5f5138b76ac902dc432a27c"
+      },
+      {
+        "path": "docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md",
+        "size": 8853,
+        "sha256": "7f27c94f273991ba9f41d0754ae9941e4a1151ba5b80b6f4c701efde2849f1b2"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-empty.png",
+        "size": 55007,
+        "sha256": "7a3dcc99fb88ea45fb80b52d6f663c85e5f6816cba3ea6b01d9e8fe39b6ffd00"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-filtered.png",
+        "size": 81852,
+        "sha256": "dfc45d4c69cc80076eb835ff1f9f046345a9c15f331e8842931bb60ed3ddf51b"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-gaming.png",
+        "size": 109043,
+        "sha256": "96fc5833c6ce961c64d29bab867213e00054d29b5022d77398987358c2b435b8"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-home.png",
+        "size": 149501,
+        "sha256": "e02d047e4b5d5c37e32c89cb38ad862c3914e62ec48d821444510dc0f0f7f721"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-invalid.png",
+        "size": 89738,
+        "sha256": "5acc56e411f81284fc0bed57c79a1193013f605dd6155d031d2db39b9cf7fb8f"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-laptop.png",
+        "size": 82449,
+        "sha256": "204d2ca99e0d02b8d847638770ac8b56c013c9d70f814d0c9bd461fc6216b8c9"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1024x768-noresult.png",
+        "size": 42990,
+        "sha256": "affb192c70188241f143b02f623e039dded2c56846937d6716392c691bf81583"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-category-empty.png",
+        "size": 67772,
+        "sha256": "521639c993cbc336f95842c9c155a80ca80aff2f5333be63ced48e6a9ec5b0f2"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-category-filtered.png",
+        "size": 92666,
+        "sha256": "0d8e8a75771e5309ac77cbd14c3a55fd6146378fb566770aac9949c3f9a69360"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-category-invalid.png",
+        "size": 100666,
+        "sha256": "9708ab3493a0bc0721995936a39e8e4b63492a211a2615fc311cdecc69e2e778"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-empty.png",
+        "size": 64445,
+        "sha256": "bf194c07d51729ac754b90e7f3f5550d8a83fc857cc24a9e32fdf5749639f518"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-filtered.png",
+        "size": 95257,
+        "sha256": "4d991d65dd25ebea152cadae6dd79433d7c07ff1afee770bebc75236f6f24769"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-fixture-kategori-kosong.png",
+        "size": 48648,
+        "sha256": "02963c33b2515fea266f4f8c5e87b49a5a3e8a1afe82c64e63d07432c6cec8ec"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-gaming.png",
+        "size": 161348,
+        "sha256": "3b1b34dbe6695aa555a99f2889c7b6ffee16c22addb3a97cbebfff7f0650df04"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-home.png",
+        "size": 281978,
+        "sha256": "b2035efca5f5719977a321c1b69f2706538dadfffb9bda6a383eb1d06e616043"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-home-full.png",
+        "size": 299440,
+        "sha256": "ee204a3a51fe773edc946d990f7bfafc4c55bb57a46e11fdb9cac41bfa79eb86"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-invalid.png",
+        "size": 104326,
+        "sha256": "d729ed8aed0f597eee6115006f3136d623bf9e838c7031a56adb6e89b8918965"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-laptop.png",
+        "size": 164053,
+        "sha256": "d3d164eebbd384c23f0d957739bf83e6e37dedfc9804fba6ebe4fb9d8b8be8cb"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1440x900-noresult.png",
+        "size": 45986,
+        "sha256": "ba5873d5390279e46d43768300927b387ac3a326711f068c6e9193808b1e7b82"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-empty.png",
+        "size": 67865,
+        "sha256": "2f5066d36477e49473217de82c76dde54d288e3103484aef746e4763596cdaeb"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-filtered.png",
+        "size": 98777,
+        "sha256": "6b83dbac183f63d9f279d207cfb3f7c8d1eb98ca77f40f28fef13aa9b4060c33"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-gaming.png",
+        "size": 193408,
+        "sha256": "4005394f8ae3ae8d8fbebec03163f103f70b86dca6f387aaf8de397aee4c3743"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-home.png",
+        "size": 294476,
+        "sha256": "2d6ec5be89f20ad37bac9ace2bcb3558da8617dbf39e15489821e3e16a981195"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-invalid.png",
+        "size": 108417,
+        "sha256": "b8a41ebd52392d28d5ccc07c35035ca5fe7163365e409a57c4ad6ba68fc476b7"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-laptop.png",
+        "size": 199728,
+        "sha256": "7d65d9e1ff2f3558327e43449b1eab5a8a0b16fd766c4fede626db2bf23be57d"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/1920x1080-noresult.png",
+        "size": 49326,
+        "sha256": "87bcf5f14cf1cb263c07a8a26053887fd9f1ffb045ad807ff6098931199248d1"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-empty.png",
+        "size": 36575,
+        "sha256": "68aa3583fb8030931dc61ff6c3ea1c8afb78770ba708b5c071209d8aa4d1ce19"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-filtered.png",
+        "size": 50644,
+        "sha256": "86c3e2de9b913a132080c2722f4e4c85eab9edf220ba8194ba384a8fbd7d781d"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-gaming.png",
+        "size": 47339,
+        "sha256": "99dbaba8621b69aeba1aec8f135e1b04d0e7d329feed2538dd9bbc9c37fe667a"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-home.png",
+        "size": 30882,
+        "sha256": "e8a35f795178f0f0c60cb7d0210c0a0bff155d93c39bba5a0f99f3358bbe1304"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-invalid.png",
+        "size": 34736,
+        "sha256": "a08e0300b50e7a4312d262e2683c0bf2a82cbdd538514c749d70ebff4776d37a"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-laptop.png",
+        "size": 48687,
+        "sha256": "4c1172c51e38bc5eabf28b8ba32ddf8a5bfe9dbd0c64f1ac21f4d3f4fb9d2215"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/360x800-noresult.png",
+        "size": 34307,
+        "sha256": "a974097b779535d50251bf22855e92f2dffbe31bcb3fdb8e81ac29a3a8000d31"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-category-empty.png",
+        "size": 40015,
+        "sha256": "d86c6ba8f72a7745d0c03339a477cdba2e7b8d86daafb018e7f3146f8060b100"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-category-filtered.png",
+        "size": 55454,
+        "sha256": "4a55554328a54b31c5ab1369f73417358db35ac150b585d141bcb4b96ad874f4"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-category-invalid.png",
+        "size": 38379,
+        "sha256": "822a10dd96109e3f1212c91507167e301cf02c77bae254ecc44e256c22fd8b05"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-empty.png",
+        "size": 37446,
+        "sha256": "77790f4e750e26b17d7735fc988626d53bbc59c9352b128bbb2f292d828426c6"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-filtered.png",
+        "size": 52535,
+        "sha256": "68cf3aa8fba2a1cdfb401475a15166c93fc06ca0e3adedcbe9f7641b02c5bbdd"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-gaming.png",
+        "size": 48771,
+        "sha256": "0bce805b89562fa987e5ece507a9f8968c29692021451c0f4491f29edacf1ba5"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-home.png",
+        "size": 34532,
+        "sha256": "de8f8d16ae0dff2d6e8b3dfbb164e27e02000c8aec77746f3daa6511ea834f6b"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-home-full.png",
+        "size": 159783,
+        "sha256": "a061364de3caa2327c4844011b956bfd9b0f96025febd8b395118aa20fb25ceb"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-invalid.png",
+        "size": 36739,
+        "sha256": "280c5dfecc4979617afb27adb5cc02f8cecf202a70c0b035c0602537b5fedb6a"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-laptop.png",
+        "size": 64717,
+        "sha256": "ae664fe4471f266e6baed55bfe1c3eee350b32345d8c9cfdc0f26470e17faed9"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/390x844-noresult.png",
+        "size": 37934,
+        "sha256": "4437de0958e72de57ed2bd415fcf124d36c804bcb6774b1594a28960df970b72"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-empty.png",
+        "size": 49900,
+        "sha256": "6b3e4154b780c826cfa6815910d9d20a03503976fb50e2da377b1c4463eb6fec"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-filtered.png",
+        "size": 77157,
+        "sha256": "1b2b4e88d601ecb5dc2395f41c500cce12bd702901d8a3fcd4789cfb68daecb7"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-gaming.png",
+        "size": 107681,
+        "sha256": "79d962bba3f4948c65b3bad79c5db216a352c727cbe70484ad77d95f8c2605d5"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-home.png",
+        "size": 160168,
+        "sha256": "65c36739ff21f5a37b917c6e51bd1e8d4d471e3eea6197e4842b69f3d479db2f"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-invalid.png",
+        "size": 69610,
+        "sha256": "0bd121338f4d335a6e51b4ab46705e642d5c227ec2e811c298a54b53c19941b8"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-laptop.png",
+        "size": 90148,
+        "sha256": "231cbfd39e6f8a5968b4647b9f59029bf41560041adedfd7c4024eb7cd5b6f9a"
+      },
+      {
+        "path": "docs/b1-evidence/screenshots/768x1024-noresult.png",
+        "size": 43468,
+        "sha256": "89b2bb8bec99d1b745cd6ae4ebdf651adfc77fff0c3a93e9e71234c001a8f415"
+      },
+      {
+        "path": "docs/b2-evidence/ASSET-REVIEW.md",
+        "size": 1927,
+        "sha256": "571d32b6a65df44986b2cc0eeb9925bff55b6734a0d2ea528ce911ff3a9a7bec"
+      },
+      {
+        "path": "docs/b2-evidence/browser-audit.json",
+        "size": 354726,
+        "sha256": "da872d8a0772cfae8f7a658ec47b11f6d3be8d51aa33db3781296358c8afb48d"
+      },
+      {
+        "path": "docs/b2-evidence/DESIGN-DECISIONS.md",
+        "size": 3680,
+        "sha256": "66d940a30d24109582d00346ca1f9086d8d5d63d860582cf8a45fb5fabe52989"
+      },
+      {
+        "path": "docs/b2-evidence/EVALUATION-METRICS.md",
+        "size": 4079,
+        "sha256": "3ad9b666db4ab004a5a08f3ed17fc2c86a7ba342ee48f4a15c23df292fa59234"
+      },
+      {
+        "path": "docs/b2-evidence/evidence-index.md",
+        "size": 6041,
+        "sha256": "3a24a670f332412886013818292337205b80c98a8acbb91a5bd5bdafc0d1e450"
+      },
+      {
+        "path": "docs/b2-evidence/integrity.json",
+        "size": 42291,
+        "sha256": "93375ff194b07edddcd9875935211f1f0be19efb8eb3e9571eba89d05a56cd77"
+      },
+      {
+        "path": "docs/b2-evidence/REPORT.md",
+        "size": 16196,
+        "sha256": "814e679942fd35affde863eafd36bf4abb8600cf4d271d5b8ffb43f6fa39ba82"
+      },
+      {
+        "path": "docs/b2-evidence/REQUIREMENTS-TRACEABILITY.md",
+        "size": 8534,
+        "sha256": "cfdacd125bb4210b8f5dc034918227dd660ddeecca7d22359e80240976563ea6"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-empty.png",
+        "size": 59199,
+        "sha256": "8a134b2b38a6b46f4b754f8d8d1c607b68ea02fed680fd710e6ea500d785f1b8"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-filtered.png",
+        "size": 89540,
+        "sha256": "e2f33a31efc2a1800eec869b75539f8e01ef4c4a9eacbebbd0351f2d1ea2a997"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-gaming.png",
+        "size": 132059,
+        "sha256": "7cd9cc66d5ebc1b6067a09902202df30d3f67f530505ef9c5d42aa55d05340fc"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-home.png",
+        "size": 219053,
+        "sha256": "82ca47c951f087fa11b207ed45617531e99570b43e5cbb76acbd8efc3fa10816"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-home-expanded.png",
+        "size": 208716,
+        "sha256": "e7be6ab03e6320286922ec7f6119d6888bdb1ad36954c49a356f1c3802f3a535"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-home-full.png",
+        "size": 422781,
+        "sha256": "f1d9a5362ba6d4c013fcb2cde736c7c6278219e9d2065875dd8823d06c3f74f8"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-invalid.png",
+        "size": 95835,
+        "sha256": "e1915dbbb5e30981b4dc4019a32394293b84598cea5dc39528be86627b00cc0f"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-laptop.png",
+        "size": 98103,
+        "sha256": "e4de0203364ca193b7bf796c99c1073f1e8046dcefc13478e93037c408b01520"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1024x768-noresult.png",
+        "size": 50624,
+        "sha256": "42fe855716146248a3cb29aecfb6d751181d7aa48746bcc5b34cea44359cc6c4"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-category-empty.png",
+        "size": 74290,
+        "sha256": "398050fd2a1d7d82a31c409baf80a7b7c63f20faa7ace936fa8f6788c3a6125c"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-category-filtered.png",
+        "size": 104587,
+        "sha256": "394334de5328e5232786a83a087d79675b7d183f9dc71202d64787dbf4a7bb51"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-category-invalid.png",
+        "size": 110728,
+        "sha256": "2e84cf8de6fc7c42607a1e07b13467c40676798a9a49f854ee32fc11a4a5e5a2"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-empty.png",
+        "size": 70808,
+        "sha256": "06438f0ea6223ae7eaa03b7558a00cada5d0448a9ba5230776688785136315f7"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-filtered.png",
+        "size": 108034,
+        "sha256": "62fe8605e230cad1c4c8e9b87e6be7f7775a69a01a7adb20420043a2a9e18144"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-gaming.png",
+        "size": 172781,
+        "sha256": "63b0208f092d5631af7db736f04234ae0b71973c2878c26d7f4e5971e4c03a0a"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-home.png",
+        "size": 280663,
+        "sha256": "cdf8d2e6020765069d765f7d095e891e72d4a946a86a96c710735a029928b2eb"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-home-expanded.png",
+        "size": 299463,
+        "sha256": "7856820b59071245518db809d9d49fbcf0898ed4f7aa442ab0addcd3e6ac2884"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-home-full.png",
+        "size": 476556,
+        "sha256": "2e82ad8b2d0e42637b38bc328c0673ecbf99eea277f13854aced064406bc777d"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-invalid.png",
+        "size": 113487,
+        "sha256": "2cb18122ac7fdb3a80ab1d3fba9a3d5a3924d33dc0d24f1529978622218ff0e3"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-laptop.png",
+        "size": 162665,
+        "sha256": "5189aa0563461704ab1560ad0bb500e523da1341c08f3c666615e6d36d14c320"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1440x900-noresult.png",
+        "size": 58708,
+        "sha256": "2047cd23e536fa8754f0e2a61ef86a572ba348f3f36b3cd1ef8c4a7635e74f67"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-empty.png",
+        "size": 81510,
+        "sha256": "f93b49cac6d8403943cf98e55230c29e835a595f657316f9ef9cb4e88e3062b8"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-filtered.png",
+        "size": 115178,
+        "sha256": "9cb3ce81ae2aaf5940c0bf22b72fa3b11489b6a12122bca40d594ca4d2693b70"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-gaming.png",
+        "size": 202124,
+        "sha256": "d96eab2f69ca3698c47c696beb391b3c6ba161faa7db877da6d85e20aee31918"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-home.png",
+        "size": 328207,
+        "sha256": "6635dc4c972c995334d048f81417621557cc8034ca943241e9d5ef177ecaceee"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-home-expanded.png",
+        "size": 333313,
+        "sha256": "6554b3f67ac3a54c06c3f6be24ae94358c3efce300d46eac8618aa76af120701"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-home-full.png",
+        "size": 488644,
+        "sha256": "8bbb9a71c261d2d1061d4ccf474dc5c22b94afc63398999241808f07d7511f53"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-invalid.png",
+        "size": 123675,
+        "sha256": "d7d2bc4d05e0fa667b5f8df6dcb73045be7fd646cd96b557adc73f2c44a0722b"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-laptop.png",
+        "size": 195874,
+        "sha256": "9376c8d053299b0c875b503a66f7ba456857555ca12607747ae51092a786c743"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/1920x1080-noresult.png",
+        "size": 63117,
+        "sha256": "3c58a8022fa4d457cc31132d99f38451e24671a5d46b2e68e2a7c48491222a25"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-empty.png",
+        "size": 41592,
+        "sha256": "2bba0d2b334ff3321decab654f9204ee01aadf2341a31a4d77705030e55d7108"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-filtered.png",
+        "size": 67085,
+        "sha256": "e6e51d22afb68809b9bd3ebba6410f71221a2534557374b187f5894ff87e7852"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-gaming.png",
+        "size": 71340,
+        "sha256": "93d2ecce4b03b08d3e4b08682eb2033330c2d8fd6218a09665e456f578fd0092"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-home.png",
+        "size": 117414,
+        "sha256": "444091781b486174b01f9cad7dfa8f7a86e3354689d2fa41b3f673958265dd89"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-home-expanded.png",
+        "size": 88031,
+        "sha256": "551ddda4f181b9584a355afe9fe4fadad097760b78add4ec291e1c9ed8ebbae6"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-home-full.png",
+        "size": 544619,
+        "sha256": "061e7e9ee1ba5fcd92efb43aefc9720ad0f60956b6594ac1f573b255e60af0b8"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-invalid.png",
+        "size": 40323,
+        "sha256": "551123c5a6f87b8bf247b1189ad4f5ede05b5356e3678c1c9328349c76cc00e1"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-laptop.png",
+        "size": 65541,
+        "sha256": "bb660b548fb235b0aaf2ca5a396d1c2b8442ce0ede9176bbc7bf98b84d056610"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/360x800-noresult.png",
+        "size": 38191,
+        "sha256": "78bb2ccf7dff5ee6f0b703b7e0274df2e52b6f55b4cb64a0de449dbdca7e5032"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-category-empty.png",
+        "size": 45613,
+        "sha256": "7a57c9937fcd33e7712f498cdc88f5ab3d5adcc3ca097a1ab1b7218ff081499f"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-category-filtered.png",
+        "size": 70884,
+        "sha256": "1d4c70e4d5f17151bebedcac996cf380a07abe20859557f7482163c2fd71c9e3"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-category-invalid.png",
+        "size": 44532,
+        "sha256": "e325ccf0852fcbf1666eac04d98cf05397f3f33fca356f455b4c8876be95bcae"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-empty.png",
+        "size": 43396,
+        "sha256": "e4ce167f5e5bd47cd8183425242a1e16339975e4c9220410171570d9d8b9e8dc"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-filtered.png",
+        "size": 67887,
+        "sha256": "a738bdb54bd9e4cfa3a7de809859121ed9844f692ff72d01b4ecc55a21d4a632"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-gaming.png",
+        "size": 72964,
+        "sha256": "e10d33f9b75ca358aa19891f05d6e98306b8151c602f260400a25987c5ea0286"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-home.png",
+        "size": 137803,
+        "sha256": "2c8bfe65e864f9450fe49587154fbe3ac4530188f929a4eb008eb68976dff770"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-home-expanded.png",
+        "size": 110778,
+        "sha256": "8ae1f38afc8fcb0ee17595add30fb30d3d68c0046c5d052b0ca89f7879e9c6d6"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-home-full.png",
+        "size": 566299,
+        "sha256": "6dc41dd66e7ab4329879c66274917cc9398fbbc2d925eadcb02ebda39024673e"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-invalid.png",
+        "size": 44243,
+        "sha256": "6bbe8b2089280acb6695cbc005daa81c815ca0f007093e8d81921a85a496ef8e"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-laptop.png",
+        "size": 74520,
+        "sha256": "d46ac517a3cc61dc9bf220103746b55a35b6f8175123c0c5be69a36c5edfec65"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/390x844-noresult.png",
+        "size": 40316,
+        "sha256": "91ed359043a83a60be115ea521e547ece97f46c5a39d6e44f6c32097fa5d00c6"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-empty.png",
+        "size": 56456,
+        "sha256": "9c87dc16f4668ec8251a5d44c2604c8514b1e8c4dc7c3eebf4f4a766c100d3ea"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-filtered.png",
+        "size": 86322,
+        "sha256": "9440f990bca447c9de647b1e38c49b735904ea3e8ae4d86250b8bfdf7f07c0d8"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-gaming.png",
+        "size": 153540,
+        "sha256": "c14c3b2fd10b9a10214732c7e03feff2cf9aa6d3873e79b5e7d6384350b5e959"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-home.png",
+        "size": 255093,
+        "sha256": "8104e4130464c97bb3cacebc3cc702b8f54b8929fb53c85d6f46a97ccb593762"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-home-expanded.png",
+        "size": 249272,
+        "sha256": "42b140d57ad1d524df32aa3b9306d80dcef2bbf40c7f2c17dfffcd61df0f89e0"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-home-full.png",
+        "size": 539076,
+        "sha256": "62de20716c6342d55de141d7aa6b54e0ed9f864f4d6fc3d1d503db8cd6199532"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-invalid.png",
+        "size": 86012,
+        "sha256": "fda9662b754c4201ff38844a0ffa94559d9a057922856563cad7266a8dd405be"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-laptop.png",
+        "size": 115706,
+        "sha256": "3d267de18e4a89830e9b33fe195b8c6180c6b6ce143f1cc901724ff1fe51c158"
+      },
+      {
+        "path": "docs/b2-evidence/screenshots/768x1024-noresult.png",
+        "size": 53116,
+        "sha256": "df848bcc9dad84962bec3827827de611d16a07d940682cbf5ee0c5ca9ee51892"
+      },
+      {
+        "path": "docs/b2-evidence/VISUAL-REFERENCE-MAPPING.md",
+        "size": 5749,
+        "sha256": "617a99a4e01ac8aca717021b5e6e00e48be43b3737e496220dfad51301785563"
+      },
+      {
+        "path": "docs/DESIGN-SYSTEM.md",
+        "size": 19613,
+        "sha256": "4ccd3c57209bf1bfc294cfdf30f80daddbc5c43de1d59018cf3d6f116d781098"
+      },
+      {
+        "path": "docs/INTERACTION.md",
+        "size": 22546,
+        "sha256": "ab1f4d29a35b6a1d480beba701924bceab0173c726ddc58b7a211b4d3cd0ccbf"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/00-Laporan-Audit.md",
+        "size": 57547,
+        "sha256": "c2a05da99f2582410fc79f0cadeb09230f0c92101f1d47ca40643b8187d5d7ae"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/01-Matriks-Keterlacakan.md",
+        "size": 10055,
+        "sha256": "4b344de3ddb7954551ba0236c573a301204d57d8083124c38eea4524b31a8db9"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/evidence-index.md",
+        "size": 8832,
+        "sha256": "a1c10fffc2011cf85e5812bf8d9b5e60bd464286cbd05775ed4317ff71b42e55"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/after.json",
+        "size": 32390,
+        "sha256": "58811e3825bd24f5c16ff06cc5447870ff0ed3f935eaab50faa8a796b16fe8ff"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/before.json",
+        "size": 32390,
+        "sha256": "f8647dd7996935abed28febb40b70ad2f39664cdd40b56c5ec4c338136b6f782"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/catalog-validation.json",
+        "size": 5231,
+        "sha256": "adbbc24c3f64a0284cb2c57a9d0864a2f2473f6863ccef06cbe762732a80855c"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/comparison.txt",
+        "size": 5162,
+        "sha256": "3ca7bff72167e2467a828c236da55321ba35d4f1beff32c61651c7f67e103e5c"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/github-refs.json",
+        "size": 1018,
+        "sha256": "60fdffca4f7fc9413553f50b22f136f89f5c139997ed6ac1a774cf4199e06fd6"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/history-extract.json",
+        "size": 5070,
+        "sha256": "432c6e9bfbac02d8f34b22bc4dd81901b77a996e09a6c3ba5a2348408c7c0b70"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/result.json",
+        "size": 1102,
+        "sha256": "00cb189f92cb309397fa4ae4c1a90df7254377a1c43f4414084bef6aa81d63e1"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/snapshot.ps1",
+        "size": 1603,
+        "sha256": "9cebd72a0241c9fc6ee53ebef2138a88c9b0e87eed6bdd4a3c03e973532173d5"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-gaming.png",
+        "size": 53615,
+        "sha256": "6cd8800d8c22f95dad55a1e2d7e1ac8792e61ba56339acbbb9b89934a4d881ad"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-home.png",
+        "size": 41898,
+        "sha256": "0b6f1f187861e3a92658cb9c4c1a52d9b9baae5157c94ac65e19add17ba989e0"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-laptop.png",
+        "size": 39426,
+        "sha256": "20d2d2b177c940849544de71dd4209f7fa2df1a65c439281e1c7e60c18321387"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-empty.png",
+        "size": 57183,
+        "sha256": "4ba580c9ffe96da0f75e9b8b782ff5723f44a00cccaf65e92b98dd7e2accb9f6"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-filtered.png",
+        "size": 62491,
+        "sha256": "e5ce86a3bcd953df513842ed7c3f24908b9d7f3f60708b30911fe8e3be153cdd"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-gaming.png",
+        "size": 72416,
+        "sha256": "3a57ac64caa2cebbaab4fe29ce0e1b8a42d7abe3421763381dc7abc1db514704"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-home.png",
+        "size": 43443,
+        "sha256": "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-home-full.png",
+        "size": 43443,
+        "sha256": "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-invalid.png",
+        "size": 68418,
+        "sha256": "8c3f5c7ce80d7acd70bc533c4983ea6cd747e940767899d6794d5d032cfb30a5"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-laptop.png",
+        "size": 80466,
+        "sha256": "0269177c000fe808f794103d2df3adb9cfb44dec50b3ff316ed0a6d31b158c71"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-noresult.png",
+        "size": 38002,
+        "sha256": "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-variant-registered-empty.png",
+        "size": 28134,
+        "sha256": "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-gaming.png",
+        "size": 92739,
+        "sha256": "a86d2eae13798c99a4bfb76c5cc649c4ca0245f3e553f2f172eac8e9455491af"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-home.png",
+        "size": 46858,
+        "sha256": "58c56f2e4a9e753a6930b8e6037008fc15fde2e0645300d0546e82ea348258f6"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-laptop.png",
+        "size": 91468,
+        "sha256": "0a878e4fd1e74eccd22166d7e3ddd3c175564cce2d632a3f0ce69857a4defea2"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-gaming.png",
+        "size": 28484,
+        "sha256": "a73c19968170c07c5feb532cceecaf9802b9bb0d223c6e776432845f199b5cc5"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-home.png",
+        "size": 32345,
+        "sha256": "df6efbf1f43e3597868b45bebc420b214e91518f468b38c886eefafa144c3bf8"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-laptop.png",
+        "size": 24659,
+        "sha256": "66453f5ee1508e1ef02754db99b6fb60fafcf8e7bfcc1f1917e739048e5a2786"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-empty.png",
+        "size": 38828,
+        "sha256": "77303c8569f830a4425b7c2fc3e65976abca0b632b70fd14605d5959593ae7f2"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-filtered.png",
+        "size": 31450,
+        "sha256": "ea42691926462114b9fce90faf9bcdb2176ab265b2cda8cb75604c47f8d753e5"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-gaming.png",
+        "size": 29911,
+        "sha256": "32d1253f69bbb1dceb895f1e0b16f5f9cf821270bd9b56a32e5cc889b78f644a"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-home.png",
+        "size": 34095,
+        "sha256": "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-home-full.png",
+        "size": 39001,
+        "sha256": "1384f340b402043a897171a5b5b01ed517a9bb48f3a2cc741ee3132d03a80bb4"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-invalid.png",
+        "size": 33406,
+        "sha256": "98dc4da0b01b84318e26acf80954e03ce324b7913e1b4c4b6726f14449293210"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-laptop.png",
+        "size": 25144,
+        "sha256": "cc33716319783bf63690df164c62366c8da1375bedbe3022b853414080c92d94"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-noresult.png",
+        "size": 32692,
+        "sha256": "995293245a35be8ec353cf690cac1442cbe0cb86eed112590c04525286b27222"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-gaming.png",
+        "size": 43352,
+        "sha256": "ab1448674887a44c029d75a630eae8212c838f5eb4ffb081812485e31d46c4e9"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-home.png",
+        "size": 43130,
+        "sha256": "906267383b4656fef55986a50b63a83d3d9e8d84d3500aae9a42e99f2179a700"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-laptop.png",
+        "size": 47536,
+        "sha256": "84f2abfebbdaeb5bd23d6d62a1ad3920b4c0147a0364531013a608b1a23cf9be"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshot-sha256.txt",
+        "size": 2883,
+        "sha256": "15fcf4a47c8fe0e9f149df4e907a4e810c072e2344de472cc4bda10c92d8a350"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit.cjs",
+        "size": 17669,
+        "sha256": "8a40ac86e9ad29d2b2e41d98c65953bf435173365f77117f3fdfcff666ee27dd"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit.json",
+        "size": 105580,
+        "sha256": "e4dcfabccc42fe66e8aacc1e8d0d31fe5b30e02c47d4d0624ebd8a28df9d4c75"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit-initial.json",
+        "size": 112401,
+        "sha256": "467d966e3e69e07ec2fdd31739b73723fa6aff7b5d7e865e9911817e14459f8d"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/build.log",
+        "size": 848,
+        "sha256": "2e1195b72a03fc73f92e235748affa769b0c75c8200f3158135b8aad36002b8a"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/e2e.log",
+        "size": 6710,
+        "sha256": "f018473dae5eec8d97ffabf5966a5c1c5c7c6c8259c9f955c3a9804ae8eae4a9"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/lint.log",
+        "size": 116,
+        "sha256": "cfb8f4b6219210e1d2f5b38d834e46c3bf2dd27fcf657107bccae096199e306a"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/test.log",
+        "size": 662,
+        "sha256": "5aeb9d633bc4df4fa6654e10c45dccca4d3c4bd29b554d9f7a6466173c0267c1"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/typecheck.log",
+        "size": 122,
+        "sha256": "9c1c5e6b8d70a9395ae10356c78c13433e74ac6ecae383f164775dc2d9969454"
+      },
+      {
+        "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28.zip",
+        "size": 1309147,
+        "sha256": "4850d3735c56a52058dddd4e52178de4609abf15361c8c4b9911e1790d4c7660"
+      },
+      {
+        "path": "docs/PRD.md",
+        "size": 23559,
+        "sha256": "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762"
+      },
+      {
+        "path": "docs/UX-SPEC.md",
+        "size": 23624,
+        "sha256": "79b46bc57c6d195753b7a016bea5c3a0bed37f338e30b4d937b9da71404d1308"
+      },
+      {
+        "path": "package.json",
+        "size": 996,
+        "sha256": "8110956aae64e82cbe1c5d2b48b64e838e3f7e2dae1942e1cf03980586318ad8"
+      },
+      {
+        "path": "package-lock.json",
+        "size": 124792,
+        "sha256": "29bc30862999429b1884c565a4dab426fe331a55f7695d356c068983631ebb5e"
+      },
+      {
+        "path": "public/assets/b1/cable-ac.webp",
+        "size": 11826,
+        "sha256": "83c1050f385ab3bd29de9d8164cec85f5c8f79bc2c8c7c60b7f41322eb4e08c1"
+      },
+      {
+        "path": "public/assets/b1/cable-a-c.webp",
+        "size": 14280,
+        "sha256": "5ba20ff861c33ffe079f996cbf4d69f250566021f4262abedd5f3d6b4bcb3352"
+      },
+      {
+        "path": "public/assets/b1/cable-c-c.webp",
+        "size": 12284,
+        "sha256": "72a38de591266251baf091f0c0173f08b6cf7adca5cd46cbe416ee16f6231dd0"
+      },
+      {
+        "path": "public/assets/b1/cable-neutral.webp",
+        "size": 13690,
+        "sha256": "aeb6bb2a1956d47eb7f5d331cad6c15a0b2c3ac490155ce415847029d12532e5"
+      },
+      {
+        "path": "public/assets/b1/gaming-large.webp",
+        "size": 23000,
+        "sha256": "0f8e0fd1966cafc917765c9f1ce845fde4a2dd88d59c64ccc83cf4183f3199ec"
+      },
+      {
+        "path": "public/assets/b1/gaming-standard.webp",
+        "size": 26276,
+        "sha256": "3bf8154c9784a6597782e1ec21ba6d049398388cfa2d00da6ca289ba01b085f9"
+      },
+      {
+        "path": "public/assets/b1/ssd-m2.webp",
+        "size": 20392,
+        "sha256": "3a03a784ac58cf50e8e084035feee983828bf67d95590bb4e8bb1df7b20532a7"
+      },
+      {
+        "path": "public/assets/b1/ssd-sata.webp",
+        "size": 12544,
+        "sha256": "72f6bd8987a1178adcb11fe45426bd0331a8f4679217bd7e1f3a9cb6ff9a9f90"
+      },
+      {
+        "path": "public/assets/b1/stand-arm.webp",
+        "size": 37038,
+        "sha256": "03b2b43c166632546b41b0bb2efa82cf8c5436d89a25bc7b5f7dcdb8c44a38f6"
+      },
+      {
+        "path": "public/assets/b1/stand-folding.webp",
+        "size": 15170,
+        "sha256": "1524cc55cebda9f37776559a0393aff85d96786b7b959779c269ad50db59d858"
+      },
+      {
+        "path": "public/assets/b1/workbench.webp",
+        "size": 49714,
+        "sha256": "5d35f22c08616270f441a97caa3c1162bb207e7815a0a134929dc20df67ddece"
+      },
+      {
+        "path": "public/assets/b1/work-compact.webp",
+        "size": 25560,
+        "sha256": "dde633da22682eddeab35c15d42abe199bda09eba9b848dfac6c57d502731344"
+      },
+      {
+        "path": "public/assets/b1/work-full.webp",
+        "size": 19696,
+        "sha256": "d9e045fb1445af61b741a0693424d74981bf1db52d4f1479d94f5c2c8c8fe8c0"
+      },
+      {
+        "path": "public/assets/b1/work-slim.webp",
+        "size": 16816,
+        "sha256": "a1648cf67adfad58a984b940fa3f71ea8cb6b8fd77859f852b280a418614e110"
+      },
+      {
+        "path": "public/assets/b2/accessories.svg",
+        "size": 1650,
+        "sha256": "d2bc3f72a4bdeb0f66826b2267a0312dc833fa50f4757df02a23e48d55c5fc7f"
+      },
+      {
+        "path": "public/assets/b2/gaming.svg",
+        "size": 1394,
+        "sha256": "6c0cf35ca14021ef7ebe6aca33cdda8c15f6f6c96c688adda28c1442a02edfd3"
+      },
+      {
+        "path": "public/assets/b2/laptop.svg",
+        "size": 1394,
+        "sha256": "425f210362c5ebec6b0ad8e3dada2dc16504cf7a55a63a5f6c1309b5154fda0d"
+      },
+      {
+        "path": "public/assets/b2/ssd.svg",
+        "size": 1557,
+        "sha256": "3237aa0498923e06b9f8cea989d34e3e31fa67db46b095e5ae60f428f8ce2339"
+      },
+      {
+        "path": "README.md",
+        "size": 18713,
+        "sha256": "b5f05e9cae2aba3387f7dc6e5a280b470501b98174f9faf53c4928a918f71321"
+      },
+      {
+        "path": "shared-data/categories.json",
+        "size": 2624,
+        "sha256": "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330"
+      },
+      {
+        "path": "shared-data/data-provenance.csv",
+        "size": 82949,
+        "sha256": "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59"
+      },
+      {
+        "path": "shared-data/dataset-manifest.json",
+        "size": 2345,
+        "sha256": "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47"
+      },
+      {
+        "path": "shared-data/products.json",
+        "size": 165974,
+        "sha256": "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c"
+      },
+      {
+        "path": "src/data/b1-product-media.json",
+        "size": 26521,
+        "sha256": "b396e1f2f951d9981578813fd8f7884fcee239ee3e98833100624a356e44c276"
+      },
+      {
+        "path": "src/data/b2-storefront-media.json",
+        "size": 1941,
+        "sha256": "b20a9c3d01348e6e1300b95e172f0bc1fdd1b8e04ffcf5bf5cc96d8ffe3d88dd"
+      },
+      {
+        "path": "vercel.json",
+        "size": 547,
+        "sha256": "a7357c377a9e7aa1a3df5e740cbac04cd0020d90f436726400f763fe0dc6c442"
+      }
+    ],
+    "preexistingIgnored": [
+      "node_modules/",
+      "dist/",
+      "test-results/",
+      "test-results-b1/"
+    ],
+    "comparisonBaseline": "Experiment B v0.3.0",
+    "b2HistoricalCheckpoint": "4a792197eda67c037f5f31c3d9f71b1518faec28",
+    "currentDevelopmentCheckpoint": "798a09744d85782515417f6f5d74dbbda9cd994a"
+  },
+  "final": {
+    "recordedAt": "2026-12-09T08:56:36.179Z",
+    "branch": "development",
+    "head": "798a09744d85782515417f6f5d74dbbda9cd994a",
+    "gitIndexSha256": "1cd67deb7ed3b75e061a1305306f48ac99a39beb08e2182fa38864b63fb7f001",
+    "branchMatchesBaseline": true,
+    "headMatchesBaseline": true,
+    "gitIndexMatchesBaseline": true,
+    "stagedDiffEmpty": true,
+    "worktreeClean": false,
+    "candidateVersion": "0.4.0",
+    "packageLockVersion": "0.4.0",
+    "packageLockRootVersion": "0.4.0",
+    "dependencyResolutionChanged": false,
+    "protectedFileCount": 213,
+    "protectedFilesUnchangedCount": 208,
+    "authorizedBaselineChangesCount": 5,
+    "missingProtectedFiles": [],
+    "unexpectedBaselineChanges": [],
+    "comparisonPass": true,
+    "integrityPass": true,
+    "workingTreeFileCount": 73,
+    "note": "The worktree intentionally contains the local B3 candidate. No files are staged or committed.",
+    "baselineComparison": {
+      "protectedFiles": [
+        {
+          "path": "CHANGELOG.md",
+          "size": 16083,
+          "sha256": "f4e2f62bd82eb2e9ca5f9be4498f8cd1d2e79ddbe89e4295b3d4938ad74d4553",
+          "baselineStatus": "changed"
+        },
+        {
+          "path": "docs/ACCEPTANCE-CRITERIA.md",
+          "size": 29406,
+          "sha256": "6be3fdb028122f5c8c1f22de40f2c9a82f315128002ebc0ddc6746776e2a46e0",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/AGENTS.md",
+          "size": 20785,
+          "sha256": "a48cc060f9016194054567d6ad783748e7f01ddea60585719eb3555903880f4d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/ASSET-REVIEW.md",
+          "size": 3939,
+          "sha256": "936c931dedf7060c4ab9f0b7b7c68f2955f7964226edeecadf8f28fb5984f5af",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/browser-audit.json",
+          "size": 210373,
+          "sha256": "39326cf499546b61637680e0b09d72ee7d3e3722352bc877ea8716c840fdeac5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/DESIGN-DECISIONS.md",
+          "size": 3586,
+          "sha256": "649abc5f15f89c14275e70508ff735c39584f2462441c1976ce4d1e2d07a1301",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/EVALUATION-METRICS.md",
+          "size": 5272,
+          "sha256": "77f393a7686090e0e4fecd0b81cfa84630e8b7148740bccd16dca23e12442990",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/evidence-index.md",
+          "size": 7148,
+          "sha256": "6de983500e7768010b53230044e016eee48a66a1b1b825bd76176f4b35769b4b",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/integrity.json",
+          "size": 82637,
+          "sha256": "6979c1312486715b685f4cf59a69f498ba3f2fc301d864756b977ea572b6d264",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/REPORT.md",
+          "size": 15183,
+          "sha256": "d6e91a0a8e702dc211ac9ff0882991c3bd4d4fb6a5f5138b76ac902dc432a27c",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/REQUIREMENTS-TRACEABILITY.md",
+          "size": 8853,
+          "sha256": "7f27c94f273991ba9f41d0754ae9941e4a1151ba5b80b6f4c701efde2849f1b2",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-empty.png",
+          "size": 55007,
+          "sha256": "7a3dcc99fb88ea45fb80b52d6f663c85e5f6816cba3ea6b01d9e8fe39b6ffd00",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-filtered.png",
+          "size": 81852,
+          "sha256": "dfc45d4c69cc80076eb835ff1f9f046345a9c15f331e8842931bb60ed3ddf51b",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-gaming.png",
+          "size": 109043,
+          "sha256": "96fc5833c6ce961c64d29bab867213e00054d29b5022d77398987358c2b435b8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-home.png",
+          "size": 149501,
+          "sha256": "e02d047e4b5d5c37e32c89cb38ad862c3914e62ec48d821444510dc0f0f7f721",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-invalid.png",
+          "size": 89738,
+          "sha256": "5acc56e411f81284fc0bed57c79a1193013f605dd6155d031d2db39b9cf7fb8f",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-laptop.png",
+          "size": 82449,
+          "sha256": "204d2ca99e0d02b8d847638770ac8b56c013c9d70f814d0c9bd461fc6216b8c9",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1024x768-noresult.png",
+          "size": 42990,
+          "sha256": "affb192c70188241f143b02f623e039dded2c56846937d6716392c691bf81583",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-category-empty.png",
+          "size": 67772,
+          "sha256": "521639c993cbc336f95842c9c155a80ca80aff2f5333be63ced48e6a9ec5b0f2",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-category-filtered.png",
+          "size": 92666,
+          "sha256": "0d8e8a75771e5309ac77cbd14c3a55fd6146378fb566770aac9949c3f9a69360",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-category-invalid.png",
+          "size": 100666,
+          "sha256": "9708ab3493a0bc0721995936a39e8e4b63492a211a2615fc311cdecc69e2e778",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-empty.png",
+          "size": 64445,
+          "sha256": "bf194c07d51729ac754b90e7f3f5550d8a83fc857cc24a9e32fdf5749639f518",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-filtered.png",
+          "size": 95257,
+          "sha256": "4d991d65dd25ebea152cadae6dd79433d7c07ff1afee770bebc75236f6f24769",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-fixture-kategori-kosong.png",
+          "size": 48648,
+          "sha256": "02963c33b2515fea266f4f8c5e87b49a5a3e8a1afe82c64e63d07432c6cec8ec",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-gaming.png",
+          "size": 161348,
+          "sha256": "3b1b34dbe6695aa555a99f2889c7b6ffee16c22addb3a97cbebfff7f0650df04",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-home.png",
+          "size": 281978,
+          "sha256": "b2035efca5f5719977a321c1b69f2706538dadfffb9bda6a383eb1d06e616043",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-home-full.png",
+          "size": 299440,
+          "sha256": "ee204a3a51fe773edc946d990f7bfafc4c55bb57a46e11fdb9cac41bfa79eb86",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-invalid.png",
+          "size": 104326,
+          "sha256": "d729ed8aed0f597eee6115006f3136d623bf9e838c7031a56adb6e89b8918965",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-laptop.png",
+          "size": 164053,
+          "sha256": "d3d164eebbd384c23f0d957739bf83e6e37dedfc9804fba6ebe4fb9d8b8be8cb",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1440x900-noresult.png",
+          "size": 45986,
+          "sha256": "ba5873d5390279e46d43768300927b387ac3a326711f068c6e9193808b1e7b82",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-empty.png",
+          "size": 67865,
+          "sha256": "2f5066d36477e49473217de82c76dde54d288e3103484aef746e4763596cdaeb",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-filtered.png",
+          "size": 98777,
+          "sha256": "6b83dbac183f63d9f279d207cfb3f7c8d1eb98ca77f40f28fef13aa9b4060c33",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-gaming.png",
+          "size": 193408,
+          "sha256": "4005394f8ae3ae8d8fbebec03163f103f70b86dca6f387aaf8de397aee4c3743",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-home.png",
+          "size": 294476,
+          "sha256": "2d6ec5be89f20ad37bac9ace2bcb3558da8617dbf39e15489821e3e16a981195",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-invalid.png",
+          "size": 108417,
+          "sha256": "b8a41ebd52392d28d5ccc07c35035ca5fe7163365e409a57c4ad6ba68fc476b7",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-laptop.png",
+          "size": 199728,
+          "sha256": "7d65d9e1ff2f3558327e43449b1eab5a8a0b16fd766c4fede626db2bf23be57d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/1920x1080-noresult.png",
+          "size": 49326,
+          "sha256": "87bcf5f14cf1cb263c07a8a26053887fd9f1ffb045ad807ff6098931199248d1",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-empty.png",
+          "size": 36575,
+          "sha256": "68aa3583fb8030931dc61ff6c3ea1c8afb78770ba708b5c071209d8aa4d1ce19",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-filtered.png",
+          "size": 50644,
+          "sha256": "86c3e2de9b913a132080c2722f4e4c85eab9edf220ba8194ba384a8fbd7d781d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-gaming.png",
+          "size": 47339,
+          "sha256": "99dbaba8621b69aeba1aec8f135e1b04d0e7d329feed2538dd9bbc9c37fe667a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-home.png",
+          "size": 30882,
+          "sha256": "e8a35f795178f0f0c60cb7d0210c0a0bff155d93c39bba5a0f99f3358bbe1304",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-invalid.png",
+          "size": 34736,
+          "sha256": "a08e0300b50e7a4312d262e2683c0bf2a82cbdd538514c749d70ebff4776d37a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-laptop.png",
+          "size": 48687,
+          "sha256": "4c1172c51e38bc5eabf28b8ba32ddf8a5bfe9dbd0c64f1ac21f4d3f4fb9d2215",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/360x800-noresult.png",
+          "size": 34307,
+          "sha256": "a974097b779535d50251bf22855e92f2dffbe31bcb3fdb8e81ac29a3a8000d31",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-category-empty.png",
+          "size": 40015,
+          "sha256": "d86c6ba8f72a7745d0c03339a477cdba2e7b8d86daafb018e7f3146f8060b100",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-category-filtered.png",
+          "size": 55454,
+          "sha256": "4a55554328a54b31c5ab1369f73417358db35ac150b585d141bcb4b96ad874f4",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-category-invalid.png",
+          "size": 38379,
+          "sha256": "822a10dd96109e3f1212c91507167e301cf02c77bae254ecc44e256c22fd8b05",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-empty.png",
+          "size": 37446,
+          "sha256": "77790f4e750e26b17d7735fc988626d53bbc59c9352b128bbb2f292d828426c6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-filtered.png",
+          "size": 52535,
+          "sha256": "68cf3aa8fba2a1cdfb401475a15166c93fc06ca0e3adedcbe9f7641b02c5bbdd",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-gaming.png",
+          "size": 48771,
+          "sha256": "0bce805b89562fa987e5ece507a9f8968c29692021451c0f4491f29edacf1ba5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-home.png",
+          "size": 34532,
+          "sha256": "de8f8d16ae0dff2d6e8b3dfbb164e27e02000c8aec77746f3daa6511ea834f6b",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-home-full.png",
+          "size": 159783,
+          "sha256": "a061364de3caa2327c4844011b956bfd9b0f96025febd8b395118aa20fb25ceb",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-invalid.png",
+          "size": 36739,
+          "sha256": "280c5dfecc4979617afb27adb5cc02f8cecf202a70c0b035c0602537b5fedb6a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-laptop.png",
+          "size": 64717,
+          "sha256": "ae664fe4471f266e6baed55bfe1c3eee350b32345d8c9cfdc0f26470e17faed9",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/390x844-noresult.png",
+          "size": 37934,
+          "sha256": "4437de0958e72de57ed2bd415fcf124d36c804bcb6774b1594a28960df970b72",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-empty.png",
+          "size": 49900,
+          "sha256": "6b3e4154b780c826cfa6815910d9d20a03503976fb50e2da377b1c4463eb6fec",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-filtered.png",
+          "size": 77157,
+          "sha256": "1b2b4e88d601ecb5dc2395f41c500cce12bd702901d8a3fcd4789cfb68daecb7",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-gaming.png",
+          "size": 107681,
+          "sha256": "79d962bba3f4948c65b3bad79c5db216a352c727cbe70484ad77d95f8c2605d5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-home.png",
+          "size": 160168,
+          "sha256": "65c36739ff21f5a37b917c6e51bd1e8d4d471e3eea6197e4842b69f3d479db2f",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-invalid.png",
+          "size": 69610,
+          "sha256": "0bd121338f4d335a6e51b4ab46705e642d5c227ec2e811c298a54b53c19941b8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-laptop.png",
+          "size": 90148,
+          "sha256": "231cbfd39e6f8a5968b4647b9f59029bf41560041adedfd7c4024eb7cd5b6f9a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b1-evidence/screenshots/768x1024-noresult.png",
+          "size": 43468,
+          "sha256": "89b2bb8bec99d1b745cd6ae4ebdf651adfc77fff0c3a93e9e71234c001a8f415",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/ASSET-REVIEW.md",
+          "size": 1927,
+          "sha256": "571d32b6a65df44986b2cc0eeb9925bff55b6734a0d2ea528ce911ff3a9a7bec",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/browser-audit.json",
+          "size": 354726,
+          "sha256": "da872d8a0772cfae8f7a658ec47b11f6d3be8d51aa33db3781296358c8afb48d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/DESIGN-DECISIONS.md",
+          "size": 3680,
+          "sha256": "66d940a30d24109582d00346ca1f9086d8d5d63d860582cf8a45fb5fabe52989",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/EVALUATION-METRICS.md",
+          "size": 4079,
+          "sha256": "3ad9b666db4ab004a5a08f3ed17fc2c86a7ba342ee48f4a15c23df292fa59234",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/evidence-index.md",
+          "size": 6041,
+          "sha256": "3a24a670f332412886013818292337205b80c98a8acbb91a5bd5bdafc0d1e450",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/integrity.json",
+          "size": 42291,
+          "sha256": "93375ff194b07edddcd9875935211f1f0be19efb8eb3e9571eba89d05a56cd77",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/REPORT.md",
+          "size": 16196,
+          "sha256": "814e679942fd35affde863eafd36bf4abb8600cf4d271d5b8ffb43f6fa39ba82",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/REQUIREMENTS-TRACEABILITY.md",
+          "size": 8534,
+          "sha256": "cfdacd125bb4210b8f5dc034918227dd660ddeecca7d22359e80240976563ea6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-empty.png",
+          "size": 59199,
+          "sha256": "8a134b2b38a6b46f4b754f8d8d1c607b68ea02fed680fd710e6ea500d785f1b8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-filtered.png",
+          "size": 89540,
+          "sha256": "e2f33a31efc2a1800eec869b75539f8e01ef4c4a9eacbebbd0351f2d1ea2a997",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-gaming.png",
+          "size": 132059,
+          "sha256": "7cd9cc66d5ebc1b6067a09902202df30d3f67f530505ef9c5d42aa55d05340fc",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-home.png",
+          "size": 219053,
+          "sha256": "82ca47c951f087fa11b207ed45617531e99570b43e5cbb76acbd8efc3fa10816",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-home-expanded.png",
+          "size": 208716,
+          "sha256": "e7be6ab03e6320286922ec7f6119d6888bdb1ad36954c49a356f1c3802f3a535",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-home-full.png",
+          "size": 422781,
+          "sha256": "f1d9a5362ba6d4c013fcb2cde736c7c6278219e9d2065875dd8823d06c3f74f8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-invalid.png",
+          "size": 95835,
+          "sha256": "e1915dbbb5e30981b4dc4019a32394293b84598cea5dc39528be86627b00cc0f",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-laptop.png",
+          "size": 98103,
+          "sha256": "e4de0203364ca193b7bf796c99c1073f1e8046dcefc13478e93037c408b01520",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1024x768-noresult.png",
+          "size": 50624,
+          "sha256": "42fe855716146248a3cb29aecfb6d751181d7aa48746bcc5b34cea44359cc6c4",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-category-empty.png",
+          "size": 74290,
+          "sha256": "398050fd2a1d7d82a31c409baf80a7b7c63f20faa7ace936fa8f6788c3a6125c",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-category-filtered.png",
+          "size": 104587,
+          "sha256": "394334de5328e5232786a83a087d79675b7d183f9dc71202d64787dbf4a7bb51",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-category-invalid.png",
+          "size": 110728,
+          "sha256": "2e84cf8de6fc7c42607a1e07b13467c40676798a9a49f854ee32fc11a4a5e5a2",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-empty.png",
+          "size": 70808,
+          "sha256": "06438f0ea6223ae7eaa03b7558a00cada5d0448a9ba5230776688785136315f7",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-filtered.png",
+          "size": 108034,
+          "sha256": "62fe8605e230cad1c4c8e9b87e6be7f7775a69a01a7adb20420043a2a9e18144",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-gaming.png",
+          "size": 172781,
+          "sha256": "63b0208f092d5631af7db736f04234ae0b71973c2878c26d7f4e5971e4c03a0a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-home.png",
+          "size": 280663,
+          "sha256": "cdf8d2e6020765069d765f7d095e891e72d4a946a86a96c710735a029928b2eb",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-home-expanded.png",
+          "size": 299463,
+          "sha256": "7856820b59071245518db809d9d49fbcf0898ed4f7aa442ab0addcd3e6ac2884",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-home-full.png",
+          "size": 476556,
+          "sha256": "2e82ad8b2d0e42637b38bc328c0673ecbf99eea277f13854aced064406bc777d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-invalid.png",
+          "size": 113487,
+          "sha256": "2cb18122ac7fdb3a80ab1d3fba9a3d5a3924d33dc0d24f1529978622218ff0e3",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-laptop.png",
+          "size": 162665,
+          "sha256": "5189aa0563461704ab1560ad0bb500e523da1341c08f3c666615e6d36d14c320",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1440x900-noresult.png",
+          "size": 58708,
+          "sha256": "2047cd23e536fa8754f0e2a61ef86a572ba348f3f36b3cd1ef8c4a7635e74f67",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-empty.png",
+          "size": 81510,
+          "sha256": "f93b49cac6d8403943cf98e55230c29e835a595f657316f9ef9cb4e88e3062b8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-filtered.png",
+          "size": 115178,
+          "sha256": "9cb3ce81ae2aaf5940c0bf22b72fa3b11489b6a12122bca40d594ca4d2693b70",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-gaming.png",
+          "size": 202124,
+          "sha256": "d96eab2f69ca3698c47c696beb391b3c6ba161faa7db877da6d85e20aee31918",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-home.png",
+          "size": 328207,
+          "sha256": "6635dc4c972c995334d048f81417621557cc8034ca943241e9d5ef177ecaceee",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-home-expanded.png",
+          "size": 333313,
+          "sha256": "6554b3f67ac3a54c06c3f6be24ae94358c3efce300d46eac8618aa76af120701",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-home-full.png",
+          "size": 488644,
+          "sha256": "8bbb9a71c261d2d1061d4ccf474dc5c22b94afc63398999241808f07d7511f53",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-invalid.png",
+          "size": 123675,
+          "sha256": "d7d2bc4d05e0fa667b5f8df6dcb73045be7fd646cd96b557adc73f2c44a0722b",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-laptop.png",
+          "size": 195874,
+          "sha256": "9376c8d053299b0c875b503a66f7ba456857555ca12607747ae51092a786c743",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/1920x1080-noresult.png",
+          "size": 63117,
+          "sha256": "3c58a8022fa4d457cc31132d99f38451e24671a5d46b2e68e2a7c48491222a25",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-empty.png",
+          "size": 41592,
+          "sha256": "2bba0d2b334ff3321decab654f9204ee01aadf2341a31a4d77705030e55d7108",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-filtered.png",
+          "size": 67085,
+          "sha256": "e6e51d22afb68809b9bd3ebba6410f71221a2534557374b187f5894ff87e7852",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-gaming.png",
+          "size": 71340,
+          "sha256": "93d2ecce4b03b08d3e4b08682eb2033330c2d8fd6218a09665e456f578fd0092",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-home.png",
+          "size": 117414,
+          "sha256": "444091781b486174b01f9cad7dfa8f7a86e3354689d2fa41b3f673958265dd89",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-home-expanded.png",
+          "size": 88031,
+          "sha256": "551ddda4f181b9584a355afe9fe4fadad097760b78add4ec291e1c9ed8ebbae6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-home-full.png",
+          "size": 544619,
+          "sha256": "061e7e9ee1ba5fcd92efb43aefc9720ad0f60956b6594ac1f573b255e60af0b8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-invalid.png",
+          "size": 40323,
+          "sha256": "551123c5a6f87b8bf247b1189ad4f5ede05b5356e3678c1c9328349c76cc00e1",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-laptop.png",
+          "size": 65541,
+          "sha256": "bb660b548fb235b0aaf2ca5a396d1c2b8442ce0ede9176bbc7bf98b84d056610",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/360x800-noresult.png",
+          "size": 38191,
+          "sha256": "78bb2ccf7dff5ee6f0b703b7e0274df2e52b6f55b4cb64a0de449dbdca7e5032",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-category-empty.png",
+          "size": 45613,
+          "sha256": "7a57c9937fcd33e7712f498cdc88f5ab3d5adcc3ca097a1ab1b7218ff081499f",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-category-filtered.png",
+          "size": 70884,
+          "sha256": "1d4c70e4d5f17151bebedcac996cf380a07abe20859557f7482163c2fd71c9e3",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-category-invalid.png",
+          "size": 44532,
+          "sha256": "e325ccf0852fcbf1666eac04d98cf05397f3f33fca356f455b4c8876be95bcae",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-empty.png",
+          "size": 43396,
+          "sha256": "e4ce167f5e5bd47cd8183425242a1e16339975e4c9220410171570d9d8b9e8dc",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-filtered.png",
+          "size": 67887,
+          "sha256": "a738bdb54bd9e4cfa3a7de809859121ed9844f692ff72d01b4ecc55a21d4a632",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-gaming.png",
+          "size": 72964,
+          "sha256": "e10d33f9b75ca358aa19891f05d6e98306b8151c602f260400a25987c5ea0286",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-home.png",
+          "size": 137803,
+          "sha256": "2c8bfe65e864f9450fe49587154fbe3ac4530188f929a4eb008eb68976dff770",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-home-expanded.png",
+          "size": 110778,
+          "sha256": "8ae1f38afc8fcb0ee17595add30fb30d3d68c0046c5d052b0ca89f7879e9c6d6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-home-full.png",
+          "size": 566299,
+          "sha256": "6dc41dd66e7ab4329879c66274917cc9398fbbc2d925eadcb02ebda39024673e",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-invalid.png",
+          "size": 44243,
+          "sha256": "6bbe8b2089280acb6695cbc005daa81c815ca0f007093e8d81921a85a496ef8e",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-laptop.png",
+          "size": 74520,
+          "sha256": "d46ac517a3cc61dc9bf220103746b55a35b6f8175123c0c5be69a36c5edfec65",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/390x844-noresult.png",
+          "size": 40316,
+          "sha256": "91ed359043a83a60be115ea521e547ece97f46c5a39d6e44f6c32097fa5d00c6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-empty.png",
+          "size": 56456,
+          "sha256": "9c87dc16f4668ec8251a5d44c2604c8514b1e8c4dc7c3eebf4f4a766c100d3ea",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-filtered.png",
+          "size": 86322,
+          "sha256": "9440f990bca447c9de647b1e38c49b735904ea3e8ae4d86250b8bfdf7f07c0d8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-gaming.png",
+          "size": 153540,
+          "sha256": "c14c3b2fd10b9a10214732c7e03feff2cf9aa6d3873e79b5e7d6384350b5e959",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-home.png",
+          "size": 255093,
+          "sha256": "8104e4130464c97bb3cacebc3cc702b8f54b8929fb53c85d6f46a97ccb593762",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-home-expanded.png",
+          "size": 249272,
+          "sha256": "42b140d57ad1d524df32aa3b9306d80dcef2bbf40c7f2c17dfffcd61df0f89e0",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-home-full.png",
+          "size": 539076,
+          "sha256": "62de20716c6342d55de141d7aa6b54e0ed9f864f4d6fc3d1d503db8cd6199532",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-invalid.png",
+          "size": 86012,
+          "sha256": "fda9662b754c4201ff38844a0ffa94559d9a057922856563cad7266a8dd405be",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-laptop.png",
+          "size": 115706,
+          "sha256": "3d267de18e4a89830e9b33fe195b8c6180c6b6ce143f1cc901724ff1fe51c158",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/screenshots/768x1024-noresult.png",
+          "size": 53116,
+          "sha256": "df848bcc9dad84962bec3827827de611d16a07d940682cbf5ee0c5ca9ee51892",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/b2-evidence/VISUAL-REFERENCE-MAPPING.md",
+          "size": 5749,
+          "sha256": "617a99a4e01ac8aca717021b5e6e00e48be43b3737e496220dfad51301785563",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/DESIGN-SYSTEM.md",
+          "size": 19613,
+          "sha256": "4ccd3c57209bf1bfc294cfdf30f80daddbc5c43de1d59018cf3d6f116d781098",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/INTERACTION.md",
+          "size": 22546,
+          "sha256": "ab1f4d29a35b6a1d480beba701924bceab0173c726ddc58b7a211b4d3cd0ccbf",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/00-Laporan-Audit.md",
+          "size": 57547,
+          "sha256": "c2a05da99f2582410fc79f0cadeb09230f0c92101f1d47ca40643b8187d5d7ae",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/01-Matriks-Keterlacakan.md",
+          "size": 10055,
+          "sha256": "4b344de3ddb7954551ba0236c573a301204d57d8083124c38eea4524b31a8db9",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/evidence-index.md",
+          "size": 8832,
+          "sha256": "a1c10fffc2011cf85e5812bf8d9b5e60bd464286cbd05775ed4317ff71b42e55",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/after.json",
+          "size": 32390,
+          "sha256": "58811e3825bd24f5c16ff06cc5447870ff0ed3f935eaab50faa8a796b16fe8ff",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/before.json",
+          "size": 32390,
+          "sha256": "f8647dd7996935abed28febb40b70ad2f39664cdd40b56c5ec4c338136b6f782",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/catalog-validation.json",
+          "size": 5231,
+          "sha256": "adbbc24c3f64a0284cb2c57a9d0864a2f2473f6863ccef06cbe762732a80855c",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/comparison.txt",
+          "size": 5162,
+          "sha256": "3ca7bff72167e2467a828c236da55321ba35d4f1beff32c61651c7f67e103e5c",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/github-refs.json",
+          "size": 1018,
+          "sha256": "60fdffca4f7fc9413553f50b22f136f89f5c139997ed6ac1a774cf4199e06fd6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/history-extract.json",
+          "size": 5070,
+          "sha256": "432c6e9bfbac02d8f34b22bc4dd81901b77a996e09a6c3ba5a2348408c7c0b70",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/result.json",
+          "size": 1102,
+          "sha256": "00cb189f92cb309397fa4ae4c1a90df7254377a1c43f4414084bef6aa81d63e1",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/integrity/snapshot.ps1",
+          "size": 1603,
+          "sha256": "9cebd72a0241c9fc6ee53ebef2138a88c9b0e87eed6bdd4a3c03e973532173d5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-gaming.png",
+          "size": 53615,
+          "sha256": "6cd8800d8c22f95dad55a1e2d7e1ac8792e61ba56339acbbb9b89934a4d881ad",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-home.png",
+          "size": 41898,
+          "sha256": "0b6f1f187861e3a92658cb9c4c1a52d9b9baae5157c94ac65e19add17ba989e0",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1024x768-laptop.png",
+          "size": 39426,
+          "sha256": "20d2d2b177c940849544de71dd4209f7fa2df1a65c439281e1c7e60c18321387",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-empty.png",
+          "size": 57183,
+          "sha256": "4ba580c9ffe96da0f75e9b8b782ff5723f44a00cccaf65e92b98dd7e2accb9f6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-filtered.png",
+          "size": 62491,
+          "sha256": "e5ce86a3bcd953df513842ed7c3f24908b9d7f3f60708b30911fe8e3be153cdd",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-gaming.png",
+          "size": 72416,
+          "sha256": "3a57ac64caa2cebbaab4fe29ce0e1b8a42d7abe3421763381dc7abc1db514704",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-home.png",
+          "size": 43443,
+          "sha256": "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-home-full.png",
+          "size": 43443,
+          "sha256": "14575d8baf23dee09e53a1f1f72c3c63c523726d6dd23029ebc76cf6a5057768",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-invalid.png",
+          "size": 68418,
+          "sha256": "8c3f5c7ce80d7acd70bc533c4983ea6cd747e940767899d6794d5d032cfb30a5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-laptop.png",
+          "size": 80466,
+          "sha256": "0269177c000fe808f794103d2df3adb9cfb44dec50b3ff316ed0a6d31b158c71",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-noresult.png",
+          "size": 38002,
+          "sha256": "63c2d012bea80ae44fd06485b35c0fe9d8f373a137742829c4cf52401136c9fe",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1440x900-variant-registered-empty.png",
+          "size": 28134,
+          "sha256": "1b3a0c72c61336917c569d05c9aaf0062e969cb9b02dcec7d0b4689f6ccd084c",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-gaming.png",
+          "size": 92739,
+          "sha256": "a86d2eae13798c99a4bfb76c5cc649c4ca0245f3e553f2f172eac8e9455491af",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-home.png",
+          "size": 46858,
+          "sha256": "58c56f2e4a9e753a6930b8e6037008fc15fde2e0645300d0546e82ea348258f6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/1920x1080-laptop.png",
+          "size": 91468,
+          "sha256": "0a878e4fd1e74eccd22166d7e3ddd3c175564cce2d632a3f0ce69857a4defea2",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-gaming.png",
+          "size": 28484,
+          "sha256": "a73c19968170c07c5feb532cceecaf9802b9bb0d223c6e776432845f199b5cc5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-home.png",
+          "size": 32345,
+          "sha256": "df6efbf1f43e3597868b45bebc420b214e91518f468b38c886eefafa144c3bf8",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/360x800-laptop.png",
+          "size": 24659,
+          "sha256": "66453f5ee1508e1ef02754db99b6fb60fafcf8e7bfcc1f1917e739048e5a2786",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-empty.png",
+          "size": 38828,
+          "sha256": "77303c8569f830a4425b7c2fc3e65976abca0b632b70fd14605d5959593ae7f2",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-filtered.png",
+          "size": 31450,
+          "sha256": "ea42691926462114b9fce90faf9bcdb2176ab265b2cda8cb75604c47f8d753e5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-gaming.png",
+          "size": 29911,
+          "sha256": "32d1253f69bbb1dceb895f1e0b16f5f9cf821270bd9b56a32e5cc889b78f644a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-home.png",
+          "size": 34095,
+          "sha256": "955b0b278c9a987f1033ecaea310e312c6a51a497d880b5291e9048ea77bdaf0",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-home-full.png",
+          "size": 39001,
+          "sha256": "1384f340b402043a897171a5b5b01ed517a9bb48f3a2cc741ee3132d03a80bb4",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-invalid.png",
+          "size": 33406,
+          "sha256": "98dc4da0b01b84318e26acf80954e03ce324b7913e1b4c4b6726f14449293210",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-laptop.png",
+          "size": 25144,
+          "sha256": "cc33716319783bf63690df164c62366c8da1375bedbe3022b853414080c92d94",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/390x844-noresult.png",
+          "size": 32692,
+          "sha256": "995293245a35be8ec353cf690cac1442cbe0cb86eed112590c04525286b27222",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-gaming.png",
+          "size": 43352,
+          "sha256": "ab1448674887a44c029d75a630eae8212c838f5eb4ffb081812485e31d46c4e9",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-home.png",
+          "size": 43130,
+          "sha256": "906267383b4656fef55986a50b63a83d3d9e8d84d3500aae9a42e99f2179a700",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshots/768x1024-laptop.png",
+          "size": 47536,
+          "sha256": "84f2abfebbdaeb5bd23d6d62a1ad3920b4c0147a0364531013a608b1a23cf9be",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/screenshot-sha256.txt",
+          "size": 2883,
+          "sha256": "15fcf4a47c8fe0e9f149df4e907a4e810c072e2344de472cc4bda10c92d8a350",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit.cjs",
+          "size": 17669,
+          "sha256": "8a40ac86e9ad29d2b2e41d98c65953bf435173365f77117f3fdfcff666ee27dd",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit.json",
+          "size": 105580,
+          "sha256": "e4dcfabccc42fe66e8aacc1e8d0d31fe5b30e02c47d4d0624ebd8a28df9d4c75",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/browser-audit-initial.json",
+          "size": 112401,
+          "sha256": "467d966e3e69e07ec2fdd31739b73723fa6aff7b5d7e865e9911817e14459f8d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/build.log",
+          "size": 848,
+          "sha256": "2e1195b72a03fc73f92e235748affa769b0c75c8200f3158135b8aad36002b8a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/e2e.log",
+          "size": 6710,
+          "sha256": "f018473dae5eec8d97ffabf5966a5c1c5c7c6c8259c9f955c3a9804ae8eae4a9",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/lint.log",
+          "size": 116,
+          "sha256": "cfb8f4b6219210e1d2f5b38d834e46c3bf2dd27fcf657107bccae096199e306a",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/test.log",
+          "size": 662,
+          "sha256": "5aeb9d633bc4df4fa6654e10c45dccca4d3c4bd29b554d9f7a6466173c0267c1",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/evidence/test-results/typecheck.log",
+          "size": 122,
+          "sha256": "9c1c5e6b8d70a9395ae10356c78c13433e74ac6ecae383f164775dc2d9969454",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28/KlikGalaxy-Experiment-B-Baseline-Audit-2026-11-28.zip",
+          "size": 1309147,
+          "sha256": "4850d3735c56a52058dddd4e52178de4609abf15361c8c4b9911e1790d4c7660",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/PRD.md",
+          "size": 23559,
+          "sha256": "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "docs/UX-SPEC.md",
+          "size": 23624,
+          "sha256": "79b46bc57c6d195753b7a016bea5c3a0bed37f338e30b4d937b9da71404d1308",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "package.json",
+          "size": 996,
+          "sha256": "d5ca622c90c8c57daa1a42f531bcdda1fa4e2cd3142806f73f45f67f0b2d7398",
+          "baselineStatus": "changed"
+        },
+        {
+          "path": "package-lock.json",
+          "size": 124792,
+          "sha256": "321a8ec01e9ff7a5f186500c74c0425aca927bb727ea98ea0efb569a52ccfbdf",
+          "baselineStatus": "changed"
+        },
+        {
+          "path": "public/assets/b1/cable-ac.webp",
+          "size": 11826,
+          "sha256": "83c1050f385ab3bd29de9d8164cec85f5c8f79bc2c8c7c60b7f41322eb4e08c1",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/cable-a-c.webp",
+          "size": 14280,
+          "sha256": "5ba20ff861c33ffe079f996cbf4d69f250566021f4262abedd5f3d6b4bcb3352",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/cable-c-c.webp",
+          "size": 12284,
+          "sha256": "72a38de591266251baf091f0c0173f08b6cf7adca5cd46cbe416ee16f6231dd0",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/cable-neutral.webp",
+          "size": 13690,
+          "sha256": "aeb6bb2a1956d47eb7f5d331cad6c15a0b2c3ac490155ce415847029d12532e5",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/gaming-large.webp",
+          "size": 23000,
+          "sha256": "0f8e0fd1966cafc917765c9f1ce845fde4a2dd88d59c64ccc83cf4183f3199ec",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/gaming-standard.webp",
+          "size": 26276,
+          "sha256": "3bf8154c9784a6597782e1ec21ba6d049398388cfa2d00da6ca289ba01b085f9",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/ssd-m2.webp",
+          "size": 20392,
+          "sha256": "3a03a784ac58cf50e8e084035feee983828bf67d95590bb4e8bb1df7b20532a7",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/ssd-sata.webp",
+          "size": 12544,
+          "sha256": "72f6bd8987a1178adcb11fe45426bd0331a8f4679217bd7e1f3a9cb6ff9a9f90",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/stand-arm.webp",
+          "size": 37038,
+          "sha256": "03b2b43c166632546b41b0bb2efa82cf8c5436d89a25bc7b5f7dcdb8c44a38f6",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/stand-folding.webp",
+          "size": 15170,
+          "sha256": "1524cc55cebda9f37776559a0393aff85d96786b7b959779c269ad50db59d858",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/workbench.webp",
+          "size": 49714,
+          "sha256": "5d35f22c08616270f441a97caa3c1162bb207e7815a0a134929dc20df67ddece",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/work-compact.webp",
+          "size": 25560,
+          "sha256": "dde633da22682eddeab35c15d42abe199bda09eba9b848dfac6c57d502731344",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/work-full.webp",
+          "size": 19696,
+          "sha256": "d9e045fb1445af61b741a0693424d74981bf1db52d4f1479d94f5c2c8c8fe8c0",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b1/work-slim.webp",
+          "size": 16816,
+          "sha256": "a1648cf67adfad58a984b940fa3f71ea8cb6b8fd77859f852b280a418614e110",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b2/accessories.svg",
+          "size": 1650,
+          "sha256": "d2bc3f72a4bdeb0f66826b2267a0312dc833fa50f4757df02a23e48d55c5fc7f",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b2/gaming.svg",
+          "size": 1394,
+          "sha256": "6c0cf35ca14021ef7ebe6aca33cdda8c15f6f6c96c688adda28c1442a02edfd3",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b2/laptop.svg",
+          "size": 1394,
+          "sha256": "425f210362c5ebec6b0ad8e3dada2dc16504cf7a55a63a5f6c1309b5154fda0d",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "public/assets/b2/ssd.svg",
+          "size": 1557,
+          "sha256": "3237aa0498923e06b9f8cea989d34e3e31fa67db46b095e5ae60f428f8ce2339",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "README.md",
+          "size": 22417,
+          "sha256": "0a21007515ff476c39a7109ad9761aaf987f09700a7a874b9a70ce1748a37283",
+          "baselineStatus": "changed"
+        },
+        {
+          "path": "shared-data/categories.json",
+          "size": 2624,
+          "sha256": "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "shared-data/data-provenance.csv",
+          "size": 82949,
+          "sha256": "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "shared-data/dataset-manifest.json",
+          "size": 2345,
+          "sha256": "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "shared-data/products.json",
+          "size": 165974,
+          "sha256": "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "src/data/b1-product-media.json",
+          "size": 26521,
+          "sha256": "b396e1f2f951d9981578813fd8f7884fcee239ee3e98833100624a356e44c276",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "src/data/b2-storefront-media.json",
+          "size": 1941,
+          "sha256": "b20a9c3d01348e6e1300b95e172f0bc1fdd1b8e04ffcf5bf5cc96d8ffe3d88dd",
+          "baselineStatus": "unchanged"
+        },
+        {
+          "path": "vercel.json",
+          "size": 645,
+          "sha256": "239f4017fba5bc0710e2640db3efc6b9944bf5029dc5aa9a7b78cd10fdbae1bd",
+          "baselineStatus": "changed"
+        }
+      ],
+      "authorizedChanges": [
+        {
+          "path": "CHANGELOG.md",
+          "size": 16083,
+          "sha256": "f4e2f62bd82eb2e9ca5f9be4498f8cd1d2e79ddbe89e4295b3d4938ad74d4553",
+          "baselineStatus": "changed",
+          "baselineSize": 13542,
+          "baselineSha256": "723671698623d7402bce002ee593a92d46d3a1af6e55699bf51710e6b92fda2b",
+          "authorization": "v0.4.0 B3 checkpoint and final local verification"
+        },
+        {
+          "path": "package.json",
+          "size": 996,
+          "sha256": "d5ca622c90c8c57daa1a42f531bcdda1fa4e2cd3142806f73f45f67f0b2d7398",
+          "baselineStatus": "changed",
+          "baselineSize": 996,
+          "baselineSha256": "8110956aae64e82cbe1c5d2b48b64e838e3f7e2dae1942e1cf03980586318ad8",
+          "authorization": "Application version alignment after essential pre-version gates"
+        },
+        {
+          "path": "package-lock.json",
+          "size": 124792,
+          "sha256": "321a8ec01e9ff7a5f186500c74c0425aca927bb727ea98ea0efb569a52ccfbdf",
+          "baselineStatus": "changed",
+          "baselineSize": 124792,
+          "baselineSha256": "29bc30862999429b1884c565a4dab426fe331a55f7695d356c068983631ebb5e",
+          "authorization": "Root package version alignment only; dependency resolution preserved"
+        },
+        {
+          "path": "README.md",
+          "size": 22417,
+          "sha256": "0a21007515ff476c39a7109ad9761aaf987f09700a7a874b9a70ce1748a37283",
+          "baselineStatus": "changed",
+          "baselineSize": 18713,
+          "baselineSha256": "b5f05e9cae2aba3387f7dc6e5a280b470501b98174f9faf53c4928a918f71321",
+          "authorization": "B3 overview, candidate status, evidence and screenshots"
+        },
+        {
+          "path": "vercel.json",
+          "size": 645,
+          "sha256": "239f4017fba5bc0710e2640db3efc6b9944bf5029dc5aa9a7b78cd10fdbae1bd",
+          "baselineStatus": "changed",
+          "baselineSize": 547,
+          "baselineSha256": "a7357c377a9e7aa1a3df5e740cbac04cd0020d90f436726400f763fe0dc6c442",
+          "authorization": "One scoped Product Detail SPA rewrite authorized by B3 Master"
+        }
+      ]
+    }
+  },
+  "changedFiles": [
+    {
+      "status": " M",
+      "path": "CHANGELOG.md",
+      "kind": "modified",
+      "wasInProtectedBaseline": true,
+      "authorization": "v0.4.0 B3 checkpoint and final local verification"
+    },
+    {
+      "status": " M",
+      "path": "README.md",
+      "kind": "modified",
+      "wasInProtectedBaseline": true,
+      "authorization": "B3 overview, candidate status, evidence and screenshots"
+    },
+    {
+      "status": " M",
+      "path": "package-lock.json",
+      "kind": "modified",
+      "wasInProtectedBaseline": true,
+      "authorization": "Root package version alignment only; dependency resolution preserved"
+    },
+    {
+      "status": " M",
+      "path": "package.json",
+      "kind": "modified",
+      "wasInProtectedBaseline": true,
+      "authorization": "Application version alignment after essential pre-version gates"
+    },
+    {
+      "status": " M",
+      "path": "src/App.tsx",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "src/app/history.ts",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "src/features/discovery/components/ProductCard.tsx",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "src/features/discovery/components/ProductListing.tsx",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "src/features/discovery/model/catalog.ts",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "src/index.css",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "src/pages/HomePage.tsx",
+      "kind": "modified",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": " M",
+      "path": "vercel.json",
+      "kind": "modified",
+      "wasInProtectedBaseline": true,
+      "authorization": "One scoped Product Detail SPA rewrite authorized by B3 Master"
+    },
+    {
+      "status": "??",
+      "path": "docs/B3-PRODUCT-DETAIL-SPEC.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/BASELINE-VERIFICATION.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/EVALUATION-METRICS.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/PROGRESS-CHECKLIST.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/QA-RESULTS.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/REPORT.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/REQUIREMENTS-TRACEABILITY.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/browser-audit.json",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/evidence-index.md",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/integrity.json",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-card-hover-1440x900.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-card-keyboard-focus-1440x900.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-1024x768-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-1024x768-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-1920x1080-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-1920x1080-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-360x800-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-360x800-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-768x1024-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-acer-768x1024-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-dudukan-laptop-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-dudukan-laptop-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-dudukan-laptop-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-dudukan-laptop-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-invalid-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-invalid-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-invalid-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-invalid-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-kabel-daya-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-kabel-daya-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-kabel-daya-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-kabel-daya-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-long-name-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-long-name-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-long-name-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-long-name-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-media-fallback-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-media-fallback-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-media-fallback-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-media-fallback-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-shared-category-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-shared-category-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-shared-home-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-shared-home-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-shared-search-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-shared-search-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-ssd-1440x900-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-ssd-1440x900-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-ssd-390x844-full.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "docs/b3-evidence/screenshots/b3-v-ssd-390x844-initial.png",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "src/app/history.test.ts",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "src/features/product-detail/components/ProductDetailPage.tsx",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "src/features/product-detail/components/ProductMedia.tsx",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "src/features/product-detail/model/productDetail.test.ts",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "src/features/product-detail/model/productDetail.ts",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "tests/b3-browser-audit.cjs",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    },
+    {
+      "status": "??",
+      "path": "tests/b3-product-detail.spec.ts",
+      "kind": "untracked",
+      "wasInProtectedBaseline": false
+    }
+  ],
+  "verificationNotes": [
+    "Baseline captured before B3 application-source edits.",
+    "All 213 protected paths were rehashed; only README, CHANGELOG, package manifests, and scoped Vercel configuration were authorized to differ.",
+    "Git branch, HEAD, and index SHA must remain unchanged; the worktree is expected to be dirty and unstaged at owner review.",
+    "Final comparison recorded after the version-aligned local production build and QA."
+  ]
+}

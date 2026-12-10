@@ -208,7 +208,7 @@ export function ProductListing({ context, base, applied, brands, categoryNav, me
             )}
             {results.length > 0
               ? <ul className="cards-grid" aria-label="Daftar produk">{results.map(({ product, related }) =>
-                <ProductCard key={product.id} product={product} related={related} />)}</ul>
+                <ProductCard key={product.id} product={product} related={related} memory={memory} />)}</ul>
               : emptyState()}
           </section>
         </div>

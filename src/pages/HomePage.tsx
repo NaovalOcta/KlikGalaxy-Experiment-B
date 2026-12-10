@@ -98,7 +98,7 @@ export function HomePage({ memory }: { memory: EntryMemory }) {
               </Link>
             </div>
             <ul className="cards-grid shelf-grid" aria-label={`Produk ${shelf.label}`}>
-              {shelf.products.map((product) => <ProductCard key={product.id} product={product} related={false} />)}
+              {shelf.products.map((product) => <ProductCard key={product.id} product={product} related={false} memory={memory} />)}
             </ul>
           </section>
         ))}

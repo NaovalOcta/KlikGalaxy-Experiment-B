@@ -51,7 +51,7 @@ export function createCatalog(products: readonly Product[], registry: Registry) 
     }
   }
 
-  indexById(products, 'produk')
+  const productsById = indexById(products, 'produk')
   const sources = new Set<string>()
   const entries = products.toSorted((a, b) => a.id < b.id ? -1 : a.id === b.id ? 0 : 1).map((product) => {
     const parent = parents.get(product.category_id)
@@ -79,6 +79,9 @@ export function createCatalog(products: readonly Product[], registry: Registry) 
 
   return {
     categories,
+    product(id: string) {
+      return productsById.get(id)
+    },
     category(parentId: string, childId?: string) {
       const parent = parents.get(parentId)
       const child = childId === undefined ? undefined : children.get(parentId)?.get(childId)

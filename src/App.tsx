@@ -5,14 +5,17 @@ import type { EntryState } from './app/history'
 import { SiteFooter } from './app/SiteFooter'
 import { HomePage } from './pages/HomePage'
 import { DiscoveryPage } from './pages/DiscoveryPage'
+import { ProductDetailPage } from './features/product-detail/components/ProductDetailPage'
 
 function Frame({ entryId, history }: {
   entryId: string
   history: PageHistory
 }) {
+  const location = useLocation()
   const navigation = useNavigationType()
   const [memory] = useState(() => history.entry(entryId))
   const restoredOnce = useRef(false)
+  const currentLocation = `${location.pathname}${location.search}`
 
   useLayoutEffect(() => {
     if (!restoredOnce.current) {
@@ -27,6 +30,10 @@ function Frame({ entryId, history }: {
       restoredOnce.current = true
     }
 
+    const state = window.history.state as { idx?: unknown } | null
+    const historyIndex = typeof state?.idx === 'number' && Number.isSafeInteger(state.idx) ? state.idx : undefined
+    memory.remember({ location: currentLocation, historyIndex })
+
     function rememberScroll() {
       memory.remember({ scroll: window.scrollY })
     }
@@ -36,7 +43,7 @@ function Frame({ entryId, history }: {
       rememberScroll()
       window.removeEventListener('scroll', rememberScroll)
     }
-  }, [entryId, history, memory, navigation])
+  }, [currentLocation, entryId, history, memory, navigation])
 
   return (
     <div className="app-frame" onFocusCapture={(event) => {
@@ -50,6 +57,7 @@ function Frame({ entryId, history }: {
         <Route index element={<HomePage memory={memory} />} />
         <Route path="/search" element={<DiscoveryPage kind="search" memory={memory} entryId={entryId} />} />
         <Route path="/kategori/:parentId?/:childId?" element={<DiscoveryPage kind="category" memory={memory} entryId={entryId} />} />
+        <Route path="/produk/:productId" element={<ProductDetailPage memory={memory} history={history} />} />
         <Route path="*" element={<DiscoveryPage kind="category" memory={memory} entryId={entryId} />} />
       </Routes>
       <SiteFooter />
