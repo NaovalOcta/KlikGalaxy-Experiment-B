@@ -2,7 +2,20 @@ import { CircleAlert, SlidersHorizontal } from 'lucide-react'
 import type { FormEvent } from 'react'
 import type { FilterDraft, FilterErrors, FilterField } from '../model/filters'
 
+import { groupDigits } from '../model/filters'
 import { filterFieldId, filterHeadingId, filterPanelId, filterToggleId } from './filterControls'
+
+// Sisipkan titik ribuan saat mengetik tanpa memindahkan kursor ke ujung.
+function formatTyped(input: HTMLInputElement) {
+  const raw = input.value
+  const next = groupDigits(raw)
+  if (next === raw) return raw
+  let digitsBefore = raw.slice(0, input.selectionStart ?? raw.length).replaceAll('.', '').length
+  let caret = 0
+  while (caret < next.length && digitsBefore > 0) if (next[caret++] !== '.') digitsBefore--
+  requestAnimationFrame(() => input.setSelectionRange(caret, caret))
+  return next
+}
 
 export function FilterPanel({ open, onToggle, draft, errors, brands, onEdit, onApply }: {
   open: boolean
@@ -43,8 +56,11 @@ export function FilterPanel({ open, onToggle, draft, errors, brands, onEdit, onA
                   {[...brands].map(([key, brand]) => <option key={key} value={key}>{brand}</option>)}
                 </select>
               ) : (
-                <input {...control} type="text" inputMode="numeric" autoComplete="off"
-                  onChange={(event) => onEdit(field, event.target.value)} />
+                <div className="price-input">
+                  <span aria-hidden="true">Rp</span>
+                  <input {...control} type="text" inputMode="numeric" autoComplete="off"
+                    onChange={(event) => onEdit(field, formatTyped(event.target))} />
+                </div>
               )}
               {error && <p className="form-error" role="alert" id={`${id}-error`}><CircleAlert size={16} aria-hidden="true" />{error}</p>}
             </div>

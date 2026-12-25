@@ -49,7 +49,7 @@ test('AC-12 · Kontras dasar header, CTA, kolom, filter aktif dan pesan', async 
   if (await toggle.isVisible()) await toggle.press('Space')
   const minimum = page.getByLabel('Harga minimum (Rp)')
   await checkContrast(minimum, 'border-top-color', 'background-color', 3)
-  await minimum.fill('100.000')
+  await minimum.fill('1,5')
   await minimum.press('Enter')
   await expect(minimum).toBeFocused()
   await expect(minimum).toHaveAttribute('aria-describedby', 'filter-min-error')

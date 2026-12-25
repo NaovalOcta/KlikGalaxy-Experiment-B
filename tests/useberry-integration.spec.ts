@@ -135,8 +135,10 @@ async function exerciseTemplates(page: Page) {
   await record(`/produk/${acerId}`)
   await page.locator('#brand-home').click()
   await expect(page).toHaveURL(/\/$/)
-  await header.locator('#header-categories').press('Enter')
-  await header.getByRole('link', { name: 'Laptop', exact: true }).click()
+  // Sejak v0.4.2 beranda tidak memakai menu kategori di header; gunakan "Jelajahi kategori".
+  const categories = page.getByRole('navigation', { name: 'Jelajahi kategori' })
+  await categories.getByRole('button', { name: 'Laptop', exact: true }).click()
+  await categories.getByRole('link', { name: 'Lihat semua Laptop', exact: true }).click()
   await expect(page).toHaveURL(/\/kategori\/laptop$/)
   await record('/kategori/laptop')
   await page.locator(`.product-card[data-product-id="${acerId}"]`).getByRole('link').click()

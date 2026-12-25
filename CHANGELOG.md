@@ -6,6 +6,28 @@ Riwayat KlikGalaxy **Experiment B — PRD + UX Skill** dikelompokkan menurut che
 
 - Tinjauan visual pemilik atas kandidat B3 v0.4.0 diterima pada 2026-12-10. Verifikasi hosted B3 belum dilakukan.
 
+<a id="v0-4-2"></a>
+
+## [v0.4.2] - 2026-12-25
+
+**Iterasi UX Worksheet 14.** Perbaikan kecil berdasarkan tanggapan 8 sesi usability testing Useberry (Worksheet 13), dari baseline v0.4.1 pada `373c9e8`. Belum di-deploy.
+
+### Diubah
+
+- Isian harga minimum dan maksimum menampilkan awalan "Rp" dan menyisipkan titik ribuan saat mengetik (`8.000.000`). Angka bertitik yang valid diterima. Tanggapan U02 dan U03 menyebut nominal sulit dibaca tanpa pemisah ribuan.
+- Pesan galat format harga menjadi "Masukkan harga berupa angka Rupiah, tanpa koma."
+- Menu "Kategori" di header tidak ditampilkan di Beranda karena bagian "Jelajahi kategori" sudah memuat kategori yang sama (tanggapan U07). Menu tetap ada di halaman lain.
+- Parameter URL `min` dan `max` tetap angka polos. Logika penyaringan tidak berubah.
+- Memperbarui README. Dokumen dasar (`INTERACTION.md`, `UX-SPEC.md`, `DESIGN-SYSTEM.md`) dibiarkan sebagai acuan iterasi awal; perilaku v0.4.2 di atas berlaku bila berbeda.
+- Menyesuaikan unit test, spec Playwright (termasuk navigasi kategori pada tes Useberry), dan pemeriksaan fokus pada `tests/b1-browser-audit.cjs`.
+
+### Bukti dan validasi
+
+- Typecheck, lint, build, dan **47/47 Vitest** lulus pada salinan lokal (Linux, Chrome).
+- Playwright: 74 lulus, 4 dilewati, dan 1 tes smartphone (AC-02/10) yang tidak stabil; tes itu juga gagal tanpa perubahan ini (4 dari 20 percobaan, dibanding 5 dari 20 dengan perubahan).
+- `b1-browser-audit.cjs` dan `b3-browser-audit.cjs` tidak selesai di lingkungan ini (navigasi ke Vite Preview gagal; audit B1 gagal dengan cara yang sama pada baseline, audit B3 tidak dibandingkan).
+- Dampak bagi pengguna belum diuji ulang. Verifikasi hosted belum dilakukan.
+
 <a id="v0-4-1"></a>
 
 ## [v0.4.1] - 2026-12-10

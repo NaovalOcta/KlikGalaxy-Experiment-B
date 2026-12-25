@@ -25,8 +25,14 @@ export function filterProducts(base: readonly Match[], { min, max, brand }: Filt
   )
 }
 
+// Titik ribuan untuk isian harga; masukan yang bukan angka dibiarkan agar pesan galat tetap muncul.
+export function groupDigits(raw: string) {
+  if (!/^[0-9.]*$/.test(raw)) return raw
+  return raw.replaceAll('.', '').replace(/\B(?=([0-9]{3})+(?![0-9]))/g, '.')
+}
+
 export function makeDraft({ min, max, brand }: FilterCriteria): FilterDraft {
-  return { min: min?.toString() ?? '', max: max?.toString() ?? '', brand: brand ?? '' }
+  return { min: groupDigits(min?.toString() ?? ''), max: groupDigits(max?.toString() ?? ''), brand: brand ?? '' }
 }
 
 export function validateFilters(draft: FilterDraft, brands: BrandOptions):
@@ -37,9 +43,10 @@ export function validateFilters(draft: FilterDraft, brands: BrandOptions):
   for (const field of ['min', 'max'] as const) {
     const raw = draft[field].trim()
     if (!raw) continue
-    const value = Number(raw)
-    if (/^[0-9]+$/.test(raw) && Number.isSafeInteger(value)) criteria[field] = value
-    else errors[field] = 'Masukkan harga dalam Rupiah tanpa titik atau koma.'
+    const digits = /^([0-9]+|[0-9]{1,3}(\.[0-9]{3})+)$/.test(raw) ? raw.replaceAll('.', '') : ''
+    const value = Number(digits)
+    if (digits && Number.isSafeInteger(value)) criteria[field] = value
+    else errors[field] = 'Masukkan harga berupa angka Rupiah, tanpa koma.'
   }
   if (criteria.min !== undefined && criteria.max !== undefined && criteria.min > criteria.max) {
     errors.min = 'Harga minimum tidak boleh melebihi harga maksimum.'
@@ -54,6 +61,8 @@ export function validateFilters(draft: FilterDraft, brands: BrandOptions):
 
 export function readFilters(params: URLSearchParams, brands: BrandOptions) {
   if (fields.some((key) => params.getAll(key).length > 1)) return undefined
+  // URL tetap memakai angka polos; titik ribuan hanya untuk isian di layar.
+  if (['min', 'max'].some((key) => params.get(key)?.includes('.'))) return undefined
   return validateFilters({
     min: params.get('min') ?? '',
     max: params.get('max') ?? '',

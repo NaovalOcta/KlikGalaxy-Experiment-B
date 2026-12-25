@@ -12,6 +12,10 @@ test('B2-AC-01/04 · Search ringkas dan navigasi kategori global pada ketiga tem
     await expect(page.getByRole('contentinfo').getByText('Prototipe akademik', { exact: true })).toBeVisible()
 
     const menu = header.locator('#header-categories')
+    if (path === '/') {
+      await expect(menu).toHaveCount(0)
+      continue
+    }
     await menu.press('Enter')
     const parent = header.getByRole('link', { name: 'Aksesori', exact: true })
     await expect(parent).toBeVisible()
