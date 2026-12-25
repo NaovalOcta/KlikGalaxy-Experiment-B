@@ -341,7 +341,7 @@ async function waitForVisibleImages(page) {
           await go(kindPaths.laptop);
           const headings=await page.getByRole('heading').count();
           const landmark=await page.getByRole('region',{name:'57 produk'}).count();
-          return {pass:first.active==='skip-link' && skip==='content' && next.active==='category-laptop' && preceding === 'header-categories' && headings>3 && landmark===1,first:first.active,skip,next:next.active,preceding,visibleFocus:next.focus,headings,landmark};
+          return {pass:first.active==='skip-link' && skip==='content' && next.active==='category-laptop' && ['header-home','submit-search'].includes(preceding) && headings>3 && landmark===1,first:first.active,skip,next:next.active,preceding,visibleFocus:next.focus,headings,landmark};
         });
         await check('categories-all-direct-and-invalid',async()=>{
           const observed={};

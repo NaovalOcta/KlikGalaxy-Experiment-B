@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { products, registry } from '../../../data/catalog'
 import { createCatalog } from './catalog'
-import { filterProducts, formatPrice, getBrands, readFilters, validateFilters, writeFilters } from './filters'
+import { filterProducts, formatPrice, getBrands, groupDigits, makeDraft, readFilters, validateFilters, writeFilters } from './filters'
 
 const catalog = createCatalog(products, registry)
 const acerId = 'kg-acer-al14-44p-r1xh'
@@ -43,8 +43,18 @@ describe('filter forms and URLs', () => {
     expect(validateFilters({ min: '', max: '', brand: '' }, brands)).toEqual({ criteria: {} })
   })
 
-  it.each(['-1', '10.499.000', '1,99', '1e6', '9007199254740992', '１２', '2 0'])('rejects %s', (value) => {
+  it.each(['-1', '10.49.000', '1,99', '1e6', '9007199254740992', '１２', '2 0'])('rejects %s', (value) => {
     expect(validateFilters({ min: value, max: value, brand: '' }, brands)).toMatchObject({ errors: { min: expect.any(String), max: expect.any(String) } })
+  })
+
+  it('accepts Indonesian thousands separators and formats drafts with them', () => {
+    expect(validateFilters({ min: '8.000.000', max: '10000000', brand: '' }, brands))
+      .toEqual({ criteria: { min: 8000000, max: 10000000 } })
+    expect(groupDigits('8000000')).toBe('8.000.000')
+    expect(groupDigits('8.000.0000')).toBe('80.000.000')
+    expect(groupDigits('1,5')).toBe('1,5')
+    expect(makeDraft({ min: 8000000 })).toEqual({ min: '8.000.000', max: '', brand: '' })
+    expect(readFilters(new URLSearchParams('min=8.000'), brands)).toBeUndefined()
   })
 
   it('rejects reversed prices and brands absent from the base', () => {

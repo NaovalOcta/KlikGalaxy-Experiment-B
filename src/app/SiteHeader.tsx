@@ -34,7 +34,8 @@ export function SiteHeader({ children, memory, isHome = false }: {
             onClick={(event) => { if (isHome) event.preventDefault() }}>
             <House size={18} aria-hidden="true" /> Beranda
           </Link>
-          <details className="header-category-menu" open={menuOpen}
+          {/* Beranda sudah menampilkan "Jelajahi kategori", jadi menu ini hanya untuk halaman lain. */}
+          {!isHome && <details className="header-category-menu" open={menuOpen}
             onToggle={(event) => updateMenu(event.currentTarget.open)}
             onKeyDown={(event) => {
               if (event.key !== 'Escape' || !menuOpen) return
@@ -53,7 +54,7 @@ export function SiteHeader({ children, memory, isHome = false }: {
                   onClick={(event) => { if (active) event.preventDefault() }}>{label}</Link></li>
               })}
             </ul>
-          </details>
+          </details>}
         </nav>
       </div>
     </header>

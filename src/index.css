@@ -232,6 +232,9 @@
   .filter-panel .primary { @apply mt-2 w-full; }
   .filter-field { @apply grid min-w-0 gap-2; }
   .filter-field label { @apply text-meta; }
+  .price-input { @apply relative min-w-0; }
+  .price-input > span { @apply pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-muted; }
+  .price-input input { @apply pl-10; }
   .form-error {
     @apply mt-2 flex items-start gap-2 rounded-control bg-danger-bg p-2 text-meta font-semibold text-danger;
   }

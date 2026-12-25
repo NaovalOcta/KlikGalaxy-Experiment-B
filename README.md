@@ -1,6 +1,6 @@
 # KlikGalaxy Experiment B — Homepage Product Discovery UX Redesign
 
-Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** menjadi baseline B3. **B3 Product Detail Page Extension v0.4.0** menambahkan halaman detail produk untuk Worksheet 13 sebagai ekstensi pasca-perbandingan; tinjauan visual pemilik atas kandidat B3 diterima pada 2026-12-10. Verifikasi hosted B3 belum dilakukan. Domain Production tercatat menunjuk ke B1 v0.2.0. [Laporan B3](docs/b3-evidence/REPORT.md) · [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
+Prototipe akademik frontend untuk membantu pengguna menemukan dan membandingkan produk komputer serta perangkat IT dari katalog KlikGalaxy. **B2 Storefront UI/UX Refinement v0.3.0** menjadi baseline B3. **B3 Product Detail Page Extension v0.4.0** menambahkan halaman detail produk untuk Worksheet 13 sebagai ekstensi pasca-perbandingan; tinjauan visual pemilik atas kandidat B3 diterima pada 2026-12-10. **Iterasi Worksheet 14 v0.4.2** memperbaiki format isian harga dan menghapus menu kategori ganda di Beranda; belum di-deploy. Verifikasi hosted B3 belum dilakukan. Domain Production tercatat menunjuk ke B1 v0.2.0. [Laporan B3](docs/b3-evidence/REPORT.md) · [Laporan B2](docs/b2-evidence/REPORT.md) · [Laporan historis B1](docs/b1-evidence/REPORT.md)
 
 ## Masalah dan tujuan redesign
 
@@ -37,14 +37,14 @@ Panduan desain umum tersedia atau digunakan pada kedua kondisi. Bukti B0 belum m
 
 | Area | Perilaku |
 | --- | --- |
-| Beranda | Gunakan Search di header atau buka salah satu dari tiga kelompok kategori bergambar. Subkategori dan tautan daftar induk muncul pada kelompok terbuka. Tiga editorial simulasi menuju Laptop Kerja, Laptop Gaming, dan SSD. |
+| Beranda | Gunakan Search di header atau buka salah satu dari tiga kelompok kategori bergambar. Subkategori dan tautan daftar induk muncul pada kelompok terbuka. Tiga editorial simulasi menuju Laptop Kerja, Laptop Gaming, dan SSD. Menu **Kategori** di header hanya muncul di luar Beranda. |
 | Rak produk | Laptop Kerja dan Laptop Gaming masing-masing menampilkan empat entri awal dalam urutan ID katalog. **Lihat semua** membuka listing subkategori. |
 | Search Results | Cari dari ketiga template dengan **Cari** atau Enter. Judul menunjukkan kueri dan formulir dapat disunting. Untuk alias `laptop` dan `notebook`, 51 kecocokan langsung diikuti 6 **Produk terkait**. Nama atau model tepat diprioritaskan untuk kueri lain. **Ubah kata kunci** memulihkan kueri tanpa hasil. |
 | Category Product Listing | Induk mencakup produk turunannya dan judul menampilkan lokasi. Tautan kontekstual memungkinkan perpindahan langsung ke induk, anak, atau saudara, serta menyediakan alternatif untuk kelompok sah yang kosong. |
 | Kartu produk | Kedua daftar dan rak memakai kartu yang sama. Media diikuti nama lengkap, jenis, merek, model bila ada, maksimal dua spesifikasi, dan harga aktif berlabel simulasi. Slot media vertikal stabil saat gambar beralih ke fallback. |
 | Product Detail (B3) | Rute `/produk/:productId` menyajikan identitas, harga simulasi, media yang layak, ringkasan dan detail spesifikasi, breadcrumb katalog, konteks kembali, serta maksimal empat produk sejenis. B3 tidak menambah transaksi, ketersediaan stok, atau data katalog. [Spesifikasi B3](docs/B3-PRODUCT-DETAIL-SPEC.md) · [Laporan dan bukti](docs/b3-evidence/evidence-index.md) |
-| Filter | Batas minimum dan maksimum inklusif. Harga dan satu merek dapat dikombinasikan dengan AND. Draf berlaku sesudah **Terapkan filter**. Lepas chip, hapus semua filter atau ubah filter untuk memulihkan daftar. Masukan invalid mempertahankan hasil valid terakhir. |
-| URL dan riwayat | `q` menjaga kueri. `min`, `max` dan `brand` berisi filter terapan. Konteks baru memakai push dan perubahan filter memakai replace. Back/Forward memulihkan entri dan UI yang tercatat di memori. Refresh membangun ulang keadaan dari URL. |
+| Filter | Batas minimum dan maksimum inklusif. Isian harga berawalan Rp dengan titik ribuan otomatis. Harga dan satu merek dapat dikombinasikan dengan AND. Draf berlaku sesudah **Terapkan filter**. Lepas chip, hapus semua filter atau ubah filter untuk memulihkan daftar. Masukan invalid mempertahankan hasil valid terakhir. |
+| URL dan riwayat | `q` menjaga kueri. `min`, `max` dan `brand` berisi filter terapan; harga di URL ditulis sebagai angka polos. Konteks baru memakai push dan perubahan filter memakai replace. Back/Forward memulihkan entri dan UI yang tercatat di memori. Refresh membangun ulang keadaan dari URL. |
 | Responsivitas dan aksesibilitas | Search bersama menyediakan nama programatis “Cari produk”, petunjuk, placeholder dan tombol Cari. Sidebar filter berubah menjadi disclosure inline pada layar kecil. Chip tetap tersedia saat panel tertutup. Footer bersama memuat navigasi katalog, informasi toko, dan keterangan akademik. |
 
 ### Alur yang dapat dicoba
@@ -212,6 +212,17 @@ Typecheck, lint, build produksi, **46/46 Vitest**, dan **75/75 Playwright yang t
 
 Verifikasi dashboard Useberry, hosted preview, deteksi snippet di studi aktif, pelacakan penyelesaian tugas SPA, analitik/rekaman studi, dan pengujian peserta ditunda ke tahap berikutnya. Pemilik menerima implementasi lokal dan hasil QA pada 2026-12-10; sinkronisasi development memerlukan konfirmasi staging akhir. Production tidak diubah.
 
+## Iterasi UX Worksheet 14
+
+Versi **v0.4.2** menindaklanjuti tanggapan usability testing Worksheet 13 (8 sesi Useberry).
+
+| Temuan | Perubahan |
+| --- | --- |
+| U02 dan U03: nominal filter sulit dibaca tanpa pemisah ribuan | Awalan "Rp" dan titik ribuan otomatis pada harga minimum dan maksimum |
+| U07: kategori terasa ganda di Beranda | Menu "Kategori" di header disembunyikan khusus di Beranda |
+
+Pada salinan lokal, typecheck, lint, build, dan **47/47 Vitest** lulus. Playwright: 74 lulus, 4 dilewati, dan 1 tes smartphone (AC-02/10) yang tidak stabil; tes itu juga gagal tanpa perubahan ini (4 dari 20 percobaan, dibanding 5 dari 20 dengan perubahan). Dampak bagi pengguna belum diuji ulang dan verifikasi hosted belum dilakukan. [Rincian](CHANGELOG.md#v0-4-2)
+
 ## Milestone dan status versi
 
 | Checkpoint | Acuan | Status |
@@ -222,6 +233,7 @@ Verifikasi dashboard Useberry, hosted preview, deteksi snippet di studi aktif, p
 | [v0.3.0](CHANGELOG.md#v0-3-0) | B2 dari `4a79219` | Kandidat lokal terverifikasi, menunggu review pemilik dan sinkronisasi manual. Metadata npm dan kedua bidang lockfile 0.3.0. |
 | [v0.4.0](CHANGELOG.md#v0-4-0) | B3 dari baseline `798a097` | Kandidat PDP setelah QA komprehensif; tinjauan visual pemilik diterima pada 2026-12-10. B3 merupakan ekstensi Worksheet 13 pasca-perbandingan. |
 | [v0.4.1](CHANGELOG.md#v0-4-1) | Integrasi Useberry setelah B3 v0.4.0 | Implementasi dan QA lokal diterima pemilik pada 2026-12-10; menunggu konfirmasi sinkronisasi. Hosted dan studi peserta belum diverifikasi. |
+| [v0.4.2](CHANGELOG.md#v0-4-2) | Iterasi UX Worksheet 14 dari `373c9e8` | QA lokal; belum di-deploy. |
 
 PRD **1.2**, dokumentasi B **0.4**, dataset Frozen **1.0.0**, dan manifest visual B1 **1.0.0** memiliki urutan revisi masing-masing. Development dan Production mengikuti satu urutan versi aplikasi. [Kebijakan versi](CHANGELOG.md#kebijakan-versi-pengembangan)
 

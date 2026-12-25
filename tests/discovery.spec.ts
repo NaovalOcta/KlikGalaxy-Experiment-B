@@ -241,13 +241,13 @@ for (const { label, url, ids } of opening) {
     await checkResults(page, [acer.id])
 
     const appliedUrl = page.url()
-    for (const bad of ['10499001', '-1', '10.499.000', '1e6', '9007199254740992']) {
+    for (const bad of ['10499001', '-1', '1,5', '1e6', '9007199254740992']) {
       await setFilters(page, { min: bad })
       await expect(minimum(page)).toBeFocused()
       await expect(minimum(page)).toHaveAttribute('aria-invalid', 'true')
       await expect(page.getByRole('alert')).toContainText(bad === '10499001'
         ? 'Harga minimum tidak boleh melebihi harga maksimum.'
-        : 'Masukkan harga dalam Rupiah tanpa titik atau koma.')
+        : 'Masukkan harga berupa angka Rupiah, tanpa koma.')
       await expect(page).toHaveURL(appliedUrl)
       await checkResults(page, [acer.id])
     }
@@ -307,7 +307,7 @@ test('AC-11 · Back, Forward, refresh, snapshot Beranda dan penyimpanan diblokir
   await maximum(page).fill('5')
   await search(page, 'laptop', 'click')
   await expect(page).toHaveURL(filtered)
-  await expect(maximum(page)).toHaveValue('10499000')
+  await expect(maximum(page)).toHaveValue('10.499.000')
   await expect(page.getByRole('button', { name: 'Cari', exact: true })).toBeFocused()
 
   await search(page, acer.model!, 'click')
@@ -373,12 +373,12 @@ test('AC-12/13 · Breakpoint mempertahankan draft, fokus dan preferensi motion',
   await expect(filterToggle(page)).toHaveAttribute('aria-expanded', 'true')
   await page.keyboard.press('Tab')
   await expect(minimum(page)).toBeFocused()
-  await expect(minimum(page)).toHaveValue('9000000')
+  await expect(minimum(page)).toHaveValue('9.000.000')
   await page.keyboard.press('Shift+Tab')
   await expect(filterToggle(page)).toBeFocused()
   await page.setViewportSize({ width: 1440, height: 900 })
   await expect(minimum(page)).toBeFocused()
-  await expect(minimum(page)).toHaveValue('9000000')
+  await expect(minimum(page)).toHaveValue('9.000.000')
   await page.emulateMedia({ reducedMotion: 'reduce' })
   expect(await applyButton(page).evaluate((el) => getComputedStyle(el).transitionDuration)).toBe('0s')
 })
